@@ -1,0 +1,3455 @@
+
+
+=====PAGE=====
+
+
+
+=====PAGE=====
+
+Research Paper Series No. 2025-04
+Philippine Institute for Development Studies
+Surian sa mga Pag-aaral Pangkaunlaran ng Pilipinas
+Road and Rail Transport 
+Infrastructure in the Philippines: 
+Current State, Issues, and Challenges
+Adoracion M. Navarro and Jokkaz S. Latigar
+
+=====PAGE=====
+
+Copyright 2025
+Published by
+Philippine Institute for Development Studies
+Printed in the Philippines. Some rights reserved.
+The views expressed in this paper are those of the authors and do not necessarily 
+reflect the views of any individual or organization. 
+Please address all inquiries to:
+Philippine Institute for Development Studies
+18th Floor, Three Cyberpod Centris - North Tower
+EDSA corner Quezon Avenue, 1100 Quezon City
+Telephone: (63-2) 8877-4000
+Fax: (63-2) 8877-4099
+E-mail: publications@pids.gov.ph
+Website: https://www.pids.gov.ph
+This research paper is under the Creative Commons Attribution Noncommercial 
+License. It shall not be used for commercial purposes. Anyone can use, reuse, 
+distribute, and build upon this material as long as proper attribution is made. 
+ISSN 1908-3297
+ISSN 2508-0830 (electronic)
+RP 05-25-300
+Editorial and production team:
+ Melinda T. Quiñones, Gizelle G. Manuel, and Wenilyn M. Asuncion
+
+=====PAGE=====
+
+iii
+Table of Contents
+List of tables, figures, and boxes  v
+List of acronyms  vii
+Acknowledgment ix
+Abstract  xi
+Introduction  1 
+ Objectives of the study 1
+ Theoretical framework 2
+ Research method  3
+Assessment of road and rail transport infrastructure  4
+quantity and quality 
+ Current road and rail transport infrastructure 4
+ Comparison with other ASEAN countries  31
+Planning, programming and spending targets vis-á-vis achievements 36
+ Planning–programming–budgeting–implementation linkages 36
+ Targets and achievements 39
+Implementation challenges 56
+ Findings from focus group discussions and  56
+ key informant interviews 
+ Findings from regional project monitoring reports 63
+ Findings from desk research related to rail sector projects 67
+Conclusions and policy insights 71
+ On the much-needed national transport infrastructure plan 72
+ On building the capacity of LGUs 73
+ On benchmarking and performance audits 73
+ On ways to minimize Congressional insertions in the GAA 73
+References 75
+The Authors 81
+
+=====PAGE=====
+
+
+
+=====PAGE=====
+
+v
+List of Tables, Figures, and Boxes
+Table
+ 1 Length of national roads by category, 2007–2021 8
+ 2  Length and percentage of national roads per surface type,  9
+  2016 and 2021 
+ 3 Road length per region (in km), by surface type, 2021 12
+ 4  Length and growth of paved roads, 2016–2021  13
+ 5 Length and percentage of paved national roads per region, 2021  14
+ 6 National road density per region  17
+  (km of roads per 100 km2 of land), 2016–2021
+ 7 Quality of municipal roads in terms of pavement status  19
+  (selected LGUs only) in 2017, by region
+ 8 Number and length of national bridges, 2016 versus 2021 20
+ 9 Regional distribution of national bridges,  23
+  by number and material, 2021
+ 10 Regional distribution of national bridges,  24
+  by length (linear meters) and material, 2021
+11  Bridge condition per region (number of bridges), 2021  25
+12  Number of PNR train trips and number  28
+  of carried passengers, 2020–2021
+13  Passenger traffic in Metro Manila mass rail transit lines  30
+  (in millions)
+14  PDP 2017–2022 targets in the road and rail transport sectors  39
+15  Average international roughness index (IRI) per region in 2019  39
+16  Updated PDP 2017–2022 targets in the road  42
+  and rail transport sectors
+17  Achievement of travel time targets in key road corridors  43
+  (in hours), 2020–2021
+18  Road and rail transport projects in the Infrastructure  48
+  Flagship Projects list (May 2021 update)
+19  DPWH and DOTr appropriations, allotment, obligations,  54
+  and disbursements, 2016–2021 (in PHP ‘000)
+20  DPWH and DOTr obligation rates and disbursement  55
+  rates, 2016–2021
+   
+
+=====PAGE=====
+
+vi
+Figure
+ 1 Total length and growth of national roads, 2007–2021 9
+ 2 Distribution by road surface types, 2016 and 2021 9
+ 3 Length and percentage of national roads by pavement  13
+  status, 2016 versus 2021 
+ 4 Percentage distribution by road condition, 2016 versus 2021 15
+ 5 Condition of paved national roads in 2021 16
+ 6 Condition of national bridges, 2016 versus 2021 (in %) 22
+ 7 The Philippine National Railways system  27
+ 8 Metro Manila mass rail transit service map 27
+ 9 Load factor in Metro Manila mass rail transit lines,  30
+  2011–2022 (in %)
+ 10 ASEAN rankings in the infrastructure pillar of  32
+  the Global Competitiveness Index
+ 11 ASEAN rankings in the transport infrastructure sub-pillar  33
+  of the Global Competitiveness Index
+ 12 ASEAN rankings in road connectivity  33
+ 13 ASEAN rankings in quality of road infrastructure  34
+ 14 ASEAN rankings in railroad density  35
+ 15 ASEAN rankings in efficiency of train services  35
+ 16 Planning–programming–budgeting–implementation linkages 37
+ 17 Philippine public investment program for infrastructure  46
+  2017–2022, by sectoral shares
+ 18 Philippine public investment program for infrastructure  46
+  2017–2022, by source of financing
+ 19 Infrastructure spending as percentage of GDP  52
+  (based on actual disbursements)
+Box
+ 1 Road classification system 6
+ 2 A look at the guidelines on the “For Later Release”  58
+  funds to government entities
+
+=====PAGE=====
+
+vii
+List of Acronyms
+ASEAN Association of Southeast Asian Nations
+BARMM Bangsamoro Autonomous Region in 
+ Muslim Mindanao
+BGTOM Build-Gradual Transfer-Operate-Maintain
+CALABARZON Cavite, Laguna, Batangas, Rizal, and Quezon
+CMGP Conditional Matching Grant to Provinces
+COVID-19 coronavirus disease 2019
+DA Department of Agriculture
+DBM Department of Budget and Management
+DILG Department of the Interior and Local Government
+DOH Department of Health
+DOTr Department of Transportation
+DPWH Department of Public Works and Highways
+EO Executive Order
+FGD focus group discussion
+FMR farm-to-market road
+FY Fiscal Year
+GAA General Appropriations Act
+GCI Global Competitiveness Index
+GDP gross domestic product
+JICA Japan International Cooperation Agency
+ICC Investment Coordination Committee
+IFP Infrastructure Flagships Projects
+IRR implementing rules and regulations
+KII key informant interview
+LGSF Local Government Support Fund
+LGU local government unit
+LRMC Light Rail Manila Corporation
+LRT-1 Light Rail Transit Line 1
+LRT-2 Light Rail Transit Line 2
+LRTA Light Rail Transit Authority
+M&E monitoring and evaluation
+MIMAROPA Occidental Mindoro, Oriental Mindoro, 
+ Marinduque, Romblon, and Palawan
+MRT-3 Metro Rail Transit Line 3
+
+=====PAGE=====
+
+viii
+NCR National Capital Region
+NEDA National Economic and Development Authority
+NIA National Irrigation Authority
+ODA official development assistance
+ONEISS Online National Electronic Injury 
+ Surveillance System
+PDP Philippine Development Plan 
+PHP Philippine peso
+PIDS Philippine Institute for Development Studies
+PIP Public Investment Program
+PNR Philippine National Railways
+PPP Public-private partnership
+PSA Philippine Statistics Authority
+RA Republic Act
+RDC Regional Development Council
+ROW right-of-way
+RPMCs Regional Project Monitoring Committees
+RPMES Regional Project Monitoring and Evaluation System
+SMC San Miguel Corp.
+SOCCSKSARGEN South Cotabato, Cotabato, Sultan Kudarat, 
+ Sarangani, and General Santos
+WD water district
+WEF World Economic Forum
+
+=====PAGE=====
+
+ix
+Acknowledgment
+The authors are grateful to the anonymous reviewer for the invaluable 
+input to improve the clarity and organization of the paper. They also 
+acknowledge Mr. Jethro El L. Camara for his assistance with supplemental 
+data gathering and processing.
+
+=====PAGE=====
+
+
+
+=====PAGE=====
+
+xi
+Abstract
+This study assesses the state of the country’s road and rail transport 
+infrastructure, identifies the challenges in the implementation of the 
+related public investment program, and generates policy insights from 
+the analysis. Quantity and quality indicators show that the Philippines 
+continues to suffer from inadequate and poor quality road and rail 
+transport infrastructure. The country has even fallen behind its 
+Association of Southeast Asian Nations neighbors in improving the 
+quantity and quality of its roads and rails. Many of the targets set in 
+the Philippine Development Plan, the Public Investment Program, and 
+the expenditure program were not met. The low absorptive capacity, 
+as indicated by unmet expenditure targets of the major agencies in 
+charge of the road and rail transport subsectors, suggests problems 
+in implementation. Persistent problems in implementation pertain 
+to right-of-way acquisition, financing, political intervention, weak 
+capacity at the local government level, natural calamities, and project 
+management issues. There also have been newly introduced problems, 
+such as the adverse effects of the pandemic on the materials and 
+manpower supply chain and delays in the release of project funds. To 
+help address these issues, the study recommends that Congress enact a 
+long-term national transport plan. In the interim, the executive branch 
+must strictly adhere to the principles of its National Transport Policy 
+and execute its self-imposed prescription to craft a national transport 
+master plan. Capacity-building programs for local government units 
+must continue and local road databases—which are important in helping 
+prioritize areas for national government support—must be completed 
+and integrated. To reduce political influences on project implementation, 
+reform champions must come to the fore and regional development 
+councils ought to institutionalize their procedures.
+
+=====PAGE=====
+
+
+
+=====PAGE=====
+
+Introduction
+According to the Philippine Development Plan (PDP) 2017–2022, the demand 
+for transport infrastructure services is growing, but the country’s transport 
+infrastructure remains inadequate despite previous investments in 
+improvement and expansion projects (NEDA 2017). Moreover, the 
+updated version of PDP 2017–2022 , released in February 2021, cited 
+challenges in mobilizing resources and implementing the transport 
+infrastructure program during the COVID-19 pandemic and the ensuing 
+transition to the “new normal” (NEDA 2021a). 
+The PDP for 2023–2028 has also raised the need to address the 
+issues on transport infrastructure. Connectivity remains a major problem, 
+with insufficient transportation facilities hampering Filipinos’ mobility 
+and railway capacities failing to meet ridership requirements. Planners  
+and policymakers therefore want to know whether previous efforts have 
+borne fruit and what challenges still lie ahead.
+This report by the Philippine Institute for Development Studies 
+(PIDS) on the country’s road and rail transport subsectors can be read in 
+tandem with the recent PIDS studies on the water transport subsector 1 
+and the air transport subsector. 2 The road and rail transport study, in 
+particular, can help the current administration formulate strategies 
+on how to improve the transport infrastructure for all Filipinos. The 
+level of investments in road and rail transport infrastructure assets and 
+services should not only aim to rev up the economy after the COVID-19 
+pandemic. More importantly, investments should enhance connectivity 
+and productivity in the medium to long term and, in effect, reduce 
+poverty and inequality.
+Objectives of the study
+The general objective of the study is to assess the state of the country’s 
+road and rail transport infrastructure, identify issues and challenges in 
+the implementation of the public road and rail transport infrastructure 
+program, and formulate policy recommendations.
+1 See Francisco and Lim (2021). 
+2 See Francisco and Lim (2022).
+
+=====PAGE=====
+
+2
+Road and Rail Transport Infrastructure in the Philippines
+The specific objectives are:
+a. to analyze the current quantity and quality of the country’s 
+road and rail transport infrastructure;
+b. to analyze the planning-programming-budgeting-implementation 
+linkages in the road and rail transport infrastructure program 
+and review the recent progress;
+c. to discuss issues, challenges, and lessons learned; and
+d. to formulate policy recommendations.
+Theoretical framework
+People derive economic benefits from transport investments at the 
+macro- and microeconomic levels (Button 2010). At the macro level,          
+the ways and extent to which transport infrastructure investment 
+contributes to the economic development of the country and its 
+subnational regions have been established by various studies. For instance, 
+Komatsuzaki (2019) simulated how public infrastructure investment 
+in the Philippines increased the gross domestic product (GDP) by                                                                                            
+1.2 percent from 2016 to 2017 and by 2 percent of GDP in subsequent years. 
+The study also considered scenarios wherein a tax reform accompanied 
+the investment expansion. In the simulations, all scenarios resulted 
+in sustained gains in economic output. As road and rail transport is a 
+subsector of infrastructure, one can infer that this positive relationship 
+between overall public infrastructure investment and economic growth 
+extends to road and rail transport infrastructure investment. 
+At the microeconomic level, economists focus their assessment 
+on the net benefits from every transport infrastructure project or 
+program. Thus, the cost-benefit analysis happens during the appraisal 
+stage of specific projects, where decision-making is anchored on 
+project-specific social and economic returns. In the case of the Philippine 
+Public Investment Program, the National Economic and Development 
+Authority (NEDA) Investment Coordination Committee (ICC) and the 
+implementing agencies perform the project appraisal, while the NEDA 
+
+=====PAGE=====
+
+3
+Board or the ICC-Cabinet Committee approves the projects (where the 
+level of approval depends on the investment amount).
+This cost-benefit analysis is grounded in the economic concept 
+of Marshallian 3 welfare surplus or consumer surplus, which is usually 
+represented in project or program appraisals as benefit valuation in 
+monetary units. 
+In the case of infrastructure projects, consumer surplus is generated 
+when the beneficiary community receives benefits that are worth higher 
+than the cost of (or payments made for) the projects. Project implementers 
+therefore try to avoid or minimize time and cost overruns to preserve 
+the consumer surplus that had been one basis for greenlighting a project. 
+Indeed, time and cost overruns are among the frequently encountered 
+implementation challenges in the road and rail transport subsectors.
+Research method
+For this study’s analysis, the authors used a descriptive research method, 
+where documents and quantitative and qualitative data were reviewed to 
+clarify facts and establish links between facts. They relied on secondary 
+data from international and government sources. Data that could only 
+be sourced from government agencies were requested through official 
+channels. The databases used included the Global Competitiveness 
+Index, the Department of Public Works and Highways (DPWH) 
+Atlas, and the Philippine Statistical Yearbook of the Philippine Statistics 
+Authority (PSA). Additionally, NEDA provided the various iterations 
+of the Public Investment Program, while the implementing agencies 
+supplied program-specific documents. The authors also held focus 
+group discussions (FGDs) and key informant interviews (KIIs) with 
+representatives from implementing agencies to augment the findings 
+from secondary data.
+3 The concept is named after Alfred Marshall, the author of Principles of Economics (1890), who tied 
+together the economic concepts of supply and demand and marginal utility.
+Introduction
+
+=====PAGE=====
+
+4
+Road and Rail Transport Infrastructure in the Philippines
+Assessment of Road and Rail Transport Infrastructure 
+Quantity and Quality
+The following discussion presents an assessment of the current stock and 
+quality of the road and rail transport infrastructure in the Philippines and 
+identifies where insufficiencies in stock and weaknesses in quality are most 
+glaring. It then compares the competitiveness ranking of the Philippines 
+with that of other Association of Southeast Asian Nations (ASEAN) 
+countries in terms of general infrastructure, transport infrastructure, 
+and specific indicators in the road and rail transport subsectors.
+Current road and rail transport infrastructure
+The total length of the country’s road network is 205,045.97 kilometers (km), 
+consisting of (a) 34,250.97 km of national roads, including those in the 
+Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) 
+(DPWH 2022a); and (b) 170,795 km of local roads.4 
+National roads include 8,546 bridges with a total length of 
+388,057 linear meters (DPWH 2021). 5 Local roads are distributed as 
+follows: 31,501 km of provincial roads; 17,222 km of city roads; and 
+122,072 km of municipal and barangay roads. These figures, however, 
+do not include bridges because the inventory of the Department of the 
+Interior and Local Government (DILG) was not yet complete at the 
+time of writing. 6 The memorandum circular on the “Guidelines on the 
+Enhancement of the Local Roads Network Development Plan”, which 
+covers both local roads and bridges, nevertheless mentioned that the 
+approximate total of local roads is 190,000 km (DILG 2020). 
+The country’s rail network, on the other hand, has 395 km 
+of operational routes, 87 stations, and 889 train cars as of end-2021 
+(DOTr 2021). The rail system includes an intra-Luzon commuter 
+rail system owned and operated by the government corporation 
+4 DILG-Office of Project Development Services team (DILG, Quezon City), in discussion with the 
+authors via WebEx, August 12, 2021, Quezon City.
+5 However, the bridge data in the DPWH Atlas 2021 do not include the numbers for BARMM.
+6 DILG-Office of Project Development Services team (DILG, Quezon City), in discussion with the 
+authors via WebEx, August 12, 2021, Quezon City.
+
+=====PAGE=====
+
+5
+Philippine National Railways (PNR), with three lines operational 
+as of October 6, 2022: the PNR Metro Commuter Line, the PNR 
+Inter-Provincial Commuter Line, and the PNR Bicol Commuter Line. 
+The rail system also includes three mass transit systems operating within 
+Metro Manila: the government-owned Light Rail Transit Line 1 [LRT-1] 
+and Light Rail Transit Line 2 [LRT-2], and the privately owned Metro 
+Rail Transit Line 3 [MRT-3].
+Roads
+Administratively, national roads are funded and managed by the DPWH, 
+while local roads (i.e., provincial, city, and municipal roads) are managed 
+by local governments. In 2014, the functional classification of roads 
+was reformulated (Box 1), where some sections of national roads were 
+categorized as national tertiary roads. 
+The DPWH deemed the new classification necessary because such 
+national tertiary roads perform local road functions while still being 
+managed by the DPWH. 
+Some road network data can be extracted from the Geoportal 
+Philippines (geoportal.gov.ph), which is managed by the National 
+Mapping and Resource Information Authority. The Road Net Map 
+App of the portal provides a mapping of road networks with layers for 
+national, provincial, city, municipal, barangay, private, company, National 
+Irrigation Authority (NIA),7 and farm-to-market roads (NAMRIA n.d.). 
+Satellite imagery is provided by ArcGIS Online basemap and Google 
+Maps basemap, two of the eight basemaps being used in the portal. 
+Although its name bears the word “app”, the Road Net Map App is                     
+not a downloadable application but a webpage (https://geoportal.gov.ph/                                                                                                                                         
+gpapps/roadnet). Thus, users need to navigate the webpage, select road 
+layers, and input data to obtain results. Road network maps by province 
+and for each road layer can be displayed by selecting a province from 
+the province dropdown menu and clicking on the desired road layer. 
+Measurements of distances and areas can also be displayed by either 
+inputting the latitude and longitude data, drawing a line for distance 
+measurements, or drawing a polygon for area measurements. 
+7 NIA roads are constructed by the NIA to facilitate access to irrigation systems.
+Assessment of Road and Rail Infrastructure Quantity and Quality
+
+=====PAGE=====
+
+6
+Road and Rail Transport Infrastructure in the Philippines
+Distance and area can also be measured using the free web mapping 
+platform Google Maps. However, the unique value of the Road Net 
+Map App is its categorization of roads into national, provincial, city, 
+municipal, barangay, private, company, NIA, and farm-to-market roads. 
+The Road Net Map App is still a work in progress at the time of 
+writing. For instance, the layering of road categories can be done only 
+for the four provinces that are in the App’s dropdown menu—Surigao 
+del Sur, Surigao del Norte, Agusan del Sur, and Siquijor. The site cannot                  
+Box 1. Road classification system
+National Primary Roads
+• Directly connects major cities (with a population of 100,000 people or more)
+• Cities within metropolitan areas are not covered by the criteria.
+National Secondary Roads
+• Directly connects cities to national primary roads, except in metropolitan areas
+• Directly connects major ports and ferry terminals to national primary roads
+• Directly connects major airports to national primary roads
+• Directly connects tourist service centers to national primary roads or other national 
+secondary roads
+• Directly connects cities not included in the category of major cities
+• Directly connects provincial capitals within the same region
+• Directly connects major national government infrastructure to national primary 
+roads or other national secondary roads
+National Tertiary Roads
+• Other existing roads under national government management through the DPWH 
+but are performing local road functions
+Provincial Roads
+• Connect cities and municipalities without traversing national roads
+• Connect national roads to barangays through rural areas
+• Connect to major provincial government infrastructure
+Municipal and City Roads
+• Roads within poblacion (town center)
+• Roads that connect to provincial and national roads
+• Roads that provide interbarangay connections and are linked to major municipal 
+and city infrastructure without traversing provincial roads
+Barangay Roads
+• Other public roads (officially turned over) within the barangay and not covered in 
+the above definitions
+Expressways
+• Highways with limited access, normally with interchanges; may include facilities for 
+levying tolls for passage in an open or closed system
+DPWH = Department of Public Works and Highways
+Source: DPWH (2021)
+
+=====PAGE=====
+
+7
+be used yet to consolidate national-level data by road categories. 
+A fully functional Road Net Map App is worth looking forward to, 
+especially since the categorization and layering features will be useful                                          
+in road analyses. 
+Because the DPWH’s databases (i.e., various editions of the 
+DPWH Atlas) are limited to national roads only and the alternative 
+resource (i.e., the Road Net Map App) is not yet complete, the 
+comprehensive assessment of road length and quality in the following 
+section is largely confined to national roads only. The assessment for 
+local roads is not as comprehensive and is based instead on an ad hoc 
+municipal roads survey undertaken by the PIDS for a separate project.
+Table 1 shows the categories and total length of national roads from 
+2007 to 2021. Figure 1 presents the graphical representation of the total 
+lengths and growth rates. Significant increases in national road length 
+are highly unlikely given that the DPWH Atlas 2021 states that the road 
+network is already “mature” and only very few circumstances will warrant 
+a change in classification from local road to national road—in transport 
+bureaucracy parlance, called a “conversion” from local road to national 
+road (DPWH 2022a).
+Increases in national road length are usually attributed to “newly 
+converted road sections, newly improved gap sections, completed flyover 
+and wye length, and modified road configuration from single to dual 
+carriageway” (DPWH 2019).
+In the Philippines, concrete roads are the dominant surface type, 
+followed by asphalt, gravel, and earth roads. Table 2 and Figure 2 show 
+the length and shares of national roads per surface type in 2016 and 
+2021—the years when the latest data were available during this study.
+Data show increases in the shares of higher quality roads 
+(i.e., higher than gravel and earth roads). Concrete roads grew in 
+length from 20,397.67 km (62.64%) in 2016 to 21,666.53 km (65.24%) 
+in 2021. Asphalt roads expanded from 9,612.32 km (29.33%) in 2016 to 
+11,100.92 km (33.42%) in 2021. 
+Nevertheless, the presence of gravel and earth roads, which 
+comprise 1.25 percent and 0.09 percent of all roads, respectively, in 2021 
+means there is still room for quality improvements. National roads play 
+critical roles in connecting cities, provincial capitals, airports, seaports, and 
+tourism centers, but the continued presence of gravel and earth roads 
+weakens the connectivity.
+Assessment of Road and Rail Infrastructure Quantity and Quality
+
+=====PAGE=====
+
+Table 1. Length of national roads by category, 2007–2021
+Year National Primary (km) National Secondary (km) National Tertiary (km) Total (km) Annual Increase (km) Growth Rate
+2007 15,588.88 13,780.82 NA 29,369.70 NA NA
+2008 15,663.45 13,989.90 NA 29,650.36 280.66 0.96%
+2009 15,730.56 14,167.53 NA 29,898.09 247.73 0.84%
+2010 15,871.91 15,370.47 NA 31,242.38 1,344.29 4.50%
+2011 15,986.72 15,372.40 NA 31,359.12 116.74 0.37%
+2012 16,056.47 15,541.21 NA 31,597.68 238.56 0.76%
+2013 16,078.72 16,148.22 NA 32,226.93 629.25 1.99%
+2014 7,060.39 14,051.37 11,414.73 32,526.50 299.57 0.93%
+2015 7,066.74 14,118.49 11,448.14 32,633.37 106.87 0.33%
+2016 7,067.42 14,148.04 11,554.81 32,770.27 136.90 0.42%
+2017 7,066.58 14,248.89 11,552.60 32,868.07 97.80 0.30%
+2018 7,068.23 14,284.60 11,579.88 32,932.71 64.64 0.20%
+2019 7,071.85 14,339.06 11,607.34 33,018.25 85.54 0.26%
+2020 7,093.81 14,394.70 11,631.36 33,119.87 101.62 0.31%
+2021 7,089.15 14,494.57 11,628.90 33,212.62 92.13 0.28%
+km = kilometer; DPWH = Department of Public Works and Highways; NA = not applicable
+Note: National tertiary roads began to be counted only in 2014, when the DPWH reformulated the functional classification of roads and some sections of national 
+roads were categorized as national tertiary roads. Numbers may not exactly add up to totals due to a certain degree of rounding in the calculations involved. 
+The 2021 figures are as of October 18, 2021. The time series data do not include figures for the Bangsamoro Autonomous Region in Muslim Mindanao 
+(BARMM) or its precursor, the Autonomous Region in Muslim Mindanao, because previous editions of the DPWH Atlas only have data for roads under the 
+DPWH’s jurisdiction. Roads in BARMM are under the jurisdiction of the BARMM Ministry of Transportation and Communications.
+Sources: DPWH (2016, 2019, 2021)
+
+=====PAGE=====
+
+0.00%
+0.50%
+1.00%
+1.50%
+2.00%
+2.50%
+3.00%
+3.50%
+4.00%
+4.50%
+5.00%
+27,000.00
+28,000.00
+29,000.00
+30,000.00
+31,000.00
+32,000.00
+33,000.00
+34,000.00
+Total (km) Growth rate (%)
+Figure 1. Total length and growth of national roads, 2007–2021
+km = kilometer
+Sources: DPWH (2016, 2019, 2021)
+ Surface Type 2016 2021
+Length 
+(km)
+Percentage 
+Distribution (%)
+Length 
+(km)
+Percentage 
+Distribution (%)
+Concrete 20,397.67 62.24 21,666.53 65.24
+Asphalt 9,612.32 29.33 11,100.92 33.42
+Gravel 2,693.59 8.22 414.41 1.25
+Earth 66.68 0.20 30.75 0.09
+Total road 
+length (km)
+32,770.26  NA 33,212.61  NA
+Table 2. Length and percentage of national roads per surface type, 
+ 2016 and 2021
+km = kilometer; NA = not applicable
+Note: The 2021 figures are as of October 18, 2021, and exclude the Bangsamoro Autonomous 
+Region in Muslim Mindanao (BARMM). It is not apt to compare the 2021 total length (i.e., 
+inclusive of BARMM roads) with the 2016 total length because the latter does not include the 
+figures for the Autonomous Region in Muslim Mindanao, the precursor of BARMM.
+Source: DPWH (2016, 2021)
+
+=====PAGE=====
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+33.42%
+65.24%
+0.09% 1.25%
+2021
+Asphalt Concrete Earth Gravel
+29.33%
+62.24%
+0.20%
+8.22%
+2016
+Asphalt Concrete Earth Gravel
+Figure 2. Distribution by road surface types, 2016 and 2021
+Note: The 2021 figures are as of October 18, 2021, and exclude the Bangsamoro Autonomous 
+Region in Muslim Mindanao (BARMM). It is not apt to compare the 2021 total road length (i.e., 
+inclusive of data on BARMM roads) with the 2016 total length because the latter does not include 
+the figures for the Autonomous Region in Muslim Mindanao, the precursor of BARMM.
+Sources: DPWH (2016, 2021)
+
+=====PAGE=====
+
+11
+Table 3 shows the distribution of roads by surface type per region. 
+As of 2021, Region VI (Western Visayas) has the longest concrete roads 
+at 2,256.96 km, while the National Capital Region (NCR) has the shortest 
+concrete road length at 430.62 km only. 
+Meanwhile, Region IV-A has the longest asphalt road length at 
+1,647.30 km, while the BARMM has the shortest at only 43.61 km. 
+Region IX (Zamboanga Peninsula) has the longest length of gravel roads 
+(98.22 km) and earth roads (15.94 km).
+The road surface types can also be categorized by status of 
+pavement—that is, “paved roads” for concrete and asphalt finish, and 
+“unpaved roads” for gravel and earth surfaces. Data show a general 
+improvement in the status of pavement from 2016 to 2021. 
+Figure 3 shows the increase in the aggregate length of paved 
+national roads and the decrease in unpaved national roads from 2016 
+to 2021, based on data under the DPWH’s jurisdiction (excluding 
+BARMM).8 In five years, the length of paved roads increased from 
+30,009.99 km (91.58% of the total) in 2016 to 32,767.46 km (98.66%) 
+in 2021. Thus, a total of 2,757.47 km was added to the paved national 
+road network under the DPWH’s jurisdiction. Paving activities reduced                                                     
+unpaved roads from 2,760.27 km (8.42% of the total) in 2016 to                                   
+445.16 km (1.34%) in 2021. According to the DPWH, this improvement 
+is due to road conversions, the integration of newly improved gap 
+sections, and the completion of Y-lengths.
+The annual paving rate, however, has been decelerating, as shown 
+in Table 4. In 2015–2016, the growth in paved roads stood at 3.77 percent, 
+then decelerated annually. By 2020–2021, the growth slowed down to 
+0.74 percent.
+Table 5 shows that NCR and Region IV-A already have 100 percent 
+paved national roads. Meanwhile, Region I (Ilocos Region), Region III 
+(Central Luzon), Region IV-B, Region VI (Western Visayas), Region VII 
+(Central Visayas), Region VIII (Eastern Visayas), and BARMM have         
+99 percent paved national roads. Region IX (Zamboanga Peninsula)                    
+has the lowest percentage of paved national roads at 93.09 percent.
+8 The 2021 DPWH database includes figures for BARMM, whereas the 2016 database does not 
+include data for ARMM, the precursor of BARMM. Thus, it is not apt to include the BARMM road 
+data when trying to compare the 2021 total length of paved and unpaved roads with the 2016 total 
+road length. 
+Assessment of Road and Rail Infrastructure Quantity and Quality
+
+=====PAGE=====
+
+Region Concrete Asphalt Gravel Earth Grand Total
+Cordillera Administrative Region 1,930.95 264.20 70.04 0.04 2,265.23
+National Capital Region 430.62 735.62 0 0 1,166.24
+Region I (Ilocos Region) 755.68 955.33 0.32 0 1,711.33
+Region II (Cagayan Valley) 1,479.42 510.18 27.99 0.92 2,018.51
+Region III (Central Luzon) 1,190.24 1,197.38 0.91 0 2,388.53
+Region IV-A (CALABARZON) 895.15 1,647.30 0 0 2,542.45
+Region IV-B (MIMAROPA) 2,097.15 180.65 18.54 1.38 2,297.71
+Region V (Bicol Region) 1,463.82 959.85 22.25 3.23 2,449.14
+Region VI (Western Visayas) 2,256.96 806.70 0.76 0 3,064.42
+Region VII (Central Visayas) 1,496.24 854.83 7.07 0.49 2,358.62
+Region VIII (Eastern Visayas) 1,429.45 1,125.95 4.96 0 2,560.37
+Region IX (Zamboanga Peninsula) 1,191.02 346.48 98.22 15.94 1,651.66
+Region X (Northern Mindanao) 1,403.10 520.43 45.87 8.14 1,977.53
+Region XI (Davao Region) 1,278.98 378.18 47.11 0 1,704.27
+Region XII (SOCCSKSARGEN) 1,160.81 331.86 36.78 0.61 1,530.07
+Caraga 1,206.94 285.99 33.6 0 1,526.53
+Bangsamoro Autonomous Region in Muslim Mindanao 984.66 43.61 10.03 0.06 1,038.35
+Grand total 22,651.19 11,144.54 424.44 30.81 34,250.97
+Table 3. Road length per region (in km), by surface type, 2021
+CALABARZON = Cavite, Laguna, Batangas, Rizal, and Quezon; MIMAROPA = Oriental Mindoro, Occidental Mindoro, Marinduque, Romblon, and Palawan; and 
+SOCCSKSARGEN = South Cotabato, Cotabato, Sultan Kudarat, Sarangani, and General Santos City
+Note: Figures are as of October 18, 2021.
+Source: DPWH (2021)
+
+=====PAGE=====
+
+8.42%
+91.58%
+1.34%
+98.66%
+0
+5,000
+10,000
+15,000
+20,000
+25,000
+30,000
+35,000
+Unpaved Paved
+Surface Type
+Road length (km)
+2016 2021
+Figure 3. Length and percentage of national roads by pavement status, 
+ 2016 versus 2021
+km = kilometer
+Note: The 2021 figures are as of October 18, 2021, and exclude the Bangsamoro Autonomous 
+Region in Muslim Mindanao (BARMM). It is not apt to use the 2021 total road length (i.e., inclusive 
+of data on BARMM roads) when comparing with the 2016 total length because the latter does not 
+include the figures for the Autonomous Region in Muslim Mindanao, the precursor of BARMM.
+Sources: DPWH (2016, 2021)
+Year Length (km) Growth Rate (%)
+2016 30,009.99 3.77
+2017 31,035.31 3.42
+2018 31,622.78 1.89
+2019 32,087.08 1.47
+2020 32,527.05 1.37
+2021 32,767.46 0.74
+Table 4. Length and growth of paved roads, 2016–2021
+km = kilometer
+Note: The 2021 figures are as of October 18, 2021, and exclude the Bangsamoro Autonomous 
+Region in Muslim Mindanao (BARMM). It is not apt to use the 2021 total length (i.e., inclusive of 
+data on BARMM roads) when comparing with the 2016 total length because the latter does not 
+include the figures for the Autonomous Region in Muslim Mindanao, the precursor of BARMM.
+Source: DPWH (2016, 2021)
+
+=====PAGE=====
+
+14
+Road and Rail Transport Infrastructure in the Philippines
+A more nuanced assessment of the road quality improvements 
+involves evaluating the actual road condition as either good, fair, 
+poor, or bad. These conditions are differentiated by the treatment or 
+maintenance measures needed, as described by the DPWH:
+• Good – Little or no maintenance required (routine maintenance)
+• Fair – Needs some partial/full-depth repairs       
+(preventive maintenance)
+• Poor – Needs extensive full-depth repairs, some full slab 
+replacement/rehabilitation
+• Bad – Needs to rebuild pavement (total reconstruction)
+Region Total Length (km) Paved Length (km) Paved Percentage (%)
+CAR 2,265.23 2,195.15 96.91
+NCR 1,166.24 1,166.24 100.00
+Region I 1,711.33 1,711.01 99.98
+Region II 2,018.51 1,989.60 98.57
+Region III 2,388.53 2,387.62 99.96
+Region IV-A 2,542.45 2,542.45 100.00
+Region IV-B 2,297.71 2,277.80 99.13
+Region V 2,449.14 2,423.66 98.96
+Region VI 3,064.42 3,063.66 99.98
+Region VII 2,358.62 2,351.07 99.68
+Region VIII 2,560.37 2,555.41 99.81
+Region IX 1,651.66 1,537.50 93.09
+Region X 1,977.53 1,923.53 97.27
+Region XI 1,704.27 1,657.16 97.24
+Region XII 1,530.07 1,492.67 97.56
+Caraga 1,526.53 1,492.93 97.80
+BARMM 1,038.35 1,028.27 99.03
+Table 5. Length and percentage of paved national roads per region, 2021
+km = kilometer; CAR = Cordillera Administrative Region; NCR = National Capital Region; BARMM 
+= Bangsamoro Autonomous Region in Muslim Mindanao
+Source: DPWH (2021)
+
+=====PAGE=====
+
+15
+Assessment of Road and Rail Infrastructure Quantity and Quality
+To assess the condition of national roads, the DPWH conducts the 
+Visual Road Condition survey annually. However, there are instances 
+when some road sections are not assessed, such as when these are under 
+construction or committed for construction, or have bridges or segments 
+with lengths below the 50-meter gauging length. Thus, data on road 
+conditions also include the category “no assessment”.
+The DPWH applies the aforementioned road condition categories 
+to both paved and unpaved roads, as even gravel and earth-surfaced roads 
+require maintenance. Figure 4 shows the percentage distribution of 
+road conditions (over the aggregate of paved and unpaved roads) of the   
+national road network in 2016 versus 2021. There has been an increase                   
+in the shares of roads in good and fair condition from 2016 to 2021.
+However, national roads that are paved, in particular, need to be 
+significantly improved. Figure 5 shows that as of 2021, only 41.22 percent                  
+of paved national roads under the DPWH’s jurisdiction are considered to                  
+be in good condition.
+38.65
+31.41
+13.51
+6.36
+10.07
+40.7
+35.91
+12.18
+5.65 5.56
+0
+5
+10
+15
+20
+25
+30
+35
+40
+45
+Good Fair Poor Bad No assessment
+Percentage distribution (%)
+2016 2021
+Figure 4. Percentage distribution by road condition, 2016 vs. 2021
+Note: The 2021 figures are as of October 18, 2021, and exclude data on roads in the Bangsamoro 
+Autonomous Region in Muslim Mindanao (BARMM). To show the quality improvement, using 
+the 2021 total figure (i.e., inclusive of data for BARMM roads) cannot present a “like-for-like” 
+comparison with the 2016 total figure because the latter does not include data for the 
+Autonomous Region in Muslim Mindanao, the precursor of BARMM.
+Source: DPWH (2016, 2021)
+
+=====PAGE=====
+
+16
+Road and Rail Transport Infrastructure in the Philippines
+41.22%
+36.18%
+11.95%
+5.51%
+5.15%
+Good Fair Poor Bad No assessment
+Figure 5. Condition of paved national roads* in 2021
+* Roads under the DPWH’s jurisdiction only.
+Source: DPWH (2021)
+Road density—or the ratio of the total length of the road network 
+(in km) to a specified land area (in km2)—is also an important indicator 
+of support for local socioeconomic development, given that it is highly 
+correlated with the amount of developed land surface. High road density 
+implies that road development and economic activities in an area 
+reinforce each other. A well-developed road transport network can drive 
+growth and development by facilitating market access, especially for 
+agricultural goods, and improving the mobility of social services.
+Table 6 presents the nationwide road density and regional road 
+densities from 2016 to 2021. Factored in the calculation are the primary, 
+secondary, and tertiary national roads of regions.
+The nationwide road density (excluding BARMM) gradually 
+increased during the period 2016–2021. The Philippines has 
+10.68 km of roads per 100 km 2 of land as of 2021. Across the years, 
+the NCR—at 188.24 km of roads per 100 km 2 of land area—has been 
+leading other regions in the country in road density by a huge margin. 
+Region IV-A is a far second at 15.34 km of roads per 100 km 2 of land. 
+Region XII has the lowest 2021 road density at 6.71 km of roads per 
+100 km2 of land during the same year. 
+
+=====PAGE=====
+
+Region 2016 2017 2018 2019 2020 2021
+CAR 11.8 11.39 11.39 11.39 11.45 11.43
+NCR 187.0 187.5 188.39 188.24 188.24 188.24
+Negros Island Regiona 12.3 NA NA NA NA NA
+Region I 12.9 12.86 12.86 12.95 13.11 13.2
+Region II 6.43 6.54 6.65 6.73 6.77 6.77
+Region III 10.7 10.7 10.7 10.7 10.7 10.9
+Region IV-A 15.2 15.34 15.34 15.34 15.34 15.34
+Region IV-B 7.76 7.76 7.76 7.76 7.76 7.76
+Region V 13.2 13.17 13.19 13.19 13.35 13.52
+Region VI 15.1 14.58 14.58 14.7 14.73 14.75
+Region VII 16.7 14.52 14.59 14.67 14.69 14.86
+Region VIII 10.9 11.02 11.02 11.03 11.02 11.02
+Region IX 9.77 9.77 9.77 9.77 9.77 9.77
+Region X 9.59 9.58 9.58 9.63 9.67 9.67
+Region XI 8.25 8.25 8.26 8.26 8.34 8.34
+Region XII 6.79 6.79 6.83 6.83 6.83 6.71
+Caraga 7.2 7.2 7.2 7.19 7.2 7.23
+ARMM/BARMMb 2.81c NA NA NA NA NA
+Nationwide 10.5 10.57 10.59 10.62 10.65 10.68
+Table 6. National road density per region (km of roads per 100 km2 of land), 
+ 2016–2021
+km = kilometer; NA = not applicable; ARMM = Autonomous Region in Muslim Mindanao; 
+BARMM = Bangsamoro Autonomous Region in Muslim Mindanao; CAR = Cordillera 
+Administrative Region; NCR = National Capital Region; DPWH = Department of Public Works and 
+Highways; PSA = Philippine Statistics Authority
+Notes: 
+a The 2016 regional road density report by the DPWH incorporated the Negros Island Region (NIR) 
+road density, which stood at 12.34 km of roads per 100 km2 of land. The NIR was abolished in 
+2017 by virtue of Executive Order 183 (s. 2017). Negros Occidental later became administratively 
+part of Region VI again, while Negros Oriental became administratively part of Region VII again. 
+Thus, the road lengths and land areas used in the computation of the NIR road density were 
+distributed across Regions VI and VII.
+b ARMM became BARMM in 2020. 
+c Road density data for ARMM and BARMM are not available from the DPWH. The 2016 road 
+density in the table was computed by the authors based on the road length data from the 
+Bangsamoro Development Planning Authority and the PSA’s land area estimate for ARMM.
+Sources: DPWH (2016, 2021), except for ARMM data in 2016
+
+=====PAGE=====
+
+18
+Road and Rail Transport Infrastructure in the Philippines
+Of the total 34,250.97 km of national roads as of 2021, 626 km are 
+high-standard highways or expressways operated as controlled-access 
+highways or tollways by private companies, most of which are in Luzon 
+(DPWH n.d.). The only tollway operating outside Luzon is the 8.9 km 
+Cebu-Cordova Link Expressway, a toll bridge connecting Cebu City and 
+Cordova municipality in Cebu province, Visayas.
+Meanwhile, there is still no central database that can provide 
+sufficient data on the quality of local roads.9 Nevertheless, key informants 
+from the DILG-Office of Project Development Services conveyed that               
+as of 2021, 44 percent of the 170,795 km of local roads are paved roads, 
+while the remaining 56 percent are unpaved roads (i.e., either gravel                  
+or earth roads).10
+The 2017 municipal roads inventory done for a PIDS study on 
+the Local Government Support Fund (LGSF) provides additional 
+insights into the quality of local roads. That year, 91 percent of 
+1,373 LGSF-covered local government units (LGUs) submitted data on 
+the pavement status of their municipal roads. Table 7 reveals the large                                                                
+gap that exists in the pavement status. Of the total road lengths based          
+on the submitted data, 47.42 percent are unpaved roads. In particular, 
+LGUs in Region IV-B and Region XI registered high unpaved road 
+rates of 76.51 percent and 75.42 percent, respectively.
+Bridges
+Bridges play a strategic role in the pursuit of connectivity, given the 
+geographic characteristics of the Philippines—archipelagic, mountainous, 
+and with numerous river systems. To monitor and manage the stock, 
+structure, length, and condition of national bridges in the Philippines, 
+the DPWH established the Bridge Management System in 2003. 
+Table 8 indicates that the number of national bridges increased 
+from 8,161 (with an aggregate length of 364,163 linear meters) in 2016 to 
+8,546 (388,057 linear meters) in 2021. 
+9 Local roads are under the jurisdiction of 81 provinces, 146 cities, 1,488 municipalities, and 
+42,045 barangays. 
+10 DILG-Office of Project Development Services team (DILG, Quezon City), in discussion with the 
+authors via WebEx, August 12, 2021, Quezon City.
+
+=====PAGE=====
+
+Region Number of LGUs Paved Roads (km) Unpaved Roads (km) Total 
+Length of 
+Roads (km)
+Percentage 
+of Unpaved 
+Roads (%)Total With Submission Without Submission Concrete Asphalt Gravel Earth
+CAR 75 68 7  360.16 12.38 276.04 564.48  1,213.06 69.29
+NCR 1 1 0  5.80 2.18 – –  7.98 0.00
+Region I 116 116 0  1,015.94 46.21 195.42 87.81  1,345.38 21.05
+Region II 89 86 3  799.17 27.31 680.44 362.35  1,869.27 55.79
+Region III 116 90 26  854.61 91.79 260.31 84.79  1,291.50 26.72
+Region IV-A 123 119 4  833.27 104.43 139.60 178.96  1,256.26 25.36
+Region IV-B 71 55 16  245.31 3.56 373.06 437.34  1,059.27 76.51
+Region V 107 53 54  453.96 24.63 66.69 137.25  682.53 29.88
+Region VI 117 114 3  504.74 28.43 57.47 19.17  609.81 12.57
+Region VII 116 114 2  637.45 47.76 311.50 96.53  1,093.24 37.32
+Region VIII 136 135 1  1,187.50 22.00 257.91 309.26  1,776.67 31.92
+Region IX 67 60 7  331.20 28.31 412.88 140.20  912.59 60.61
+Region X 84 84 0  554.80 3.46 252.58 210.67  1,021.51 45.35
+Region XI 43 43 0  301.07 17.48 765.44 212.14  1,296.13 75.42
+Region XII 45 45 0  376.64 36.09 566.14 353.60  1,332.47 69.03
+Caraga 67 65 2  277.45 3.55 382.90 138.48  802.38 64.98
+Total 1,373 1,248 125  8,739.07 499.57 4,998.38 3,333.03  17,570.05 47.42
+Table 7. Quality of municipal roads in terms of pavement status (selected LGUs only) in 2017, by region
+LGUs = local government units; CAR = Cordillera Administrative Region; NCR = National Capital Region; BARMM = Bangsamoro Autonomous Region in Muslim Mindanao
+Note: The figures may not add up due to a certain degree of rounding in the calculations involved. There are no available data for BARMM.
+Source: Diokno-Sicat et al. (2020)
+
+=====PAGE=====
+
+20
+Road and Rail Transport Infrastructure in the Philippines
+Material 2016 2021
+Number Length 
+(Linear Meter)
+Number Length 
+(Linear Meter)
+Concrete 
+(permanent) 6,625 275,893 6,988 297,313
+Steel (permanent) 1,454 85,496 1,532 89,614
+Bailey (temporary) 67 2,545 23 1,001
+Timber (temporary) 15 229 3 128
+Grand total 8,161 364,163 8,546 388,057
+Table 8. Number and length of national bridges, 2016 versus 2021
+BARMM = Bangsamoro Autonomous Region in Muslim Mindanao; ARMM = Autonomous Region 
+in Muslim Mindanao
+Note: The 2021 figures are as of November 4, 2021, and have excluded BARMM data. It is not apt 
+to compare the 2021 total figures (which include those on BARMM bridges) with the 2016 total 
+figures to show improvement because the latter does not include data for ARMM, the precursor 
+of BARMM.
+Sources: DPWH (2016, 2021)
+The majority of the bridges are made of concrete. From 2016                 
+to 2021, concrete bridges saw increases not only in number and length, 
+but also in their share of aggregate length. The share of concrete bridges                                 
+in aggregate length increased from 75.76 percent in 2016 to 76.62 percent                  
+in 2021.
+Steel, like concrete, is a material used for permanent bridges. The 
+number and length of steel bridges also increased from 2016 to 2021. 
+However, the share of steel bridges in the total length declined from 
+23.48 percent in 2016 to 23.09 percent in 2019.
+As more bridges were improved and their structure made 
+more permanent, the number and total length of temporary bridges 
+(i.e., bailey and timber) declined dramatically. From 2016 to 2021, the 
+number and length of bailey bridges—a type of portable, prefabricated, 
+truss bridge—declined by 66 percent and 60 percent, respectively. Timber 
+bridges dropped by 400 percent in number and by 79 percent in length 
+during the same period. 
+The DPWH Atlas attributed the significant increase in the total 
+number of bridges to the following: additional bridges from the newly 
+converted national roads; newly constructed bridge structures across 
+river crossings, including box culverts; replacement of spillways and 
+
+=====PAGE=====
+
+21
+overflow structures with either permanent or temporary bridges; and 
+implementation of foreign-assisted bridge programs.
+Bridges can also be assessed based on their conditions and the 
+needed countermeasures to maintain them. The categories of bridge 
+condition are:
+• Good – Needs routine maintenance only
+• Fair – Needs major maintenance (repair, strengthening, or 
+protective works)
+• Poor – Needs major maintenance or upgrading
+• Bad – Needs upgrading or replacement
+Moreover, bridges that are under construction, under major 
+maintenance work, or washed-out are categorized as “For Further 
+Assessment” in the DPWH database.
+Figure 6 compares the percentage distribution of bridges by 
+condition in 2016 and 2021. The graph shows that the general condition of 
+national bridges improved, with an increase in the percentage of structures 
+in “good” condition and a decrease in the shares of bridges in “fair”, “poor”, 
+and “bad” conditions. As of 2021, 51.03 percent (4,361 bridges) are 
+in good condition, 43.74 percent (3,738 bridges) are in fair condition,                                      
+4.35 percent (372 bridges) are in poor condition, and 0.88 percent 
+(75 bridges) are in bad condition.
+Table 9 shows the regional distribution of national bridges by 
+number and type of material in 2021. Region VIII (Eastern Visayas) 
+has the most number of national bridges with 899 structures, followed 
+by Region VI (Western Visayas) with 773 bridges and Region III 
+(Central Luzon) with 743 bridges. Conversely, the regions with the 
+fewest bridges are Region IX (Zamboanga Peninsula) with 327 bridges, 
+Region XI (Davao Region) with 308 bridges, and NCR with 303 bridges.
+Region VIII (Eastern Visayas) also has the most number of concrete 
+bridges with 704 structures. It is followed by Region III (Central Luzon) 
+with 623 concrete bridges and Region VI (Western Visayas) with 
+600 concrete bridges. Table 10 presents the regional distribution of 
+national bridges by length and material in 2021. Region III (Central Luzon) 
+has the longest aggregate length of bridges at 38,043 linear meters, 
+followed by Region VIII (Eastern Visayas) with 35,825 linear meters, 
+and Region VI (Western Visayas) with 35,507 linear meters. Conversely, 
+Assessment of Road and Rail Infrastructure Quantity and Quality
+
+=====PAGE=====
+
+22
+Road and Rail Transport Infrastructure in the Philippines
+ 
+40.73
+45.91
+9.04
+3.22 1.09
+51.03
+43.74
+4.35
+0.88 0
+0
+10
+20
+30
+40
+50
+60
+Good Fair Poor Bad Further
+Assessment
+Percentage distribution (%)
+2016 2021
+Figure 6. Condition of national bridges, 2016 versus 2021 (in %)
+BARMM = Bangsamoro Autonomous Region in Muslim Mindanao; ARMM = Autonomous Region 
+in Muslim Mindanao 
+Note: The 2021 figures are as of November 4, 2021, and exclude BARMM. It is not apt to compare 
+the 2021 total figures (i.e., include data on BARMM bridges) with the 2016 total figures to show 
+improvement because the latter do not include data for ARMM, the precursor of BARMM.
+Sources: DPWH (2016, 2021)
+the regions with the shortest aggregate length of bridges are Region IX 
+(Zamboanga Peninsula) at 14,374 linear meters, Cordillera Administrative 
+Region (CAR) at 14,361 linear meters, and Region XII (SOCCSKSARGEN) 
+at 13,806 linear meters. 
+It is worth noting that although NCR has the fewest bridges 
+among all regions (based on Table 9), its structures are fairly long, 
+with an aggregate length of 30,321 linear meters (Table 10). The 2021 data 
+also show that among all regions, Region IV-B (MIMAROPA) is most in 
+need of improvement (i.e., upgrading temporary bridges to permanent 
+ones), as it has the highest number and the longest temporary bridges.
+
+=====PAGE=====
+
+Region Number of 
+Concrete Bridges
+Number of 
+Steel Bridges
+Number of 
+Bailey Bridges
+Number of 
+Timber Bridges
+Grand Total
+CAR 222 119 3 0 344
+NCR 289 14 0 0 303
+Region I 476 85 0 0 561
+Region II 411 86 3 0 500
+Region III 623 120 0 0 743
+Region IV-A 595 76 1 0 672
+Region IV-B 545 86 6 2 639
+Region V 595 95 0 0 690
+Region VI 600 172 1 0 773
+Region VII 475 104 0 0 579
+Region VIII 704 191 3 1 899
+Region IX 245 82 0 0 327
+Region X 330 91 2 0 423
+Region XI 247 58 3 0 308
+Region XII 284 45 1 0 330
+Caraga 347 108 0 0 455
+Total 6,988 1,532 23 3 8,546
+Table 9. Regional distribution of national bridges, by number and material, 2021
+CAR = Cordillera Administrative Region; NCR = National Capital Region; DPWH = Department of Public Works and Highways; BARMM = Bangsamoro 
+Autonomous Region in Muslim Mindanao
+Note: The 2021 figures are as of November 4, 2021. As the DPWH dataset does not have BARMM data, this table does not include BARMM. 
+Source: DPWH (2021)
+
+=====PAGE=====
+
+Region Length of Concrete Bridges (m) Length of Steel Bridges (m) Length of Bailey Bridges (m) Length of Timber Bridges (m) Total
+CAR 7,153 7,124 84 0 14,361
+NCR 28,859 1,462 0 0 30,321
+Region I 23,772 10,705 0 0 34,477
+Region II 21,248 7,203 38 0 28,490
+Region III 29,850 8,194 0 0 38,043
+Region IV-A 16,866 2,749 12 0 19,627
+Region IV-B 19,660 3,312 363 35 23,370
+Region V 18,595 3,980 0 0 22,575
+Region VI 25,397 10,091 20 0 35,507
+Region VII 18,368 5,452 0 0 23,820
+Region VIII 25,898 9,570 264 93 35,825
+Region IX 10,747 3,627 0 0 14,374
+Region X 13,252 4,250 59 0 17,560
+Region XI 11,400 3,620 128 0 15,148
+Region XII 11,869 1,904 34 0 13,806
+Caraga 14,381 6,373 0 0 20,753
+Total 297,313 89,614 1,001 128 388,057
+Table 10. Regional distribution of national bridges, by length (linear meters) and material, 2021
+m = meter ; CAR = Cordillera Administrative Region; NCR = National Capital Region; DPWH = Department of Public Works and Highways; 
+BARMM = Bangsamoro Autonomous Region in Muslim Mindanao
+Note: The 2021 figures are as of November 4, 2021. As the DPWH dataset does not include BARMM, this table does not have information on 
+BARMM bridges. 
+Source: DPWH (2021)
+
+=====PAGE=====
+
+25
+Table 11 presents the condition of bridges in various regions, 
+categorized by the ratings “good”, “fair”, “poor”, and “bad”. The regions 
+with the most number of bridges rated as “good” are Region III 
+(503 bridges), Region IX (476 bridges), and Region VIII (362 bridges).        
+On the other hand, the regions with the most number of bridges                                                   
+rated as “bad” are Region II (16 bridges), Region IX (11 bridges), and 
+Region VI (9 bridges).
+Region Good Fair Poor Bad Total
+CAR 153 174 16 1 344
+NCR 99 191 11 2 303
+Region I 309 239 13 0 561
+Region II 274 186 24 16 500
+Region III 503 214 23 3 743
+Region IV-A 301 336 28 7 672
+Region IV-B 233 355 47 4 639
+Region V 147 167 7 6 327
+Region VI 293 312 76 9 690
+Region VII 335 402 31 5 773
+Region VIII 362 200 16 1 579
+Region IX 476 373 39 11 899
+Region X 268 142 8 5 423
+Region XI 138 161 6 3 308
+Region XII 206 117 7 0 330
+Caraga 264 169 20 2 455
+Total 4,361 3,738 372 75 8,546
+Table 11. Regional distribution of bridges by condition, 2021
+CAR = Cordillera Administrative Region; NCR = National Capital Region; DPWH = Department of 
+Public Works and Highways; BARMM = Bangsamoro Autonomous Region in Muslim Mindanao
+Note: The 2021 figures are as of November 4, 2021. As the DPWH dataset does not include 
+BARMM, this table does not have information on bridges in BARMM. 
+Source: DPWH (2021)
+Assessment of Road and Rail Infrastructure Quantity and Quality
+
+=====PAGE=====
+
+26
+Road and Rail Transport Infrastructure in the Philippines
+Railways
+The state of the country’s rail transport subsector has been stagnating 
+for decades. While the sector boasted a 1,000 km railway length in the 
+1970s, the operating railway length shrunk to 77 km in 2016. Only in 
+recent years has a more aggressive asset buildup been pursued through 
+new investments and reopening of old routes. By 2021, the total length 
+increased to 395 km. 
+The currently operating rail networks are (a) the PNR network 
+covering three operating sections, namely: PNR Metro Commuter Line, 
+PNR Inter-Provincial Commuter Line, and PNR Bicol Commuter Line 
+(Figure 7); and (b) the Metro Manila mass rail transit system consisting 
+of LRT-1, LRT-2, and MRT-3 lines (Figure 8).
+PNR network. The PNR, a government-owned and controlled 
+corporation, owns and operates a commuter line in Metro Manila 
+and a long-haul rail network outside the metropolis. The PNR Metro 
+Commuter Line stretches from Manila to Calamba, covering an 
+operational route length of 75.734 km. As of October 2022, its Metro 
+South Commuter service runs regular services between Tutuban (Manila) 
+and Alabang (Muntinlupa), with a late evening schedule from Tutuban 
+to Calamba (Laguna) and an early morning schedule from Calamba to 
+Tutuban. Meanwhile, its Metro North Commuter service runs regular 
+services between Governor Pascual (Malabon) and Tutuban (PNR 2022).
+The PNR Inter-Provincial Commuter Line has been newly 
+reopened. It ceased operating in 2013, and then a portion of it—particularly 
+the 44-km San Pablo (Laguna)–Lucena (Quezon) route—reopened on 
+June 26, 2022 (PNR 2022). On October 6, 2022, the reopened section 
+in Laguna was further extended from San Pablo to Calamba. The total 
+running time on the Calamba-Lucena route is 2 hours and 33 minutes 
+(GMA News 2022a).
+The PNR Bicol Commuter Line operates in the Bicol region. Its 
+current operational service is the Sipocot–Naga route, which consists of 
+37.07 km of railway length (PNR 2022).
+Table 12 shows the performance of the PNR trains in terms of 
+the number of trips and carried passengers. Data show a decline in the 
+number of train trips along the Metro North service route from 2020 to 
+2021, implying that there were trip cancellations. 
+
+=====PAGE=====
+
+Figure 7. The Philippine National Railways system
+Note: The entire stretch from Manila to Legaspi spans 478 kilometers, although some routes are 
+not operational. The operational routes are: from Governor Pascual station (near Caloocan on 
+the map) to Calamba for the PNR Metro Commuter Line; from Calamba to Lucena for the PNR 
+Inter-Provincial Commuter Line; and from Sipocot to Naga for the PNR Bicol Commuter Line. 
+Source: PNR (n.d.)
+ 
+Figure 8. Metro Manila mass rail transit service map
+LRT 1 = Light Rail Transit Line 1; LRT-2 = Light Rail Transit Line 2; MRT-3 = Metro Rail Transit Line 3
+Note: Apart from the LRT-1, LRT-2, and MRT-3, the map shows a portion of the Philippine 
+National Railways system that traverses Metro Manila and a portion of the MRT-7 that is under 
+construction as of 2022.
+Source: urbanrail.net (n.d.)
+
+=====PAGE=====
+
+28
+Road and Rail Transport Infrastructure in the Philippines
+In both the Metro South and Bicol service routes, the number 
+of train trips increased. However, the absolute number of passengers 
+and the average number of passengers per trip declined, suggesting 
+that commuters found better alternatives to the PNR trains as 
+pandemic-related mobility restrictions were gradually eased off.
+There has been no available assessment of the arrival and departure 
+performance factors 11 of PNR trains, but news articles over the years 
+describe how commuters have had to contend with poor rail services 
+such as congestion, poor quality and unsafe railway platforms, train 
+delays, and trip cancellations. 12 Delays and cancellations, which may be 
+due to signaling problems, the presence of garbage on rail tracks, and 
+derailments, sometimes happen without advance notice.13 
+Metro Manila mass rail transit systems. In Metro Manila, the 
+government, through the Light Rail Transit Authority (LRTA), 14 owns 
+two urban rail systems: LRT-1 (Green Line) and LRT-2 (Blue Line). 15 
+11 Arrival performance factor measures how closely a train adheres to its scheduled arrival time at a 
+station, while departure performance factor measures how closely a train adheres to its scheduled 
+departure time from a station.
+12 See, for example, Jaena (2019).
+13 Examples of commuter experiences can be read in news articles, such as in Leonen (2018), 
+Elemia (2019), Cordero (2020), Mallari (2020), and GMA News (2022b).
+14 A government corporation attached to the Department of Transportation.
+15 Although the systems are named “light rail transit”, they possess characteristics typical of a rapid 
+transit system.
+Type of 
+Service 
+(Commuter)
+ 
+Number of Train 
+Trips
+Number of Carried 
+Passengers
+Average Number of 
+Passengers per Trip
+2020 2021 2020 2021 2020 2021
+Metro South 10,551 11,706 3,879,923 3,081,424 368 263
+Metro North 6,334 5,268 902,139 492,417 142 93
+Bicol 1,793 1,797 284,066 224,242 158 125
+Total 18,678 18,771 5,066,128 3,798,083 271 202
+Table 12. Number of PNR train trips and carried passengers, 2020–2021
+PNR = Philippine National Railways
+Note: The Laguna–Quezon Inter-Provincial Commuter Line is not included because it reopened 
+only in 2022.
+Source: Commission on Audit (2022)
+
+=====PAGE=====
+
+29
+Assessment of Road and Rail Infrastructure Quantity and Quality
+LRT-1 is under an operation and maintenance contract with the private 
+Light Rail Manila Corporation (LRMC), which is also contractually obliged 
+to extend the line southwards. LRT-2 is being operated by the LRTA. 
+LRT-1 has 20 stations and runs along a 19.65 km route with a 
+general north-south direction, while LRT-2 has 13 stations and runs 
+along a 17.6 km route with a general east-west direction.
+The third urban rail system in Metro Manila, MRT-3 (Yellow Line), 
+is operated by the government but was built and is owned by the private 
+firm Metro Rail Transit Corporation. The facility has been leased by 
+the firm to the government through a build-lease-transfer contractual 
+arrangement that will end in 2025. Metrostar Express, 16 a unit under the 
+Department of Transportation (DOTr), is the operator. MRT-3 runs in a 
+north-south direction and has 13 stations stretched along a 16.9 km route.
+Table 13 shows the passenger traffic on the three Metro Manila 
+mass rail transit lines. Data periods are from 2010 to 2021 for LRT-1                                                                                                   
+and LRT-2, and from 2010 to 2020 for MRT-3. The trend shows a 
+reduction in passenger traffic in the years leading up to and during the 
+pandemic. However, passenger traffic for MRT-3 and LRT-2 started to 
+increase in 2021 and 2022, respectively.
+The load factor 17 data reveal severe rail congestion in LRT-1                              
+and MRT-3. In assessing load factor, a target average load factor of                                      
+60 percent can be applied as the benchmark, similar to studies funded                                                                                                     
+by the Japan International Cooperation Agency (JICA) on urban rail 
+transit systems (e.g., ALMEC Corporation 2014). Given this benchmark, 
+Figure 9 shows that LRT-1 and MRT-3 exhibited greater than 60 percent   
+load factors in most years, and LRT-2 also started to exhibit load factors                                            
+above 60 percent before the pandemic years of 2020–2021. Throughout 
+these years, commuters faced congestion and long queues.18
+16 Metrostar is not a government corporation but an operating unit that has no financial autonomy. 
+It remits its revenues in full to the treasury and funds its operating expenses through an annual 
+budget from the national government.
+17 Load factor measures the capacity utilization of transport services such as railways.
+18 See, for example, Morallo (2017) and Piad (2022).
+
+=====PAGE=====
+
+Year LRT-1 LRT-2 MRT-3
+2011 156.9 63.8 158.8
+2012 170.7 70.3 174.5
+2013 171.8 71.4 176.1
+2014 170.7 72.8 167.8
+2015 141.4 62.4 118.2
+2016 147.9 67 133.9
+2017 157 66 140.1
+2018 165.2 64.7 104.2
+2019 161.3 57 97.2
+2020 50.6 12.5 31.9
+2021 44.4 11.84 45.7
+2022 n.d. 27.83 98.3
+Table 13. Passenger traffic in Metro Manila mass rail transit lines 
+(in millions)
+n.d. = no data; LRT 1 = Light Rail Transit Line 1; LRT-2 = Light Rail Transit Line 2; MRT-3 = Metro 
+Rail Transit Line 3
+Note: The Philippine Statistical Yearbook 2021 (PSA 2021a) has LRT-1, LRT-2, and MRT-3 data up to 
+2020. To supplement the PSA data, the authors used the following sources: Statista (statista.com, 
+which has figures on the private company LRMC) for LRT-1 2021 data; LRTA Key Performance 
+Indicators webpage for LRT-2 data for 2021 and 2022; and Metrostar Express 2019 to 2022 daily 
+ridership reports for the MRT-3 2019 to 2022 data.
+Sources: DOTr -Metrostar Express (2022); PSA (2021a); LRTA (2022); Statista (2022)
+ 
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022
+ LRT-1  LRT-2  MRT-3
+Figure 9. Load factor in Metro Manila mass rail transit lines,
+ 2011–2022 (in %)
+LRT 1 = Light Rail Transit Line 1; LRT-2 = Light Rail Transit Line 2; MRT-3 = Metro Rail Transit Line 3
+Note: The data are incomplete because there are gaps in the published source. The Philippine 
+Statistical Yearbook 2021 (PSA 2021a) has LRT-1, LRT-2, and MRT-3 data up to 2020 only. 
+The yearbook notes that the 2020 data are only the average of January to March and 
+June to December monthly values. As there are missing data on MRT-3 for 2015 and 2016, 
+the authors filled these in with figures from the Philippine Statistical Yearbook 2019. Additionally, 
+the authors augmented the LRT-2 figures with 2021 and 2022 data from the LRTA Key 
+Performance Indicators webpage.
+Sources: PSA (2019, 2021a); LRTA (2022)
+
+=====PAGE=====
+
+31
+Comparison with other ASEAN countries
+The World Economic Forum (WEF) regularly publishes a report on the 
+competitiveness of global economies. The report’s Global Competitiveness 
+Index (GCI) ranks economies based on 103 indicators, of which 30 percent 
+of the indicators being assessed are derived from the Executive Opinion 
+Survey administered by WEF through partner institutes. 
+As of writing, the latest available rankings of 141 economies, 
+which account for 99 percent of the global GDP, are in The Global 
+Competitiveness Report 2019. 19 The GCI, which is now in its fourth version 
+(called GCI 4.0), looks at factors that determine productivity, based on                                                                
+the premise that the most important determinant of long-term economic 
+growth is productivity increase. Infrastructure is one of the 12 “pillars” 
+or main drivers of global competitiveness in the GCI framework. 
+The other pillars are institutions, information and communications 
+technology adoption, macroeconomic stability, health, skills, product 
+market, labor market, financial system, market size, business dynamism, 
+and innovation capability. 
+The GCI framework breaks down the 12 pillars into sub-pillars. 
+The sub-pillars of the infrastructure pillar are (a) transport and 
+(b) utilities. There are eight indicators under transport infrastructure: 
+road connectivity, quality of road infrastructure, railroad density, 
+efficiency of train services, airport connectivity, efficiency of air transport 
+services, liner shipping connectivity, and efficiency of seaport services. 
+On the other hand, there are four indicators under utility infrastructure: 
+electricity access, electricity supply quality, exposure to unsafe drinking 
+water, and reliability of water supply (WEF 2019). 
+The recent GCI ranking shows that the Philippines still lags 
+behind most of its peers in Southeast Asia in terms of the overall state of 
+infrastructure. In Figure 10, the Philippines ranks second from the bottom                                             
+19 Although the latest Global Competitiveness Report is The Global Competitiveness Report Special 
+Edition 2020: How Countries are Performing on the Road to Recovery, it does not contain rankings 
+for the GCI, as its focus is on assessing countries’ readiness for transformation after the pandemic. 
+The International Institute for Management Development (IMD), a business school in Switzerland, 
+released a more recent cross-country comparison through its IMD World Competitiveness                  
+Booklet 2022, but it covers a smaller set of countries—only 64. Among the Philippines’ peers in 
+ASEAN, only Indonesia, Malaysia, Singapore and Thailand are included in the IMD report. Moreover,               
+the road and rail dataset is less informative than that in The Global Competitiveness Report 2019,                      
+as it includes only two indicators: road network density and railroad network density. 
+Assessment of Road and Rail Infrastructure Quantity and Quality
+
+=====PAGE=====
+
+32
+Road and Rail Transport Infrastructure in the Philippines
+(or the second worst-ranked) among the nine ASEAN members. 20 Of the 
+141 economies in the report, the Philippines ranks 96th in infrastructure 
+competitiveness. Its average score for the infrastructure pillar stands at 
+57.8 (on a scale of 0 to 100). 
+Figures 11 and 12 further show the country’s standing at the 
+sub-pillar level. In the transport infrastructure sub-pillar, the Philippines                                             
+is at the bottom of the ASEAN ranking (Figure 11). The Philippines has                          
+a score of 41.5, which is the average of its scores for the eight indicators                       
+of transport infrastructure competitiveness. Globally, it ranks 102nd 
+among 141 economies.
+The country’s road and rail infrastructure, in particular, can be 
+compared with that of other countries by looking further at the rankings 
+and scores of four out of the eight indicators under the transport 
+infrastructure sub-pillar. These four indicators are road connectivity, 
+quality of road infrastructure, railroad density, and efficiency of train 
+services. Among the eight ASEAN countries included in the ranking, the 
+Philippines ranks third from the bottom in road connectivity (Figure 12). 
+Given its score of 51.6, the country places 125th among 141 economies.
+20 Myanmar was not included in The Global Competitiveness Report 2019.
+95.4
+78
+70.1 67.8 67.7 65.9
+59.2 57.8 54.9
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+Singapore Malaysia Brunei
+Darussalam
+Thailand Indonesia Viet Nam Lao PDR Philippines Cambodia
+Average score (0–100), [Rank/141]
+Infrastructure Pillar[1]
+[35]
+[58] [71] [72] [77]
+[93] [96] [106]
+Figure 10. ASEAN rankings in the infrastructure pillar of the Global
+ Competitiveness Index
+Note: The numbers in brackets represent each country’s global ranking out of 141 economies. The 
+numbers below the rankings indicate each country’s infrastructure score, which is the average of 
+its transport and utility scores. 
+Source: WEF (2019)
+
+=====PAGE=====
+
+91.7
+66.4
+56.8 56.1 52.2
+47.8 45.3 42.4 41.5
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+Singapore Malaysia Thailand Indonesia Viet Nam Brunei
+Darussalam
+Lao PDR Cambodia Philippines
+Average score (0–100), [Rank/141]
+Transport Infrastructure Sub-pillar
+[1]
+[29]
+[53] [55] [66]
+[77] [87] [96] [102]
+Figure 11. ASEAN rankings in the transport infrastructure sub-pillar of the   
+ Global Competitiveness Index
+Note: The numbers in brackets represent the countries’ rankings out of 141 economies, while the 
+numbers below the rankings indicate the averages of their respective scores for the transport 
+infrastructure sub-pillar.
+Source: WEF (2019)
+80
+63.3 61.9 59.8
+51.6 51.5
+40
+0
+20
+40
+60
+80
+100
+Thailand Brunei
+Darussalam
+Viet Nam Cambodia Indonesia Philippines Lao PDR Malaysia
+Index score (0–100), [Rank/141]
+Road Connectivity
+[54] 
+[93] [104]
+66.5
+[107] [109]
+[125] [126]
+[133]
+Figure 12. ASEAN rankings in road connectivity
+Note: The score on the road connectivity index is based on two elements: (1) the average speed 
+of a driving itinerary connecting an economy's 10 or more largest cities, which account for at 
+least 15 percent of the economy’s total population; and (2) the road straightness in the itinerary. 
+Road straightness corresponds to the ratio of the sum of driving distances between each city to 
+the sum of "crow-fly distances" (i.e., distance measured in a straight line) between each city in the 
+itinerary. The road connectivity indicator does not apply to Singapore; therefore, Singapore is not 
+included in the ranking.
+Source: WEF (2019)
+
+=====PAGE=====
+
+34
+Road and Rail Transport Infrastructure in the Philippines
+On the quality of road infrastructure, the Philippines again ranks 
+sixth among the nine ASEAN countries in Figure 13. Its score of 3.7 puts               
+it at 88th among 141 economies.
+For railroad density, the indicator used is “kilometer of railroad                   
+per 1,000 km 2 of land”. This indicator is applicable to six ASEAN 
+countries. Among them, the Philippines ranks at the bottom (Figure 14), 
+placing 91st globally with a railroad density of 1.7 km of railroads per 
+1,000 km2 of land.
+Similarly, the Philippines is at the bottom of the rankings for train 
+service efficiency among the same six ASEAN countries (Figure 15). 
+With a score of 2.4 (on a scale of 1 [among the worst] to 7 [among the 
+best]), the Philippines ranks 88th in the world.
+By benchmarking the country against its ASEAN neighbors                   
+for different indicators, one can validate what users of road and rail 
+transport infrastructure in the Philippines have long been experiencing: 
+a deficient and inferior infrastructure. The Philippines still has some 
+catching up to do in improving the quantity and quality of its road and 
+rail transport infrastructure. This necessitated the massive infusion                           
+of public investments in infrastructure under past administrations.                                                         
+Figure 13. ASEAN rankings in quality of road infrastructure
+Note: The scores for the quality of road infrastructure are based on responses to the 
+Executive Opinion Survey question: “In your country, what is the quality (extensiveness and 
+condition) of road infrastructure?” Scores range from 1 (extremely poor, or among the worst 
+in the world) to 7 (extremely good, or among the best in the world). The final scores are either 
+the 2018–2019 weighted average or the most recent period available. The World Economic Forum 
+has placed more weight to the year with the larger sample size and the most recent sample.
+Source: WEF (2019)
+6.5
+5.3
+5
+4.4 4.2
+3.6 3.4
+0
+1
+2
+3
+4
+5
+6
+7
+Singapore Malaysia Brunei
+Darussalam
+Thailand Indonesia Philippines Lao PDR Cambodia Viet Nam
+Survey score (1–7), [Rank/141]
+Quality of Road Infrastructure
+[1] 
+[19] 
+[32] 
+[55] [60]
+[88] [89]
+3.7 3.7
+[97] [103]
+
+=====PAGE=====
+
+281.5
+8.7 7.6 6.8 2.6 1.7
+0
+50
+100
+150
+200
+250
+300
+Singapore Thailand Viet Nam Malaysia Indonesia Philippines
+Density (km/1,000 km2), [Rank/141]
+[1] 
+[55] [58] [63] [85] [91]
+Figure 14. ASEAN rankings in railroad density
+Note: The primary sources for data on countries’ kilometers of railroads per 1,000 km2 of land 
+are the World Development Indicators database of The World Bank Group (2020) and national 
+sources. Given the definition, the indicator does not apply to Brunei Darussalam, Lao People’s 
+Democratic Republic, Cambodia, and Myanmar.
+Source: WEF (2019)
+5.8
+5.1
+4.7
+3.6
+2.8
+2.4
+0
+1
+2
+3
+4
+5
+6
+7
+Singapore Malaysia Indonesia Viet Nam Thailand Philippines
+Survey results (1–7), [Rank/141]
+[5] 
+[13] 
+[19] 
+[54] 
+[75] 
+[88]
+Figure 15. ASEAN rankings in efficiency of train services
+Note: The scores for the efficiency of train services are based on responses to the Executive 
+Opinion Survey question: “In your country, how efficient (i.e., frequency, punctuality, speed) are 
+train transport services?” Scores range from 1 (extremely inefficient, or among the worst in the 
+world) to 7 (extremely efficient, or among the best in the world). The final scores are either the 
+2018–2019 weighted average or the most recent period available. The World Economic Forum has 
+placed more weight to the year with the larger sample size and on the most recent sample.
+Source: WEF (2019)
+
+=====PAGE=====
+
+36
+Road and Rail Transport Infrastructure in the Philippines
+In the 2010–2016 development planning period, the target for infrastructure 
+investment was set at 5 percent of GDP. In the 2017–2022 development 
+planning period, the target was further raised to 7 percent of GDP. 
+As the country’s recent progress in the infrastructure public 
+investment program has not yet been taken into account in the 2019 GCI 
+rankings, government implementing agencies and regulators may 
+consider replicating the benchmarking done in this study when the next 
+period’s GCI rankings come out. The results will surely be useful to 
+policymakers and decision-makers.
+Planning, Programming, and Spending Targets 
+vis-á-vis Achievements
+This section revisits the targets set by the Philippine government in the 
+planning, investment programming, and expenditure programming 
+documents for the rail and road transport infrastructure. It also examines, 
+based on available data, what has been achieved after the implementation  
+of the expenditure programs.
+Planning–programming–budgeting–implementation linkages
+Figure 16 illustrates the ideal program or project cycle as interlinked 
+stages of planning, programming, budgeting, implementation, and 
+monitoring and evaluation. The cycle starts with planning, whether 
+for national-level or LGU-level projects. Road and rail sectoral plans 
+contained in the Philippine Development Plan are prepared through the 
+stewardship of NEDA, with inputs from implementing agencies such as 
+the DPWH and the DOTr. At the LGU level, the infrastructure plan is 
+formulated as a component of the LGU’s Comprehensive Development 
+Plan, one of the mandatory plans under the Local Government Code. 
+The LGU planning office takes charge of the plan, with oversight from 
+the DILG. Consultations with the Regional Development Council 
+(RDC) are required if the plans involve cooperation between two or 
+more provinces.
+Targets and strategies in the development plans are then 
+translated into investment programs—specifically, public investment 
+programs—or the project “wish list” of every administration, whether at 
+the national or LGU level. 
+
+=====PAGE=====
+
+     National-level projects LGU-level projects 
+•Implementing 
+agencies
+•M&E units of
+implementing 
+agencies
+•NEDA 
+Board-ICC
+•RDC (in 
+some cases)
+•DBM
+•Congress
+•Implementing 
+agencies
+•NEDA
+Planning
+Programming 
+and 
+Budgeting Implementati
+on
+Monitoring and 
+Evaluation
+•LGU
+implementing 
+unit (e.g., LGU
+engineering 
+office)
+•M&E units of
+implementing 
+agencies
+•LGU budget
+office
+•Sanggunian 
+(local council)
+•LGU planning
+office
+•DILG
+•RDC (in some
+cases)
+Planning
+Programming 
+and 
+Budgeting Implementati
+on
+Monitoring and 
+Evaluation
+Figure 16. Planning–programming–budgeting–implementation linkages 
+NEDA = National Economic and Development Authority; ICC = Investment Coordination Committee; RDC = Regional Development Council; 
+DBM = Department of Budget and Management; LGU = local government unit; M&E = monitoring and evaluation; DILG = Department of the Interior 
+and Local Government
+Source: Authors' interpretation of existing practices
+
+=====PAGE=====
+
+38
+Road and Rail Transport Infrastructure in the Philippines
+At the national level, the heads of implementing agencies are 
+responsible for approving projects that cost less than PHP 2.5 billion. 
+Projects worth PHP 2.5 billion21 or more, whether funded by government 
+budget or official development assistance (ODA), must go through 
+various levels of approval. These projects first need approval from 
+the ICC, a committee under the NEDA Board, and then from the 
+NEDA Board itself. In some cases, the ICC requires RDC endorsement 
+before granting full approval, prompting the RDC to review the 
+proposed project. The approved national government projects are then 
+consolidated by the Department of Budget and Management (DBM) and 
+included in the President’s proposed budget. Congress deliberates on the 
+President’s proposed budget and, after some revisions, drafts the General 
+Appropriations Bill. 
+The Congress-approved version of the budget goes up to the 
+President, who may veto certain budgetary items. Upon the President’s 
+approval, the bill becomes the General Appropriations Act (GAA).22 
+At the LGU level, programming is performed within the LGU itself 
+through the leadership of the local budget office. The local expenditure 
+program is deliberated and approved by the local council called Sanggunian . 
+The local chief executive may veto items in the Sanggunian-approved 
+budget, and the Sanggunian, in turn, may override the veto of the local 
+chief executive via a two-thirds vote by all its members.
+Budget execution then happens during the implementation 
+stage. Some form of monitoring (e.g., construction monitoring in the 
+case of civil works) is conducted during the implementation stage, 
+but it is worthwhile to highlight that monitoring and evaluation of 
+project utilization and impact can be a separate stage. Monitoring and 
+evaluation should be conducted even after implementation has ended 
+to provide feedback for the next cycle of planning for developmental 
+objectives and interventions.
+21 There used to be exceptions to this threshold under the old public-private partnerships (PPP) law, 
+Republic Act (RA) 7718. The old law required that PPP projects costing more than PHP 300 million 
+be elevated to the NEDA Board for approval, and that projects under the Build-Own-Operate 
+scheme, regardless of amount, be approved by the President. The newly enacted RA 11966 
+raised the PPP cost threshold needing NEDA Board approval to PHP 15 billion. Projects seeking                                         
+national government borrowing or guarantees, covered by RA 4860 (as amended) and RA 8182                       
+(as amended), also have to go through ICC and NEDA Board approval.
+22 Note that even ODA-funded projects are included in the General Appropriations Act.
+
+=====PAGE=====
+
+39
+Planning, Programming, and Spending Targets vis-á-vis Achievements
+Targets and achievements
+PDP targets and achievements
+Cognizant of how adequate and quality infrastructure serves as the 
+foundation for sustainable development, previous administrations 
+aimed to accelerate infrastructure development. To achieve this, the 
+PDP 2017–2022 sought to increase the share of public infrastructure 
+spending in GDP from 5.1 percent in 2016 (baseline) to 7.4 percent                 
+by the end of the plan period (NEDA 2017). All implementing agencies’ 
+public investment programming and specific project identification were 
+then anchored on this major strategy.
+Regarding the desired results in the road and rail transport 
+subsectors, the first edition of the PDP 2017–2022  set the quantitative 
+targets listed in Table 14.
+However, data on the outcomes based on the latest targets are 
+not included in the Statistical Indicators on Philippine Development 
+(StatDev). The StatDev, which is maintained by the PSA, shows the 
+likelihood of achieving the economic and social development goals set 
+forth in the PDP. At the time of writing, the latest StatDev monitoring 
+report focused on the accomplishments in the year 2021 (PSA 2021c). 
+Target Indicators Base 
+Year
+Baseline 
+Value
+End of Plan 
+Target (2022)
+Road Transport
+International Road Roughness Index in 
+national primary roads achieved
+2015 4.62 3.0
+Rail Transport
+Optimal capacity in train systems achieved, in 
+passengers per square meter
+Philippine National Railways (optimal 
+capacity = 6 passengers per square meter)
+2015 6 6
+Light Rail Transit Line 2 (optimal 
+capacity = 4 to 5 passengers per 
+square meter)
+2015 5 4 to 5
+Table 14. PDP 2017–2022 targets in the road and rail transport subsectors
+PDP = Philippine Development Plan
+Source: NEDA (2017)
+
+=====PAGE=====
+
+40
+Road and Rail Transport Infrastructure in the Philippines
+The DPWH is the agency that reports on the attained road 
+roughness. Its latest survey on the International Roughness Index (IRI) 
+was in 2019, which showed that the national average IRI deteriorated to                   
+4.68 in 2019 (Table 15) relative to the baseline of 4.62 in 2015 (Table 14). 
+Moreover, road segments in the following regions have IRI scores that 
+categorize them as being in “poor” condition (i.e., average IRI of greater 
+than 5): CAR, Region VI (Western Visayas), Region IX (Zamboanga 
+Peninsula), Region XI (Davao), and Region XII (SOCCSKSARGEN).
+Region Average
+CAR 5.83
+NCR 4.91
+Region I 3.75
+Region II 4.56
+Region III 3.63
+Region IV-A 3.34
+Region V 3.39
+Region VI 5.02
+Region VII 4.58
+Region VIII 4.63
+Region IX 5.07
+Region X 4.31
+Region XI 5.24
+Region XII 5.16
+Caraga 4.37
+Nationwide average 4.68
+Table 15. Average International Roughness Index (IRI) per region in 2019
+CAR = Cordillera Autonomous Region; NCR = National Capital Region; DPWH = Department of 
+Public Works and Highways; BARMM = Bangsamoro Autonomous Region in Muslim Mindanao
+Notes:
+1. Road quality classification is based on the average IRI:
+• 1 to 3 = road segment is in “good” condition
+• greater than 3 up to 5 = road segment is in “fair” condition
+• greater than 5 up to 7 = road segment is in “poor” condition
+• greater than 7 = road segment is in “bad” condition
+2. The DPWH Atlas webpage states that the data are as of 18 October 2021. However, the last 
+roughness survey done was in 2019, according to the DPWH; thus, the reported indexes in the 
+2021 DPWH Atlas are essentially as of 2019. 
+3. The survey for IRI per region is for primary roads. Region IV-B is not included in the survey 
+because it has no primary roads. BARMM is also not included because the baseline roughness 
+data of BARMM is yet to be established (based on discussions with Mr. Ivan Noel C. delos Reyes 
+of the Statistics Division, Planning Service, DPWH via email on December 27, 2021.)
+Source: DPWH (2021)
+
+=====PAGE=====
+
+41
+Then, there are also the targets for the train system’s optimal 
+capacity. It should be noted that the achievements vis-à-vis targets for the 
+indicators mentioned in Table 14 are not being reported by the DOTr, the 
+PNR, or the LRTA. Additionally, the target for the PNR system is not                      
+useful because it did not aim for improvement; that is, the 2015 baseline                                                                                                                                         
+of six passengers per square meter is the same target used for 2022. 
+Commuters continue to lament the train delays, long queues, and congestion.
+The Updated PDP 2017–2022, initially intended as a midterm 
+update of the plan but released late (i.e., in February 2021) due to 
+the pandemic, revised the indicators and targets for the road and rail 
+transport subsectors. Table 16 lists the amended targets.
+The updated PDP aims to reduce travel times and road accidents                            
+in the road transport subsector. For the rail transport subsector,                                                                                    
+the PDP target is to increase the share of passenger trips via rail in 
+Metro Manila. 
+Using data from Table 16, one can easily calculate and conclude 
+the travel time targets for the key corridors, except for Metro Manila, 
+as follows: a 16-17 percent reduction in travel time from 2016 to 2020; 
+a 5 percent travel time reduction in 2021; and a 5 percent travel time 
+reduction in 2022. These numbers suggest that the target-setting was 
+overly simplistic. The method should have been more systematic and 
+rational, backed by location-specific interventions that can result in 
+variations in how travel times could be reduced per corridor. 
+The PDP targets for the Metro Manila corridor are also unhelpful. 
+From 2016 to 2020, the target for Metro Manila was, oddly enough, a 
+5 percent increase in travel time. The target for 2021 was an insignificant 
+0.3 percent decrease in travel time, while the target for 2022 did not 
+require a decrease in travel time. These targets reflect haphazard planning 
+of sectoral developmental targets. 
+Were these targets reached? The 2021 StatDev monitoring report 
+revealed that the target travel times for the key corridors (except Metro 
+Manila) were not achieved (Table 17).
+Planning, Programming, and Spending Targets vis-á-vis Achievements
+
+=====PAGE=====
+
+Base 
+Year
+Baseline 
+Value
+Targets
+2020 2021 2022 End of Plan
+Road transport
+Travel time (decreased) via land per key corridor (in hours)
+Metro Manila 2016 2.97 3.12 3.11 3.11 3.11
+N1/Pan–Philippine Highway (Laoag–Zamboanga) 2016 61.12 50.94 48.39 45.84 45.84
+Manila–Baguio 2016 7.04 5.86 5.57 5.28 5.28
+Manila–Pagudpud 2016 13.36 11.13 10.58 10.02 10.02
+Manila–Cagayan 2016 12.11 10.09 9.59 9.08 9.08
+Manila–Clark 2016 2.8 2.34 2.22 2.1 2.1
+Clark–Subic 2016 2.09 1.75 1.66 1.57 1.57
+Manila–Batangas 2016 3.46 2.88 2.74 2.6 2.6
+Iloilo–Capiz 2016 2.62 2.18 2.07 1.96 1.96
+Surigao–Davao 2016 7.1 5.92 5.62 5.33 5.33
+Butuan–Iligan City 2016 5.8 4.83 4.59 4.35 4.35
+Cagayan de Oro–Davao City 2016 5.7 4.75 4.51 4.27 4.27
+Bacolod–Dumaguete–Bayawan 2016 8.46 7.05 6.7 6.35 6.35
+Danao–Cebu–Santander 2016 4.61 3.85 3.65 3.46 3.46
+Road traffic accident rate reduced (in number of accidents 
+per 100,000 population) - incidents of accidents 2016 10.7 10 10 10 10
+Rail transport
+Passenger trips via rail in Metro Manila increased (in % share to 
+total passenger trips in Metro Manila, cumulative) 2014 11 16 17 19 19
+Table 16. Updated PDP 2017–2022 targets in the road and rail transport subsectors
+PDP = Philippine Development Plan; N1 = National Route 1
+Source: NEDA (2021a)
+
+=====PAGE=====
+
+43
+Planning, Programming, and Spending Targets vis-á-vis Achievements
+The StatDev monitoring data do not include figures on the 
+reduction of road traffic accidents. However, some insights can be gleaned 
+from other sources. First, in Table 16, the baseline value of 10.7 accidents                   
+per 100,000 population in 2016 may have been underestimated, given                         
+that the PSA OpenSTAT’s (PSA 2022) calculation of the road fatality                
+rate per 100,000 population in 2016 was already high at 10.9. Second, 
+although the PSA OpenSTAT reported a drop in the fatality rate to 8.0                  
+in 2020, one still cannot conclude that the country met the PDP target                 
+for the road transport subsector since fatality figures are just a subset                  
+of the road accident data.
+It is also unlikely that the PDP targets have been met if one were 
+to consider the high number of traffic vehicular accident-related injuries 
+reported by the Department of Health (DOH) Online National Electronic 
+Baseline Value 
+(in 2016)
+Targets Results
+2020 2021 2020 2021
+Road transport
+Travel time (decreased) via land per 
+key corridor (in hours)
+N1/Pan–Philippine Highway 
+(Laoag-Zamboanga) 61.12 50.94 48.39 64.53 62.4
+Manila–Baguio 7.04 5.86 5.57 6.97 6.23
+Manila–Pagudpud 13.36 11.13 10.58 12.52 11.98
+Manila–Cagayan 12.11 10.09 9.59 13.11 12.55
+Manila–Clark 2.8 2.34 2.22 3.04 2.45
+Clark–Subic 2.09 1.75 1.66 2.38 2.28
+Manila–Batangas 3.46 2.88 2.74 3.22 3.02
+Iloilo–Capiz 2.62 2.18 2.07 2.49 2.48
+Surigao–Davao City 7.1 5.92 5.62 7.37 7.6
+Butuan–Iligan City 5.8 4.83 4.59 5.79 5.94
+Cagayan de Oro–Davao City 5.7 4.75 4.51 5.4 6.32
+Bacolod–Dumaguete–Bayawan 8.46 7.05 6.7 8.34 7.98
+Danao–Cebu–Santander 4.61 3.85 3.65 5.06 4.49
+Table 17. Travel time targets versus results in key road corridors (in hours), 
+ 2020–2021
+N1 = National Route 1
+Source: PSA (2021c)
+
+=====PAGE=====
+
+44
+Road and Rail Transport Infrastructure in the Philippines
+Injury Surveillance System (ONEISS). Note that the ONEISS dataset 
+includes only injuries reported to hospitals and infirmaries nationwide. 
+It does not yet capture all traffic-related accidents (since some of these 
+accidents do not necessarily result in injuries). 
+In 2021, the ONEISS reported a total of 30,763 injuries due to 
+transport vehicular accidents (DOH 2022). At the projected population 
+of 110,198,654 in 2021 (PSA 2021b), the indicator “injury due to traffic 
+vehicular accidents per 100,000 population” (which is a subset of 
+the indicator “accidents per 100,000 population”) can be estimated 
+at 27.92. Such calculation suggests that the PDP target of 10 accidents 
+per 100,000 population in 2021 was not achieved. 
+There are no indications from the StatDev report that the updated 
+PDP target for the rail transport subsector (i.e., to increase the share 
+of passenger trips via rail in Metro Manila) was ever achieved. The 
+target was more likely not met since the passenger traffic in the three 
+Metro Manila rapid rail transit lines has been declining in recent years. 
+As seen in Table 13, the decline in passenger trips via rail started even 
+before the pandemic: LRT-2 and MRT-3 traffic started declining in 2018, 
+and LRT-1 traffic started declining in 2019. 
+In terms of policy targets, the PDP 2017–2022  (i.e., both the first 
+and updated editions) pushed for the enactment of a National Transport 
+Policy and the creation of an independent regulatory body for railways 
+(along with independent regulatory bodies for airports and seaports). 
+In pushing for the National Transport Policy, the government 
+went so far as to issue a NEDA Board resolution on September 12, 2017, 
+to adopt such a policy. The implementing rules and regulations (IRR) 
+for the proposed policy were approved on December 14, 2018, and were 
+supposed to take effect 15 days after publication in the Official Gazette 
+and a newspaper of general circulation. However, the IRR was published                
+only on December 30, 2019—over a year after its approval. The IRR took 
+effect on January 14, 2020. 
+Meanwhile, the plan to enact a law creating an independent 
+regulator for the railway subsector was also not achieved. However, 
+Executive Order (EO) 96 (s. 2019) established the Railways Institute as an 
+interim solution. EO 96 specifically aims to ensure that railway personnel 
+have the competence and comply with standards on the safe operation 
+and maintenance of railways.
+
+=====PAGE=====
+
+45
+The PDP 2017–2022 also promised efficient coordination 
+among government agencies and stakeholders. For road projects, 
+the plan articulated that “there will be greater coordination among 
+DPWH, telecommunication companies, WDs [water districts], electric 
+cooperatives, or distribution companies on projects, particularly on road 
+widening that requires the transfer of affected utility lines” (NEDA 2017). 
+Despite the lofty aim of improving interagency coordination, there 
+remain many cases of road expansion projects that have been completed 
+but left utility posts obstructing the roads and posing safety hazards 
+to vehicles.23
+Evolution of the Public Investment Program
+To realize the developmental objectives established in the PDP,                   
+projects have to be programmed for the plan period. In the case 
+of the PDP 2017–2022, the programmed projects are contained in a 
+document called the Public Investment Program (PIP) 2017–2022. 
+The programmed investments in the document are organized by PDP 
+thematic chapters. 
+At the start of the plan period, the total programs corresponding                
+to infrastructure (as found in Chapter 19 of the PDP 2017–2022)                   
+consisted of 7,816 projects with a total cost of PHP 7,380 billion.                        
+In the 2021 update of the PIP 2017–2022, the infrastructure investment 
+program had 5,586 projects with a total cost of PHP 3,123 billion 
+(NEDA 2021b). The transport sector had the highest share (74%) in the 
+infrastructure investment program (Figure 17).24
+Figure 18 shows the total public investment program for 
+infrastructure by source of financing. Note that the majority of the 
+projects are financed using national government funds.
+23 See, for example, Manahan (2020) and Menianao (2022).
+24 The information on the shares of road and rail transport subsectors in the infrastructure 
+investment program, however, is not readily available. The authors attempted to request for the 
+information from NEDA, but the database provided lacked codes for the subsectors of the transport 
+sector. As there are 5,586 infrastructure projects in the database, determining the subsector 
+categorization based on the project titles alone would have been very time-consuming. Any 
+unofficial categorization could make the analysis prone to errors.
+
+=====PAGE=====
+
+74.4%
+12.9%
+3.2%
+1.8% 5.0% 2.7%
+Transport Water resources ICT Power Social Others
+Figure 17. Philippine public investment program for infrastructure 
+ 2017–2022 by sectoral shares
+ICT = information and communications technology
+Note: “Others” include urban/heritage renewal projects, government buildings, and 
+multipurpose facilities.
+Source: NEDA (2021b)
+62.3%
+10%
+0.4%
+26.1%
+0.8% 0.4%
+National government funds ODA loan ODA grant PPP GOCC/GFI Others
+Figure 18. Philippine public investment program for infrastructure 
+ 2017–2022 by source of financing 
+GFI = government financing institution; GOCC = government-owned and controlled corporation; 
+ODA = official development assistance; PPP = public-private partnership 
+Note: “Others” include internally generated income of state universities and colleges and other 
+special purpose funds.
+Source: NEDA (2021b)
+
+=====PAGE=====
+
+47
+Planning, Programming, and Spending Targets vis-á-vis Achievements
+The total public investment program for infrastructure, as 
+visualized in Figure 18, corresponds to the Build, Build, Build Program 
+of the Duterte administration. However, government reports have more 
+favorably cited the Infrastructure Flagships Projects (IFP) list, which is 
+a subset of the Build, Build, Build Program that focused on major (or 
+banner) projects of the previous administration. Naturally, the IFP 
+received more intense scrutiny from stakeholders, and the government 
+had often been criticized for the frequent revision of the list.25 Table 18 
+lists the road and rail transport projects in the May 2021 update of the IFP.
+By the end of the previous administration, only four infrastructure 
+flagship projects were completed, namely: 
+• LRT-2 East Extension
+• Metro Manila Skyway Stage 3
+• Bonifacio Global City–Ortigas Center Link under the Metro 
+Manila Logistics Network Project
+• China Grant Bridges under the Metro Manila Logistics 
+Network Project 
+Projects under the category “Ongoing projects for completion by 
+2021” in Table 18 were not completed on time. The 2021 Regional Project 
+Monitoring and Evaluation System (RPMES) Report for Region XII shows 
+that the Surallah–T’Boli–San Jose Road was not completed in 2021 and 
+was made the subject of RPMES problem-solving sessions in 2022. 
+The RPMES-XII recorded slippages of -3.50 percent for Package E and 
+-31.20 percent for Package A of this project (NEDA RO XII 2022). 
+Similarly, the Samar Pacific Coastal Road Project was not fully 
+completed in 2021. The DPWH was able to finish only the major 
+components of this project such as the 161-meter Simora Bridge and the 
+concreting of 8 km of the road project. The bridge and road segments 
+were opened to the public on June 27, 2022 (DPWH 2022b). 
+25 See, for example, Rey (2021). 
+
+=====PAGE=====
+
+Project Title Implementing 
+Agency
+Total Project Cost 
+(in PHP million)
+Funding Source
+Completed  
+LRT-2 East Extension DOTr 9,759.31 ODA (Japan)
+Metro Manila Skyway Stage 3 DPWH/TRB 65,390.00 STOA/PPP
+Metro Manila Logistics Network: Bonifacio Global City–Ortigas          
+Center Link Road Project 
+DPWH 5,723.90 GAA
+Metro Manila Logistics Network: China Grant Bridges:                               
+(a) Binondo–Intramuros Bridge; (b) Estrella–Pantaleon Bridge 
+DPWH 5947.10 ODA (China)
+Ongoing projects for completion by 2021  
+Surallah–T’Boli–San Jose Road, South Cotabato DPWH 3,473.00 GAA
+Samar Pacific Coastal Road Project DPWH 1,165.96 ODA (Korea)
+Ongoing projects for completion by 2022  
+Sindangan–Bayog–Lakewood Road, Zamboanga del Sur and            
+Zamboanga del Norte 
+DPWH 5,133.01 GAA
+Boracay Circumferential Road DPWH 1,940.00 GAA
+NLEX-SLEX Connector Road DPWH 23,302.00 PPP (Unsolicited)
+Cagayan de Oro Coastal Road DPWH 3,166.53 GAA
+C5 Southlink Expressway Project DPWH/TRB 12,645.00 STOA/PPP
+Southeast Metro Manila Expressway Project DPWH/TRB 45,290.00 STOA/PPP
+NLEX Harbor Link Extension to Anda Circle DPWH/TRB 12,000.00 STOA/PPP
+Table 18. Road and rail transport projects in the Infrastructure Flagship Projects list (May 2021 update)
+
+=====PAGE=====
+
+Project Title Implementing 
+Agency
+Total Project Cost 
+(in PHP million)
+Funding Source
+Ongoing projects for completion by 2023 and beyond  
+MRT-7 DOTr 75,000.00 PPP (Unsolicited)
+MRT-3 Rehabilitation Project DOTr 21,966.00 ODA (Japan)
+North South Commuter Railway (PNR North 1) DOTr 149,130.00 ODA (Japan)
+Manila Metro Line 1 Cavite Extension (Baclaran - Niog, Bacoor)              
+(or the LRT-1 Cavite Extension Project) 
+DOTr 64,915.00 ODA (Japan)/ PPP
+Arterial Road Bypass Project Phase III (Plaridel Bypass) DPWH 5,260.65 ODA (Japan)
+Davao City Bypass Construction Project DPWH 46,805.00 ODA (Japan)
+Bacolod-Negros Occidental Economic Highway DPWH 8,095.00 GAA
+Camarines Sur High-Speed Highway Project DPWH 9,235.00 GAA
+Pasacao–Balatan Tourism Coastal Highway DPWH 14,972.29 GAA
+Improving Growth Corridors in Mindanao Road Sector Project DPWH 25,257.00 ODA (ADB)
+Davao City Coastal Road Project, including Bucana Bridge DPWH 28,265.00 GAA/ODA (China)
+Southern Luzon Expressway Toll Road 4 DPWH/TRB 13,100.00 STOA/PPP
+PNR South Long Haul DOTr 175,318.00 ODA (China)
+North South Commuter Railway Extension (PNR North 2,                     
+PNR South Commuter)
+DOTr 628,420.00 ODA (ADB, Japan)
+Table 18 (continued)
+
+=====PAGE=====
+
+Project Title Implementing 
+Agency
+Total Project Cost 
+(in PHP million)
+Funding Source
+Mindanao Rail Project Phase 1 DOTr 81,686.00 ODA (China)
+LRT-2 West Extension DOTr 10,120.00 GAA
+Metro Manila Subway Project Phase 1 DOTr 356,974.00 ODA (Japan)
+MRT-4 DOTr 49,841.00 ODA (ADB)
+Panguil Bay Bridge DPWH 7,375.00 ODA (Korea)
+Metro Manila Priority Bridges for Seismic Improvement Project DPWH 7,933.00 ODA (Japan)
+Metro Manila Logistics Network: Pasig River and Manggahan Floodway 
+Bridges Construction Project – (a) North and South Harbor Bridge;        
+(b) Palanca-Villegas Bridge; (c) East-West Bank Bridge 2 
+DPWH 15,845.84 ODA (China)
+Samal Island–Davao City Connector Bridge DPWH 23,040.00 ODA (China)
+Road Network Development Project in Conflict Affected Areas in 
+Mindanao DPWH 12,862.75 ODA (Japan)
+Metro Manila BRT Line 1 (Quezon Ave) DOTr 5,463.00 ODA (WB)
+Subic Clark Railway DOTr/BCDA 50,031.00 ODA (China)
+Metro Manila Logistics Network: Pasig River and Manggahan Floodway 
+Bridges Construction Project – (a) J.P. Rizal–Lopez Jaena Bridge (Marikina 
+River); (b) J.P. Rizal–St. Mary Bridge (Marikina River); (c) Marikina–Vista 
+Real Bridge (Marikina River) 
+DPWH 9,163.00 ODA (ADB)
+Cebu-Mactan Bridge and Coastal Road Construction Project DPWH 76,413.00 ODA (Japan)
+Panay–Guimaras Negros Bridge Phase 1 DPWH 65,701.16 ODA (TBD)
+Bataan–Cavite Interlink Bridge DPWH 175,656.25 ODA (TBD)
+Table 18 (continued)
+
+=====PAGE=====
+
+Project Title Implementing 
+Agency
+Total Project Cost 
+(in PHP million)
+Funding Source
+Projects in the Pipeline (still completing government approvals)  
+Iconic Bridge Projects for Socio Economic Development DPWH 5,963.00 ODA (UK)
+Panglao–Tagbilaran City Offshore Connector Bridge DPWH 6,797.96 ODA (China)
+Davao City Expressway DPWH 80,650.52 ODA (China)
+Metro Cebu Expressway Project DPWH 26,625.00 PPP/GAA
+Quezon–Bicol Expressway DPWH 87,296.00 PPP
+Cavite–Tagaytay–Batangas Expressway Project DPWH 29,918.61 PPP (Unsolicited)
+TPLEX Extension Project DPWH 28,925.90 PPP (Unsolicited)
+Laguna Lakeshore Road Network Project DPWH 177,856.10 ODA (ADB)
+Table 18 (continued)
+ADB = Asian Development Bank; BCDA = Bases Conversion and Development Authority; BRT = bus rapid transit; DoTr = Department of Transportation; DPWH 
+= Department of Public Works and Highways; GAA = General Appropriations Act; LRT = Light Rail Transit; MRT = Metro Rail Transit; NLEX = North Luzon 
+Expressway; ODA = official development assistance; PPP = public-private partnership; SLEX = South Luzon Expressway; STOA = Supplemental Toll Operation 
+Agreement; TPLEX = Tarlac-Pampanga-La Union Expressway; TRB = Toll Regulatory Board
+Note: At the time of writing, only the May 2021 update can be secured from the NEDA, the overall monitoring agency of flagship projects. The authors, 
+nevertheless, gathered supplemental information on project status through queries at the subnational level and other implementing agencies (see succeeding 
+discussions).
+Source: NEDA (2021c)
+
+=====PAGE=====
+
+52
+Road and Rail Transport Infrastructure in the Philippines
+Spending targets and accomplishments
+As mentioned in an earlier section of this report, the target public 
+infrastructure spending was set at 7.4 percent of GDP by 2022. The 
+achievement trajectory, based on actual disbursement data from 2016 to 
+2021, shows that the country would fall short of the 7.4 percent target by 
+end-2022 (Figure 19).
+Unfortunately, there is no readily available data on the aggregate 
+annual spending for the road and rail transport subsectors. The sources 
+of public funding for these subsectors include budget allocations from 
+various departments: the DPWH, which also covers nonroad projects like 
+flood control, water resources development, and building construction; 
+the Department of Agriculture (DA) for farm-to-market roads; the 
+DILG for conditional matching grants for road projects; the Department 
+of Tourism for tourism road projects; and the Department of Trade and 
+Industry for some of the industry–tourism convergence road projects. 
+ 
+590.5 690.8 886.2 1,049.9 869.9 1,123.6 
+3.9%
+4.2%
+4.9%
+5.4%
+4.8%
+5.8%
+2016 2017 2018 2019 2020 2021
+as % of GDP
+in PHP billion
+in PHP billion as % of GDP
+Figure 19. Infrastructure spending as percentage of GDP                         
+(based on actual disbursements)
+PHP = Philippine peso; GDP = gross domestic product
+Source: NEDA (2022), citing the Department of Budget and Management/Development Budget 
+Coordination Committee as the source of data
+
+=====PAGE=====
+
+53
+The National Disaster Risk Reduction and Management Fund 
+is also a funding source for the repair of roads and bridges damaged 
+by calamities. Sources of public funding for rail projects include 
+budget allocations from the DOTr, the PNR, and the LRTA. This study 
+nevertheless focuses on the spending performance of the two agencies 
+primarily in charge of these subsectors—the DPWH and the DOTr.                                                                                                                                            
+The analysis has yielded interesting results. Table 19 shows the 
+appropriations, allotment, obligations, and disbursements of the DPWH 
+and the DOTr for FY 2016–2021. These figures are used as a basis for 
+measuring the absorptive capacity of the two agencies. Absorptive 
+capacity, as it relates to budget performance, is defined as “the ability 
+of an agency to maximize the use of available resources” (Manasan and 
+Mercado 2001, p.iii).
+In determining the absorptive capacity of agencies, Manasan and 
+Mercado (2001) recommended an overall absorptive capacity index 
+that is computed as the ratio between the budget programming index 
+(i.e., allotment divided by appropriation) and the allotment utilization 
+index (i.e., obligation divided by allotment). Computing absorptive 
+capacity in this way results in high indices for the DPWH and the 
+DOTr—as high as 99.9 percent in 2021 in the case of the DOTr. However, 
+this measure of absorptive capacity, which primarily focuses on the 
+ability of an agency to obligate the funds that were programmed, fails               
+to capture the ability of an agency to implement the funded projects or 
+activities in a timely manner and thereafter settle the payments. This 
+study therefore uses an indicator of absorptive capacity that focuses on 
+disbursements, which is more informative.
+The disbursement rate of agencies is a desirable indicator 
+since it measures the ability of a government agency to settle or pay 
+its obligations. The timeliness of payments can be influenced by 
+various factors, but it is often influenced by the timeliness itself of the 
+implementation of projects and activities that are authorized to be 
+funded by the appropriations for a certain fiscal year. 
+Planning, Programming, and Spending Targets vis-á-vis Achievements
+
+=====PAGE=====
+
+ Year Appropriations Allotment Obligations Incurred Disbursements
+DPWH DOTr DPWH DOTr DPWH DOTr DPWH DOTr
+2016 570,358,936 92,565,009 549,535,399 92,161,915 425,841,691 61,798,479 311,807,726 48,955,592
+2017 688,995,029 83,413,804 674,932,885 82,280,544 621,940,729 69,227,132 225,857,451 27,129,678
+2018 759,241,707 83,260,258 752,164,100 83,259,003 696,256,453 74,893,853 298,481,162 30,510,094
+2019 563,617,919 113,264,092 547,585,962 107,530,542 480,547,225 91,614,257 271,087,046 38,894,925
+2020 507,608,556 121,398,554 503,893,247 120,196,178 466,060,236 116,320,957 145,251,278 42,869,218
+2021 749,792,662 112,249,468 710,366,709 105,514,459 662,189,884 99,045,277 403,732,296 46,559,366
+DPWH = Department of Public Works and Highways; DOTr = Department of Transportation
+Note: The budget terminologies used here are defined by the Department of Budget and Management (DBM) as follows (DBM 2012):
+• Allotment - an authorization issued by the DBM to an implementing agency to incur obligations for specified amounts in a legislative appropriation.
+• Obligations - liabilities legally incurred and committed to be paid for by the government either immediately or in the future.
+• Disbursements - the actual withdrawal of cash from the Bureau of the Treasury due to the encashment of checks issued by agencies and payment of 
+budgetary obligations.
+Source: DBM (2022a)
+Table 19. DPWH and DOTr appropriations, allotment, obligations, and disbursements, 2016–2021 (in PHP '000)
+
+=====PAGE=====
+
+55
+An agency may achieve a high obligation rate yet exhibit a very 
+low disbursement rate for a fiscal year. In the context of infrastructure 
+projects, this may mean that an agency has obligated most of the funds 
+by fast-tracking the signing of contracts for projects before the fiscal 
+year ends, but has failed in the timely delivery of actual goods and 
+services during the year or has contracted the activities with a protracted 
+completion of milestones. A low disbursement rate for infrastructure 
+projects is therefore an indicator of the weak ability of an agency to                                                                                    
+timely deliver the goods and services that are envisioned by the GAA                                                                                                                                          
+to be delivered within the fiscal year. Put differently, the disbursement               
+rate is a rough gauge of how an agency can promptly deliver the 
+benefits of a project to its beneficiaries on time and in line with the 
+developmental objectives of the government’s plans and programs.
+Table 20 shows the computed disbursement rates for the DPWH 
+and the DOTr from 2016 to 2021. In the original reports of the DBM                 
+for FY 2016–2020, the indicated disbursement rates were only a 
+percentage  of obligations. In 2021, the DBM started reporting the 
+disbursement rate as a percentage of appropriations (columns 5 and 6                                                                                                                     
+of Table 20).
+Planning, Programming, and Spending Targets vis-á-vis Achievements
+ Year Obligation Rate 
+(Obligation/
+Allotment)
+Disbursement Rate 1
+(Disbursement/
+Obligation)
+Disbursement Rate 2
+(Disbursement/
+Appropriations)
+DPWH DOTr DPWH DOTr DPWH DOTr
+2016 77.5% 67.1% 73.2% 79.2% 54.7% 52.9%
+2017 92.1% 84.1% 36.3% 39.2% 32.8% 32.5%
+2018 92.6% 90.0% 42.9% 40.7% 39.3% 36.6%
+2019 87.8% 85.2% 56.4% 42.5% 48.1% 34.3%
+2020 92.5% 96.8% 31.2% 36.9% 28.6% 35.3%
+2021 93.2% 93.9% 61.0% 47.0% 53.8% 41.5%
+Table 20. DPWH and DOTr obligation rates and disbursement rates, 
+ 2016–2021
+DOTr = Department of Transportation; DPWH = Department of Public Works and Highways 
+Source: DBM (2022a)
+
+=====PAGE=====
+
+56
+Road and Rail Transport Infrastructure in the Philippines
+The disbursement rate as a percentage of appropriations is 
+important as it shows the actual spending performance of agencies 
+relative to what Congress authorized them to spend. By calculating 
+the disbursement rates using the two methods (i.e., as a percentage of 
+obligations and as a percentage of appropriations), one can see that both 
+the DPWH and the DOTr continue to have low absorptive capacity 
+for funds. Their absorptive capacity in terms of their ability to spend 
+deteriorated from 2016 to 2017, then remained low afterward. 
+Delays in spending and payment suggest delays in the delivery of 
+projects, but other implementation challenges can slow down or even 
+hold back the completion of projects, as discussed in the next section.
+Implementation Challenges
+The FGDs, KIIs and desk research conducted for this study unraveled the 
+numerous problems and challenges during the implementation stage of 
+the road and rail transport infrastructure program. Some are persistent 
+problems such as right-of-way (ROW) acquisition problems and 
+adverse impacts of weather disturbances. Others are newly introduced 
+challenges, such as mobility restrictions due to the pandemic and the 
+additional approval step required in the “for later release” category of 
+the budget.
+Findings from FGDs and KIIs
+The FGDs with participants from the DPWH-Bureau of Construction, 
+DPWH-Planning Service, and DA-Bureau of Agricultural Engineering 
+were held on August 2, 2021. Meanwhile, the KIIs with representatives 
+of the DILG-Office of Project Development Services were conducted 
+on August 12, 2021. The following project implementation issues and 
+challenges surfaced from the discussions:
+• Pandemic-related restrictions delayed the ROW acquisition.                    
+The pandemic caused delays in project implementation. 
+Mobility restrictions as part of the country’s health protocol 
+made ROW acquisition challenging. In response, the DPWH 
+released several policies, including allowing electronic 
+submission and receipt of bids for the procurement of civil 
+
+=====PAGE=====
+
+57
+works contracts; revising construction safety guidelines for 
+the implementation of infrastructure projects during the 
+COVID-19 public health crisis; revising guidelines on the 
+approval of work suspension order, work resumption order, 
+and contract time extension for civil works contracts; and 
+amending guidelines on the approval of variation orders and 
+contract documents.
+• Delays in the DBM fund release for items under the “for later release”                    
+category held up the implementation activities. The executive 
+branch added a layer of control (i.e., the President’s approval) on 
+“for later release” funds (as described in Box 2), which protracted 
+the availability of project funding in some cases. For instance,  
+in FY 2020, such funds were only released starting August 2020, 
+with some issued as late as December 2020. There were also 
+cases where the funds mobilized were not equivalent to the 
+full project budgetary requirement. In 2020, almost half of 
+the aggregate budget for farm-to-market roads was under the 
+for-later-release mode but because they had no accompanying 
+RDC endorsements, the funds were not immediately made 
+available to project implementers.
+• The implementation of road quality improvements, such as increasing                     
+the paving rate for roads, was delayed due to some contractors’                              
+inability to comply with the DPWH quality control program.  
+DPWH personnel should be able to catch recalcitrant 
+contractors because a quality control process is already in place 
+within the agency. Before the DPWH issues a Certificate of 
+Completion for a project, its Quality Assurance Unit inspects 
+the project. Even after the Certificate of Completion is issued, 
+a one-year Defects Liability Period is observed. During this 
+period, the DPWH monitors the project for defects. The 
+contractor will be required to fix any defects before the 
+DPWH can issue a Certificate of Final Acceptance. 
+ In national road projects, the involved contractors’ 
+absorptive capacity (in terms of their ability to enter contracts)                  
+is not a problem because many are Triple A-rated, some of 
+which even engage in joint ventures with each other.
+Implementation Challenges
+
+=====PAGE=====
+
+After every enactment of the General Appropriations Act (GAA), the DBM issues the 
+National Budget Circular (NBC) on the guidelines for the release, utilization, and 
+monitoring of budgetary items authorized under the GAA. It usually has two attachments: 
+Schedule I, which prescribes the procedures for “GAA Items for Comprehensive Release 
+through the GAA as Allotment Order”; and Schedule II, which prescribes the procedures 
+for “Expenditure Items for Later Release (Negative List) through Special Allotment 
+Order/General Allotment Order (SARO/GARO)”.
+ The “For Comprehensive Release” funds under Schedule I are readily released to 
+the implementing government entities. On the other hand, the “For Later Release” funds 
+under Schedule II may have budgetary items wherein the issuance of a SARO requires the 
+submission to the DBM of a “Special Budget Request (supported with Separate/Detailed 
+Financial Plan, Monthly Disbursement Program, physical plan, and other required 
+documentary support)”. 
+ The so-called “Congressional insertions” are in Schedule II. It is common knowledge 
+that during budget deliberations, legislators, in their exercise of “the power of the 
+purse”, insert new budgetary items or expand certain proposed budgetary items (i.e., the 
+Congressional insertions), which they often do by reducing certain proposed budget 
+items or removing them entirely (as they cannot increase the total size of the budget 
+proposed by the President). 
+ Starting FY 2020, the GAA item category for Congressional insertions that usually 
+appear in Schedule II had to meet an additional requirement before the release of 
+funds—the President’s approval. This is a change from the previous year’s practice, 
+where it used to be enough for the President to exercise his or her veto power over 
+certain Congressional insertions before signing the GAA. 
+ In Fiscal Year 2020, entries in NBC 578 - Guidelines on the Release of Funds for                 
+FY 2020 were as follows:
+“Schedule II - Expenditure Items for Later Release (Negative List) through SARO/GARO
+xxx
+Section 2.0 
+2.1 GAA items
+xxx
+2.1.4 Congress-introduced increases in appropriations and new 
+budgetary items shall be subject to submission of the following additional 
+documentary requirements:
+2.1.4.1 Details covering the project or program
+xxx
+2.1.4.7 President’s approval/directive on the basis of initial DBM 
+recommendation [emphasis ours].”
+ In FY 2021, entries in NBC 583 - Guidelines on the Release of Funds for FY 2021 
+appeared as follows:
+“Schedule II - Expenditure Items for Later Release (Negative List) through SARO/GARO
+xxx
+Section 2.0 
+2.1 GAA items
+xxx
+2.1.4 Congress-introduced new budgetary items subject to the approval 
+of the President. [emphasis ours].”
+ In FY 2022, entries in NBC 587 - Guidelines on the Release of Funds for FY 2022 
+appeared as follows:
+“Schedule II - Expenditure Items for Later Release (Negative List) through SARO/GARO
+xxx
+Section 2.0 
+2.1 GAA items
+xxx
+2.1.7 Completely new items of appropriations which the agency cannot 
+certify as ongoing, subject to the approval by the Office of the 
+President [emphasis ours].”
+Box 2. A look at the guidelines on the "For Later Release" funds to 
+government entities
+Sources: DBM (2020, 2021, 2022b)
+
+=====PAGE=====
+
+59
+• Many farm-to-market roads are still not paved with concrete and 
+are disconnected due to faulty construction practices in the past.  
+Before 2012, the government allowed the construction of 
+gravel and tire track farm-to-market roads (FMRs) as well as 
+projects with road lengths as short as 100 meters. To cover 
+more geographic areas or distribute funds to more LGUs, 
+FMR projects were split into short segments. However, the 
+resulting discrepancies in road quality and the shortness of 
+improved road segments made it difficult to upgrade the 
+connecting roads.
+ In 2012, new design standards for FMRs were issued. 
+The new standards required, among others, that roads be 
+paved with concrete and that a project should be a continuous 
+segment measuring at least 1 km. Major improvements in FMRs 
+started in 2014, and the locations of the disconnected FMRs 
+are now being mapped by the DA through a Farm-to-Market 
+Road Network Plan. The plan intends to rationalize the 
+identification, prioritization, and allocation of resources for 
+FMRs using a logical, science- and evidence-based approach. 
+The DA also has a web-based platform for FMR inventory 
+(i.e., https://geoagri.bafe.gov.ph), although its coverage at 
+the time of writing is limited to the Mindanao region.
+• The standard costing of FMR (at PHP 12 million per kilometer at 
+the time the KIIs were conducted) is not realistic as it applies only to               
+straight roads. Additional civil works, such as the construction 
+of ripraps and culverts, are often needed due to terrain 
+variations, which incur extra costs that may be further 
+aggravated by inflation. Today, the DA and the DPWH have 
+started discussing issues surrounding the standard cost.
+• Political intervention in the finalization of projects in the 
+GAA is a huge problem. During the GAA deliberation and 
+finalization process in Congress, some projects in the 
+national expenditure program are supplanted by other 
+projects. These replacement projects are Congressional 
+insertions that have not undergone the usual due diligence 
+process (such as thorough planning and consultation with 
+stakeholders). These political interventions happen yearly.  
+
+=====PAGE=====
+
+60
+Road and Rail Transport Infrastructure in the Philippines
+When an unfeasible project finds its way into the GAA, it 
+creates a bottleneck during the implementation stage because 
+it still has to be modified or undergo a painstaking project 
+development process to become feasible. This is one reason 
+for the existence of the “for later release” funds category in 
+the government budget. Unless a project has undergone 
+proper evaluation (e.g., project feasibility, documentation, or 
+clearances), the DBM cannot release the funds immediately. 
+This way, the government can mitigate the potential misuse 
+of allocations.
+ Note though that the government has a project 
+development process already in place. The DPWH has 
+institutionalized the conduct of feasibility studies for projects 
+costing more than PHP 300 million. 
+ Infrastructure projects driven by political interventions 
+are ill-prepared to address implementation challenges that 
+could have been avoided, such as ROW acquisition issues. 
+In the end, the decision to either proceed with the project 
+or return the budget allocation to the Treasury falls on the 
+implementing agency or office.
+• The monitoring and evaluation (M&E) process is not yet 
+institutionalized. The DPWH is still strengthening its M&E 
+setup, which focuses on the performance governance   
+scorecard only. No specific office in the DPWH is dedicated 
+to conducting M&E, although the DPWH-Bureau of 
+Construction acts as the administrator of the Project and 
+Contract Management Application—a tool used to monitor 
+the physical progress or activity in a DPWH infrastructure 
+project. For instance, the application provides a “red flag” 
+notice on projects that are behind schedule so that project 
+leads can initiate appropriate actions. 
+ The DPWH is still building the capacity of its regional 
+and district offices to conduct ex-post evaluations, although it 
+should be noted that the government is now required by ODA 
+partners to conduct M&E activities on foreign-assisted projects. 
+
+=====PAGE=====
+
+61
+Implementation Challenges
+ The DA has some form of “rapid” M&E in place. Under 
+the Rapid Appraisal of Emerging Benefits from FMRs, the 
+DA conducts a quick assessment of the benefits of an FMR to 
+farmers a year after road construction.
+• The Supreme Court’s Mandanas-Garcia ruling affects the timeliness 
+and quality of future infrastructure projects because some LGUs                  
+still lack the technical capability to take on the devolved functions.  
+Some provinces and municipalities remain weak in taking over 
+the procurement and supervision of construction projects.                   
+There are likewise problems in the absorptive capacity of 
+local road contractors working with LGUs. For instance, there 
+have been cases where LGUs allowed contractors without 
+license or accreditation to bid on government projects. 
+ The Kalsada-Conditional Matching Grant to Provinces 
+(CMGP) of the DILG recognizes that the state of local roads 
+is not merely due to inadequate physical infrastructure but 
+also weak governance. Thus, there are seven key reform 
+areas in Kalsada-CMGP: (a) information management 
+system; (b) road network development planning and detailed 
+engineering design; (c) construction and maintenance; 
+(d) asset management; (e) internal audit; (f) procurement; and 
+(g) planning, budgeting, and revenue generation. 
+ Some provinces have started to realize that local road 
+management requires a multidisciplinary approach. The work 
+should not only be confined to the engineering office but must 
+also involve planners, accountants, treasurers, and budget 
+officers. Collectively, these form the Local Road Management 
+Teams that oversee the implementation of the seven key 
+governance reform areas. 
+ In 2020, the DILG cascaded to the municipalities the 
+capacity-building efforts pilot tested under the Kalsada-CMGP 
+through the Assistance to Municipalities program. Unfortunately, 
+the Assistance to Municipalities was discontinued in 2021.
+
+=====PAGE=====
+
+62
+Road and Rail Transport Infrastructure in the Philippines
+• Numerous issues still hound the government’s effort to upgrade the 
+quality of local roads. There are, at present, more roads rated as 
+“poor” to “bad” than those rated as “good” to “fair”. One reason for 
+this status is the limited funding. When Kalsada-CMGP started, 
+a minimum annual funding of PHP 20 billion was initially 
+targeted for conditional grants. The aspiration did not 
+materialize because of a lack of national government resources. 
+ The inability of LGUs to complete infrastructure 
+projects on time is another concern. The DILG is thus exerting 
+efforts to build LGUs’ capacity, particularly in planning and 
+construction supervision. 
+ Project delays may also be due to the lack of manpower, 
+especially in municipalities and low-income LGUs. Some 
+municipal engineering offices only have one or two technical 
+staff. Because there is inadequate personnel to monitor 
+municipal roads, local governments end up with subpar 
+or poorly constructed roads (e.g., the use of large rocks on 
+pavements and poor base construction, which in turn results 
+in cracks on the surface). 
+ Moreover, some conditional matching grant projects 
+for municipalities belatedly discovered ROW problems 
+during project implementation—that is, after the national 
+government funds have been released to the LGU. This late 
+discovery happens when the certification or omnibus sworn 
+statement indicating that no ROW problem exists, signed 
+earlier by the mayor and notarized, is later found to be untrue by 
+national government partners.
+ In some cases, the implementation problems may be 
+caused by the contractor, such as when it does not follow 
+the required number of workers, incurs delay in the delivery 
+of materials, or produces poor workmanship even for 
+replacement work. 
+ In other cases, project implementation may be hindered 
+by geographic location-specific reasons such as when the LGU 
+is in a conflict-affected area, hit by weather disturbances, or 
+inaccessible due to its mountainous terrain or distance as 
+
+=====PAGE=====
+
+63
+an island municipality. Since the transport of construction 
+materials to mountainous areas is not easy, double handling 
+in delivery often happens, which results in increased cost of 
+materials. In hard-to-reach island municipalities, the quality 
+of the available construction materials is a common concern. 
+There have been cases where the sand that was used came from 
+the sea, which is unsuitable for concrete structures because 
+salty materials can cause reinforcement steel bars to rust. 
+Another persistent issue in local road projects is the low 
+importance LGUs give to maintenance work. Some LGUs do              
+not allocate funds for the required periodic maintenance of the 
+roads they have built.
+Findings from regional project monitoring reports
+This section identifies the persistent implementation problems mentioned 
+in regional project monitoring documents as of December 2021. These 
+documents include the RPMES reports of the interagency Regional 
+Project Monitoring Committees (RPMCs) chaired by NROs. In these 
+reports, the NROs chronicled the status of projects that were already in 
+their construction stage. 
+The types of information provided by NROs ranged from data in 
+filled-out RPMES forms or project matrices to summaries of findings 
+based on the RPMES forms. In some reports, problems specific to road or 
+rail projects were mentioned. Others discussed implementation issues in 
+the infrastructure sector as a whole, making it difficult for the PIDS study 
+team to distinguish problems specific to road and rail projects.
+The regional summaries below distinguish the implementation 
+problems as either pertaining to the entire infrastructure sector or 
+specifically to road/rail projects. It should be noted that only one 
+region, Region IV-A, reported an implementation problem in the rail 
+subsector. Additionally, since RPMES reports only cover projects that 
+are in their construction stage, the Mindanao Railway project—which                              
+encountered delays in its preconstruction activities—has not yet entered               
+its construction stage and is therefore excluded from the RPMES reports. 
+The project was supposed to be monitored by the implementing agency, 
+the DOTr.
+Implementation Challenges
+
+=====PAGE=====
+
+64
+Road and Rail Transport Infrastructure in the Philippines
+Summary of implementation problems in RPMC-monitored projects 
+in FY 2021
+Cordillera Administrative Region. The main reasons for the delay in road 
+projects in the region were: adverse/inclement weather, especially 
+Typhoon Maring in October 2021 and Typhoon Odette in December 2021; 
+poor performance of contractors, mostly due to a lack of skilled manpower 
+and equipment (i.e., thus, the DPWH rejected the request for contract 
+extension and instead warranted the application of liquidated damages);                     
+road ROW acquisition issues; and cross-border mobility restrictions 
+due to the COVID-19 pandemic. Other challenges encountered 
+pertained to issues with accessibility of worksites or materials, funding 
+and institutional approvals/requirements, and boundary conflicts 
+arising from ancestral land claims.
+ Region I (Ilocos Region). Implementation problems in the 
+infrastructure projects included delays in the procurement and delivery 
+of materials, impacts of weather disturbances, and deferred activities 
+brought about by mobility restrictions during the pandemic.
+ Region II (Cagayan Valley). For its road projects, the region mainly 
+dealt with the impact of inclement weather, road ROW issues, and 
+contract variation orders. For instance, in one bridge project, the revision                                     
+of the construction plan and design delayed the project implementation. 
+In projects under the CMGP program, delays were brought about by 
+adverse weather and unworkable site conditions. In the Batanes Islands, 
+the effect of Typhoon Kiko and the continued mobility restriction due 
+to the pandemic resulted in scarce labor resources and hampered the 
+transport of construction materials from mainland Luzon to the province.
+ Region III (Central Luzon). Road project-specific issues included 
+construction delays when contractors’ employees contracted COVID-19; 
+obstructions due to ongoing road work along the sole access road to the 
+project site and delays in the removal of electric posts; ROW acquisition 
+issues such as nonsubmission of land title and other documentary 
+requirements, and delayed payment; and changes in the design of a bridge 
+component to factor in farmers’ request for farm passages and drainage.
+ In recently completed bypass road projects, the regional monitoring 
+team called the attention of the DPWH and the DILG regarding incidences 
+where makeshift establishments (e.g., food stalls, a vulcanizing shop, and 
+
+=====PAGE=====
+
+65
+an auto repair shop) encroached on the road space, motor vehicles drove 
+along bike lanes because of the absence of barriers and bollards, and 
+trucks illegally parked along bike lanes. The lack of weight restrictions 
+on road systems was also brought to the attention of the agencies. 
+ Region IV-A (CALABARZON). Problems with the implementation 
+of road projects in Region IV-A were all related to ROW acquisition: 
+delayed payments to landowners, delays in ROW-related activities due 
+to the Taal Volcano eruption and environmental concerns, ROW issues 
+related to electric posts, insufficiency of budget for ROW acquisition, 
+and delays in negotiations with landowners. In one rail project,                             
+implementation problems included land valuation issues, delay in 
+ROW acquisition, and conflict of the ROW alignment with another 
+transport project.
+ Region IV-B (MIMAROPA). The reported problems during the 
+implementation of infrastructure projects in the region were: travel 
+restrictions due to the COVID-19 pandemic, ROW acquisition issues, 
+late delivery of construction materials, and unworkable site conditions 
+because of inclement weather.
+ Region V (Bicol). In Region V road projects, the major problems 
+cited were: non-issuance of a permit to cut trees, obstructions caused 
+by existing facilities, ROW acquisition issues, and inaccessibility of 
+the project site due to inclement weather. There were cases where the 
+project was suspended because the access road going to the construction 
+site itself was not yet completed.
+ Region VI (Western Visayas). Road project-specific implementation 
+issues included: ROW problems (including expropriation proceedings 
+and refusal of lot owners to sign documents); the presence of obstructing 
+Japanese pillboxes—a type of concrete dug-in guardpost equipped                
+with loopholes through which weapons can be fired—from the World 
+War II period; illegal structures or informal settlers; presence of 
+agricultural crops as project site obstruction; and non-issuance of tree 
+cutting permit by the City Environment and Natural Resources Office.
+ Region VII (Central Visayas). In Region VII, the implementation 
+issues in road projects included ROW acquisition concerns (that led to 
+project termination in a few cases, given the very high negative slippage); 
+temporary project suspension because of ongoing ROW expropriation 
+proceedings; obstructions posed by informal settlers’ structures; lack of 
+Implementation Challenges
+
+=====PAGE=====
+
+66
+Road and Rail Transport Infrastructure in the Philippines
+access to service facilities and manpower after the onslaught of Typhoon 
+Odette; and misrepresentation by the contractor.
+ Region VIII (Eastern Visayas). Among the implementation 
+issues encountered by road projects in Region VIII were: non-viable 
+earthworks due to unfavorable weather conditions, COVID-19-related 
+travel restrictions hampering the delivery of materials such as aggregates, 
+ROW acquisition issues, insurgency or peace and order concerns, 
+procurement-related problems, and lack of manpower and materials in                                             
+the project site. Some projects incurred negative slippages because of the 
+slow performance of the contractor.
+ Region IX (Zamboanga Peninsula). Road project-specific problems 
+in the region included: inadequate supply of Portland cement in the 
+Ilijan plant, intrusion of the road alignment on existing public facilities 
+(specifically, a public cemetery and an irrigation canal), damage to a 
+newly constructed segment because it was used as access road for                                                                                    
+hauling heavy aggregates to an adjacent project, presence of agricultural 
+crops as obstruction, frequent and heavy rainfall that rendered the 
+project access road unpassable, and delays in the delivery of materials 
+because of strict COVID-19 protocols.
+ Region X (Northern Mindanao). Delays encountered during the 
+implementation of infrastructure projects were attributed to the following: 
+adverse impacts of Typhoon Odette, continuing mobility restrictions  
+due to the COVID-19 pandemic, ROW acquisition issues, and lack                   
+of road materials in the market.
+ Region XI (Davao). Implementation issues on road projects included 
+the following: ROW issues such as resistance from landowners and 
+unresolved land disputes, obstruction of public utilities, poor performance 
+of contractors (because of lack of manpower and insufficient equipment 
+and materials), revision of road implementation plans, and heavy rainfall 
+affecting the condition of project sites.
+ Region XII (SOCCSKSARGEN). In Region XII, the issues surrounding 
+road projects included the following: contract variation orders, obstruction 
+by electrical/telecommunication posts and cables, unfavorable conditions                          
+at the project site due to frequent heavy rains, ROW acquisition problems, 
+and refusal of a landowner to issue a permit to enter the site.
+
+=====PAGE=====
+
+67
+ Region XIII (Caraga). Implementation problems cited by the 
+RPMES report pertained to irrigation projects. On the other hand, the 
+monitored road projects for the year had no issues. The RPMES report, 
+however, had commentaries on a completed road project. According 
+to the report, heavy rains would bring floods to the road because of 
+the lack of drainage facilities. Since the drainage facilities had not been 
+included in the original plan, the RPMC advised the DPWH to study 
+which areas along the project alignment would need drainage structures 
+and to submit a proposed budget for the next budget cycle.
+Findings from desk research related to rail projects
+As mentioned in the earlier section of this report, the lone rail project 
+in the Infrastructure Flagship Projects list that has been completed is 
+the LRT-2 East Extension. The project extended the LRT-2 line from 
+Santolan Station by 3.8 km more by adding two new stations: the Marikina 
+and Antipolo Stations. It is expected to reduce travel time between 
+Manila and Antipolo to 40 minutes (from the current 2–3 hours) and 
+accommodate an additional 80,000 passengers on top of the existing daily 
+average ridership of 240,000 passengers. It was inaugurated by former 
+President Duterte and opened to the public on July 1, 2021 (LRTA 2021). 
+Other rail projects have been encountering delays for various 
+reasons, such as ROW issues, lack of consistency in decision-making and 
+attendant legal disputes, and delays in financing. These issues are further 
+expounded below.
+Right-of-way considerations
+Right-of-way issues can stall a project no matter how early or efficiently 
+other stages of project implementation are completed. The case of the 
+MRT-7 best illustrates this difficulty. Although the contract for the 
+MRT-7 project was signed in 2008, implementation only began in 
+2016. The project, involves a 22-km rail transit system that will connect 
+Quezon City to Bulacan province. It is a public-private partnership 
+(PPP) project with a 25-year cooperation period under a Build-Gradual 
+Transfer-Operate-Maintain (BGTOM) scheme. San Miguel Corp. 
+Implementation Challenges
+
+=====PAGE=====
+
+68
+Road and Rail Transport Infrastructure in the Philippines
+(SMC), which bought the original signatory (Universal LRT Corp.) to 
+the project, is the government’s private sector partner. The SMC created 
+the SMC Mass Rail Transit 7, Inc. to be the project concessionaire and 
+contracted the Hyundai Rotem-EEEI consortium as the engineering, 
+procurement, and construction contractor.
+ROW problems emerged in 2018. Issues over the acquisition of 
+a 33-hectare lot in Bulacan for the MRT-7 train depot led to the filing 
+of an expropriation case by the DOTr. The property owner questioned 
+the expropriation, and the Malolos Regional Trial Court ordered the 
+DOTr to pay the property owner PHP 1,800 per square meter, which                          
+was based on the latest zonal value enforced by the Bureau of Internal 
+Revenue (BIR) district office. It should be noted that during the budget 
+estimation stage, the planners for the road project had based the value 
+of the land on the zonal value enforced at that time. The latest BIR 
+valuation explains why the new price rate is nearly 900 percent                                                                                                                     
+higher than what was the basis for the budget of the road project 
+(Subingsubing 2018). 
+The proposed ROW site was then moved to Quezon City. On 
+November 27, 2019, the DOTr announced that the ROW problem had 
+been solved as two Quezon City regional trial courts granted writs of 
+possession of a 20-hectare lot in favor of the DOTr and its concessionaire,              
+SMC Mass Rail Transit 7, Inc. (Galvez 2019). However, the real estate 
+company that owns the lot challenged the expropriation, claiming the                
+amount offered was “way below what was required by law” (Austria 2019). 
+Finally, on May 31, 2022, the SMC announced that a 20-hectare property                                   
+in San Jose del Monte, Bulacan had been secured and that it had started 
+construction on the MRT-7 depot (Barroga 2022). The PPP Center 
+reported that the total accomplishment rate for construction work was 
+64.68 percent as of September 30, 2022 (PPP Center 2022). 
+Lack of consistency in decision-making and attendant legal disputes
+Leadership changes sometimes disrupt the continuity or follow-through 
+of policy decisions. This is particularly true when politicians treat 
+infrastructure projects as their political legacy. Although project 
+
+=====PAGE=====
+
+69
+continuity disruptions are more frequent in LGU-level projects               
+because of the shorter term for local chief executives (i.e., three years 
+for one term), examples at the national level also abound, especially 
+in the case of big-ticket infrastructure projects. The problem is often 
+exacerbated by legal cases over violations of original agreements. 
+The story of the Unified Grand Central Station (or the North 
+Triangle Common Station) illustrates how the above factors caused 
+construction delays. The project, which broke ground in September 2017 
+after being stalled for years, is a 13,700 m 2 concourse area in North EDSA, 
+Quezon City meant to interconnect the existing LRT-1 and MRT-3, and 
+the future MRT-7 and Metro Manila Subway. It is designed to benefit at 
+least 500,000 commuters daily (DOTr 2021). 
+The project originally secured the NEDA Board’s approval in 
+July 2009 and reapproval in November 2013. The issue regarding 
+consistency of decisions revolved around the question of whether the 
+station should be built near the SM City North EDSA or the Ayala 
+Trinoma Mall, two adjoining shopping malls in the North Avenue area. 
+During the term of former Department of Transportation and 
+Communications Secretary Leandro Mendoza in 2009, the plan for the 
+project entailed placing the station beside SM City North EDSA, with the 
+naming rights to be given to SM. However, when former DOTr Secretary 
+Joseph Emilio Abaya took over, the decision was amended. According to 
+former Secretary Abaya, the original design near SM City North EDSA was 
+“ineffective and costly” and needed a study that would determine the most 
+effective and cost-efficient location for the station (Amojelar 2013). 
+In 2013, the NEDA Board reapproved the construction of the station 
+but changed the original location to near Ayala Trinoma Mall. SM Prime 
+then sued the government and was able to secure a temporary restraining 
+order from the Supreme Court in 2014. Finally, in 2017, then-DOTr 
+Secretary Arthur Tugade broke the deadlock by signing a memorandum 
+of agreement with the owners of both malls to build the station between 
+SM City North EDSA and Trinoma Mall. Both malls will now have naming 
+rights over the station (Desiderio 2017). 
+Implementation Challenges
+
+=====PAGE=====
+
+70
+Road and Rail Transport Infrastructure in the Philippines
+Delays in financing 
+Financing railway projects is difficult because infrastructure usually has 
+high upfront capital requirements while the government has limited fiscal 
+space. Thus, the DOTr’s financing strategy entailed using ODA as a major 
+funding source for greenfield rail projects and rail extension projects 
+outside Metro Manila. Currently, the Philippines’ major ODA partners 
+for rail projects are the JICA, China, and Asian Development Bank. 
+The Mindanao Railway Project, which was envisioned to be the 
+first train system outside Luzon and proposed to be financed by China,                   
+has been suffering delays. The DOTr has attempted to implement the 
+project in phases, starting with the 102-km Tagum–Davao–Digos 
+segment, the first of the three planned segments of the railway. 
+Approved by the NEDA Board in 2017, the Mindanao Railway 
+Tagum–Davao–Digos (MR-TDD) segment will connect Tagum City 
+in Davao del Norte, Davao City, and Digos City in Davao del Sur.                      
+Eight stations are proposed along its alignment. The road segment 
+is expected to reduce travel time between Tagum and Digos from                                                                                                                   
+3.5 hours to merely 1.3 hours (DOTr 2021).
+The financing mode under China, however, differed from that of 
+other ODA sources. Under the China loans, the condition called for the 
+procurement of project management consultancy and builders for the 
+design-and-build package to commence first before the final loan signing.
+On October 21, 2021, the DOTr awarded the project management 
+consultancy contract for MR-TDD to the consortium of China Railway 
+Design Corporation and Guangzhou Wanan Construction Supervision 
+(DOTr 2021). In addition to the MR-TDD project, the Subic–Clark 
+Railway Project and the PNR Bicol Package 1 were also proposed to 
+be financed by China loans. However, before then-President Rodrigo 
+Duterte’s term ended, the former finance secretary withdrew the 
+government’s application for Chinese loans, citing Beijing’s slow action 
+to the Philippines’ funding requests and the high interest rate of the 
+loan relative to other sources (3% interest rate for China railway loans 
+versus 0.1% for Japan railway loans). Nevertheless, given the initial 
+engagements made, the Marcos administration gave the Philippine 
+economic team the signal to return to the negotiating table with China 
+(Rosales 2022). As of this writing, there have been no updates on the 
+status of the negotiations.
+
+=====PAGE=====
+
+71
+Conclusions and Policy Insights
+Road and rail transport indicators show that the Philippines continues 
+to be burdened by inadequate and poor-quality road and rail transport 
+infrastructure. For instance, despite some improvements in road lengths, 
+road densities in the regions remain low, which is indicative of weak 
+connectivity. Although the quality of national roads continues to 
+improve, 1.25 percent are still gravel and 0.09 percent are earth roads.
+The situation of local roads is not any better. Although local road 
+data are sparse are sparse, there is sufficient evidence of poor local 
+road quality and a huge connectivity gap. According to a 2017 survey 
+among select LGUs, about 47 percent of their municipal roads were 
+unpaved. KIIs conducted for this study also revealed that there are 
+more local roads rated as “poor” to “bad” than those rated as “good” 
+to “fair”. Moreover, previous faulty practices in farm-to-market road 
+implementation continue to weaken connectivity. 
+The national average for road roughness index also deteriorated. 
+In the country’s regions, many temporary bridges need to be upgraded to 
+permanent structures by replacing materials like timber and bailey with 
+concrete or steel. The rail transport subsector has also suffered from years 
+of neglect, and despite the recent attempts to fast-track the expansion and 
+improvement activities, the task at hand is simply too huge to narrow 
+the gap significantly. In most metrics, the Philippines also falls behind its 
+ASEAN neighbors in terms of the quantity and quality of its road and rail 
+transport infrastructure. 
+This study also assessed the targets of the Philippine Development 
+Plan, the Public Investment Program, and the expenditure program 
+vis-à-vis the performance of road and rail transport infrastructure. 
+Findings show that many of the targets were not met. The low absorptive 
+capacity—as indicated in the unmet expenditure targets—of major 
+agencies in charge of the road and rail transport subsectors suggests 
+problems in implementation. 
+Most of the persistent implementation challenges include ROW 
+acquisition, financing, political intervention, weak technical capacity of 
+LGUs, natural calamities, and project management issues (such as 
+delayed permits and late removal of obstructions from project sites 
+or incomplete removal of obstructions even after the projects had 
+
+=====PAGE=====
+
+72
+Road and Rail Transport Infrastructure in the Philippines
+been completed). New problems have emerged as well. For instance,               
+there were the adverse repercussions of the pandemic on the materials 
+and manpower supply chain and the delays in the implementation of 
+projects funded by “for later release” funds. Under the past administration, 
+“for later release funds” would pertain to budgetary items considered as 
+“Congressional insertions”—many of which were in the road transport 
+subsector—that required the President’s approval for the funds to 
+be released.
+On the much-needed national transport infrastructure plan 
+Legislating a long-term national transport infrastructure plan can help 
+stakeholders better anticipate future implementation activities and 
+prepare early on for land use requirements, right-of-way procedures, 
+financing options exploration and structuring, management of 
+political interests, and capacity building of implementers. Moreover, 
+the adverse effects of natural disasters, given the Philippines’ geographic                            
+location, can be mitigated if there is proper land use planning and zoning 
+anchored on long-term infrastructure plans. The long-term adoption of                   
+technological solutions that can mitigate the impacts of natural disasters 
+and help communities adapt to climate change can be incorporated into 
+long-term plans. 
+Enacting a long-term transport plan through legislation is an                          
+ideal recourse. However, the prescribed principles in the existing NEDA 
+Board issuance of the National Transport Policy can already be adopted 
+by implementing agencies—albeit this has a weaker enforcement power 
+relative to legislation. Reports and discussions within interagency 
+committees, such as the NEDA Board-Infrastructure Committee and 
+its Inter-agency Technical Committee on Transport Planning, must 
+be transparent regarding cases of non-compliance with the policy’s 
+principles, to help with enforcement. 
+Moreover, the current National Transport Policy articulated an 
+important mandate that can already be pursued without legislation: the 
+preparation of the Philippine Transport Master Plan. Unfortunately, 
+neither the NEDA Board Resolution nor the IRR for the policy has 
+
+=====PAGE=====
+
+73
+indicated how the plan will be prepared and who will prepare it.                      
+Since the plan is a mandate that the executive branch set for itself, the 
+next logical steps should be to arrange the financing for such a master plan 
+and assign responsibilities to the lead agency and members.
+On building the capacity of LGUs
+Given the Supreme Court ruling on the Mandanas-Garcia case and 
+the devolution of projects, the national government must continue its 
+capacity-building programs for LGUs. Local government units still 
+have many weaknesses in capacities, as revealed during the focus group 
+discussions and key informant interviews undertaken for this study. Also, 
+the completion and integration of local road databases must be fast-
+tracked because accurate information will be important in the scheduling 
+of national government support and prioritization of areas.
+On benchmarking and performance audits
+Cities outside Metro Manila can learn from the failures in Metro Manila’s 
+urban rail transport systems. They can further get insights through 
+performance audits of these systems and benchmarking with cities in 
+other countries. For example, the frequency of delays of PNR commuter 
+trains, and LRT and MRT systems in Metro Manila may be tracked to 
+set the baseline, while targets may be set to gradually reduce the delays. 
+Monthly and annual improvements may be monitored, and accountability 
+systems for those in command may be established. 
+Moreover, local planners and local chief executives in cities outside 
+Metro Manila should start planning for transit-oriented development. 
+Having a long-term vision and articulating such in a planning document 
+are a good start.
+On ways to minimize Congressional insertions in the GAA
+The issue regarding the “For Later Release” funds is complex and has 
+deep political economy ramifications. It seems to be a battle of wills on 
+project implementation between two major political forces. On one end 
+are legislators who always find ways to insert new or expanded line items 
+Conclusions and Policy Insights
+
+=====PAGE=====
+
+74
+Road and Rail Transport Infrastructure in the Philippines
+into the budget. On the other end is the President, who can resort to 
+post-GAA procedures that enable him to approve/reject the release of 
+funds related to every Congressional insertion. Caught in the middle of 
+this battle of wills are the Filipino public who await the socio-economic 
+benefits of the planned road and rail transport projects.  
+At the national level, the government needs reform champions 
+who will call for these Congressional insertions to be minimized and for 
+executive approvals to be fast-tracked. At the regional level, one solution 
+is to strengthen the practice of project identification and prioritization at 
+the RDC level. Tracking how many and what percentage of RDC-endorsed 
+projects make it to the GAA may be institutionalized. Moreover, it helps 
+if there is more transparency in the accounting for and reporting of RDC 
+priorities, and greater assurance on right-of-way readiness of projects in 
+the RDC list.
+
+=====PAGE=====
+
+75
+References
+ALMEC Corporation. 2014. Roadmap for transport infrastructure development 
+for Metro Manila and its surrounding areas (Region III & Region IV-A): 
+Final report-supplemental report no. 2, Mega Manila Subway Project. 
+https://openjicareport.jica.go.jp/pdf/12149654.pdf (accessed on 
+July 20, 2022).
+Amojelar, D.G. 2013. DOTC to choose among 3 possible sites for common 
+train station. Interaksyon. January 29. https://web.archive.org/
+web/20170202014513/http://www.interaksyon.com/business/52281/
+dotc-to-choose-among-3-possible-sites-for-common-train-station 
+(accessed on September 20, 2021).
+Austria, J. 2019. Century contesting MRT 7 takeover of Lagro property. 
+Manila Standard . December 1. In https://manilastandard.net/business/
+corporate/311448/century-contesting-mrt-7-takeover-of-lagro-
+property.html (accessed on July 15, 2022).
+Barroga, G. 2022. San Miguel Corporation starts construction of MRT-7 
+depot. CNN Philippines . May 31. In https://www.cnnphilippines.com/
+news/2022/5/31/MRT7-train-depot-construction-starts.html (accessed 
+on July 15, 2022).
+Button, K. 2010. Transport economics, third ed. Northampton, MA:  Edward Elgar 
+Publishing Inc.
+———. 2022. Consolidated annual audit report on the Philippine National 
+Railways for the year ended December 31, 2021. Quezon City, Philippines: 
+COA. https://www.coa.gov.ph/reports/annual-audit-reports/aar-
+government-owned-and-or-controlled-corporations/#199-5438-
+philippine-national-railways-1656986682 (accessed on August 15, 2022).
+Cordero, T. 2020. PNR service delay caused by garbage dumped on rails—official, 
+GMA News. June 2. https://www.gmanetwork.com/news/topstories/
+nation/740848/pnr-service-delay-caused-by-garbage-dumped-on-rails-
+official/story (accessed on September 20, 2021).
+Department of Budget and Management (DBM). 2012. Often misconstrued budget 
+terminologies. Manila, Philippines: DBM. https://www.dbm.gov.ph/wp-
+content/uploads/2012/03/PGB-B6.pdf (accessed on November 25, 2022).
+———. 2020. National Budget Circular 578: Guidelines on the release of 
+funds for FY 2020. Manila, Philippines: DBM. https://www.dbm.gov.
+ph/wp-content/uploads/Issuances/2020/National-Budget-Circular/
+NATIONAL-BUDGET-CIRCULAR-NO-578-dated-January-6-2020 
+(accessed on November 28, 2022).
+———. 2021. National Budget Circular 583: Guidelines on the release of funds 
+for FY 2021. Manila, Philippines: DBM. https://law.upd.edu.ph/wp-
+
+=====PAGE=====
+
+76
+Road and Rail Transport Infrastructure in the Philippines
+content/uploads/2021/05/DBM-National-Budget-Circular-No-583.pdf 
+(accessed on November 28, 2022).
+———. 2022a. 2016–2021 Statement of appropriations, allotments, 
+obligations, disbursements and balances. Manila, Philippines: DBM. 
+https://www.dbm.gov.ph/index.php/programs-projects/statement-of-
+allotment-obligation-and-balances (accessed on November 25, 2022).
+———. 2022b. National Budget Circular 587: Guidelines on the release 
+of funds for FY 2022. Manila, Philippines: DBM. https://www.dbm.gov.
+ph/wp-content/uploads/Issuances/2022/National-Budget-Circular/NATIONAL-
+BUDGET-CIRCULAR-NO-587.pdf (accessed on November 28, 2022).
+Department of Health (DOH). 2022. Online National Electronic Injury 
+Surveillance System Factsheet 13 (1 to 4). Manila, Philippines: DOH. 
+https://oneiss.doh.gov.ph (accessed on June 15, 2022).
+Department of Public Works and Highways (DPWH). n.d. Master plan for 
+high standard highways/expressways for PPP. Manila, Philippines: 
+DPWH. https://www.dpwh.gov.ph/dpwh/PPP/others/hsh (accessed on 
+October 15, 2022).
+———. 2016. DPWH Atlas 2016. Manila, Philippines: DPWH.
+———. 2019. DPWH Atlas 2019. Manila, Philippines: DPWH.
+———. 2021. DPWH Atlas 2021 (online). Manila, Philippines: DPWH. 
+https://www.dpwh.gov.ph/dpwh/DPWH_ATLAS/index.htm 
+(accessed on May 15, 2022).
+———. 2022a. DPWH GIS web apps. Road and bridge inventory application. 
+Manila, Philippines: DPWH. https://www.dpwh.gov.ph/dpwh/gis/
+rbi (accessed on October 24, 2022).
+———. 2022b. DPWH opens Simora Bridge and 8-km road of the 
+Samar Pacific Coastal Road Project in Northern Samar. June 28. 
+Manila, Philippines: DPWH. https://www.dpwh.gov.ph/dpwh/
+news/26680 (accessed on July 20, 2022).
+Department of the Interior and Local Government (DILG). 2020. Memorandum 
+Circular 2020-119: Guidelines on the enhancement of the Local Roads 
+Network Development Plan (LRNDP). Quezon City, Philippines: DILG. 
+https://www.dilg.gov.ph/PDF_File/issuances/memo_circulars/dilg-
+memocircular-202097_966a39817a.pdf (accessed on July 25, 2021).
+Department of Transportation (DOTr). 2021. Imprinting a legacy: 
+Transformation of the Philippine public transport landscape. 2021 
+annual report.  Pasig City, Philippines: DOTr. https://dotr.gov.ph/ 
+(accessed on June 20, 2022). 
+Department of Transportation-Metrostar Express (DOTr-Metrostar Express). 
+2021. Daily ridership data for 2019 and 2020 (internal agency document 
+
+=====PAGE=====
+
+77
+References
+accessed through Freedom of Information request). Pasig City, 
+Philippines: DOTr.
+Desiderio, L. 2017. MOA inked on common MRT-LRT station. Philstar. 
+January 19. https://www.philstar.com/headlines/2017/01/19/1663525/
+moa-inked-common-mrt-lrt-station (accessed on July 15, 2022).
+Diokno-Sicat, C., C. Adaro, R. Maddawin, A. Castillo, and M. Mariano. 2020. 
+Baseline study on policy and governance gaps for the local government 
+support fund assistance to municipalities (LGSF-AM) program. Discussion 
+Paper Series 2020-03. Quezon City, Philippines: Philippine Institute for 
+Development Studies. https://www.pids.gov.ph/publication/discussion-
+papers/baseline-study-on-policy-and-governance-gaps-for-the-local-
+government-support-fund-assistance-to-municipalities-lgsf-am-
+program-integrated-report (accessed on August 3, 2022).
+Elemia, C. 2019. Poor national railways? Thousands suffer as PNR cancels 
+713 trips in only 2 months. Rappler. March 11. https://www.rappler.com/
+newsbreak/investigative/225369-philippine-national-railways-trip-
+cancellations-january-february-2019 (accessed on September 20, 2021).
+Francisco, K. and V. Lim. 2021. Government strategies in the water transport 
+sector: A closer look at Philippine ports. PIDS Discussion Paper 2021-47. 
+Quezon City, Philippines: Philippine Institute for Development Studies. 
+https://www.pids.gov.ph/publication/discussion-papers/government-
+strategies-in-the-water-transport-sector-a-closer-look-at-philippine-
+ports (accessed on July 20, 2022).
+———. 2022. Philippine air transport infrastructure: State, issues, government 
+strategies. PIDS Discussion Paper 2022-62. Quezon City, Philippines: 
+Philippine Institute for Development Studies. https://pids.gov.ph/
+publication/discussion-papers/philippine-air-transport-infrastructure-
+state-issues-government-strategies (accessed on December 31, 2022).
+Galvez, D. 2019. MRT-7 depot construction starts as courts grant DOTr, 
+SMC right of way. Inquirer. November 27. https://newsinfo.inquirer.
+net/1195091/mrt-7-depot-works-start-as-courts-grant-dotr-smrt7-
+writ-of-possession (accessed on July 15, 2022).
+GMA News. 2022a. PNR Calamba-Lucena route reopens. October 6. https://
+www.gmanetwork.com/news/topstories/regions/847222/pnr-calamba-
+lucena-route-reopens/story (accessed on November 21, 2022).
+GMA News. 2022b. Some PNR trips delayed due to ‘derailment incident’ in 
+Sta. Mesa, Manila. November 2. https://www.gmanetwork.com/news/
+topstories/metro/850045/some-pnr-trips-delayed-due-to-derailment-
+incident-in-sta-mesa-manila/story (accessed on November 21, 2022).
+
+=====PAGE=====
+
+78
+Road and Rail Transport Infrastructure in the Philippines
+International Institute for Management Development (IMD). 2022. IMD 
+World Competitiveness Booklet 2022 . In https://imd.cld.bz/IMD-World-
+Competitiveness-Booklet-2022 (accessed on June 30, 2022).
+Jaena, D. 2019. Enduring the PNR commute. Philippine Daily Inquirer . 
+December 12.  https://opinion.inquirer.net/125826/enduring-the-pnr-
+commute (accessed on September 20, 2021).
+Komatsuzaki, T. 2019. Improving public infrastructure in the Philippines. 
+Asian Development Review  36(2):159–184. In https://doi.org/10.1162/
+adev_a_00135.
+Leonen, J. 2018. PNR railroad train derails after leaving Paco station, Philippine 
+Daily Inquirer. March 24. https://newsinfo.inquirer.net/977797/
+breaking-pnr-railroad-train-derails-after-leaving-paco-station-
+transportation-pnr-train-derail (accessed on September 20, 2021).
+Light Rail Transit Authority (LRTA). 2021. PHL President Duterte inaugurates 
+LRT-2 East Extension Project. July 1. https://www.lrta.gov.ph/phl-
+president-duterte-inaugurates-lrt-2-east-extension-project (accessed on 
+September 15, 2021).
+———. 2022. Key performance indicator. https://www.lrta.gov.ph/key-
+performance-indicator/ (accessed on February 28, 2023).
+Mallari, D. 2020. Derailed PNR train snarls traffic in Gumaca, Quezon, 
+Philippine Daily Inquirer. October 17. In https://newsinfo.inquirer.
+net/1349097/pnr-train-derailed-snarls-traffic-in-gumaca-quezon 
+(accessed on September 20, 2021).
+Manahan, J. 2020. ‘Lack of coordination’: Around 60,000 electric poles 
+cause road obstruction nationwide, Gatchalian says, ABS-CBN News.  
+November 19. https://news.abs-cbn.com/news/11/19/20/lack-of-
+coordination-around-60000-electric-poles-cause-road-obstruction-
+nationwide-gatchalian-says (accessed on September 20, 2021).
+Manasan, R. and R. Mercado. 2001. An assessment of the absorptive capacity 
+of agencies involved in the public works sector. PIDS Discussion Paper 
+Series 2001-17. Quezon City, Philippines: Philippine Institute for 
+Development Studies. https://www.pids.gov.ph/publication/discussion-
+papers/an-assessment-of-the-absorptive-capacity-of-agencies-involved-
+in-the-public-works-sector (accessed on November 25, 2022).
+Menianao, S. 2022. Over 8K power poles block roads in Eastern Visayas. Philippine 
+News Agency. November 11. https://www.pna.gov.ph/articles/1188329 
+(accessed on November 25, 2022).
+Morallo, A. 2017. A year of battling through traffic and train queues. PhilStar. 
+July 5. https://www.philstar.com/headlines/2017/07/05/1714153/year-
+battling-through-traffic-and-train-queues (accessed on September 20, 2021).
+
+=====PAGE=====
+
+79
+References
+National Economic and Development Authority (NEDA). 2017. Philippine 
+Development Plan 2017–2022. Pasig City, Philippines: NEDA. https://pdp.
+neda.gov.ph/wp-content/uploads/2017/01/PDP-2017-2022-10-03-2017.
+pdf (accessed on August 2, 2022).
+———. 2021a. Updated Philippine Development Plan 2017 –2022. Pasig City, 
+Philippines: NEDA. https://pdp.neda.gov.ph/updated-pdp-2017-2022/ 
+(accessed on August 2, 2022).
+———. 2021b. Public infrastructure investment program files from NEDA 
+dated April 5, 2021. Pasig City, Philippines: NEDA.
+———. 2021c. Revised list of infrastructure flagship projects (IFPs) as of 
+May 12, 2021. Pasig City, Philippines: NEDA.
+———. 2022. Socioeconomic report 2021 (July 29, 2022 update). Pasig City, 
+Philippines: NEDA. https://neda.gov.ph/socioeconomic-report-2021 
+(accessed on August 2, 2022).
+National Economic and Development Authority Regional Office XII (NEDA 
+RO XII). 2022. Regional project monitoring system (RPMES) report as 
+of December 2021 (government document). Koronadal City, Philippines: 
+NEDA RO XII.
+National Mapping and Resource Information Authority (NAMRIA). n.d. Road 
+net map app. https://geoportal.gov.ph/gpapps/roadnet (accessed on 
+September 20, 2022).
+Philippine National Railways (PNR). 2022. Maps and timetables. In 
+https://pnr.gov.ph/getting-around/metro-commuter-line/maps-
+timetables.html (accessed on October 15, 2022).
+———. n.d. PNR route map. https://pnr.gov.ph/getting-around/route-map.
+html (accessed on October 15, 2022).
+Philippine Statistics Authority (PSA). 2019. Philippine Statistical Yearbook 
+2019. Quezon City, Phillippines: PSA. https://psa.gov.ph/sites/default/
+files/2019-PSY_61322_0.pdf (accessed on February 28, 2023).
+———. 2021a. Philippine Statistical Yearbook 2021 . Quezon City, Phillippines: 
+PSA. https://psa.gov.ph/sites/default/files/2021%20PSY_final_opt.pdf 
+(accessed on February 28, 2023).
+———. 2021b. Updated projected mid-year population for the Philippines based 
+on the 2015 POPCEN results: 2020–2025 (released on March 28, 2021).  
+Quezon City, Phillippines: PSA. https://psa.gov.ph/statistics/census/
+projected-population (accessed on June 15, 2022).
+———. 2021c. 2021 statistical indicators on Philippine development (StatDev). 
+Quezon City, Phillippines: PSA. https://psa.gov.ph/statdev-main 
+(accessed on November 22, 2022).
+———. 2022. Death rate due to road traffic injuries per 10,000 
+population. PSA OpenSTAT. Quezon City, Phillippines: PSA. 
+
+=====PAGE=====
+
+80
+Road and Rail Transport Infrastructure in the Philippines
+https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3I__
+G03/0123I3D0361.px/?rxid=e6de0df2-da41-47f0-afd7-a2bf491f8fc4 
+(accessed on February 28, 2023).
+Piad, T. 2022. Commuters’ nightmare returns: Long lines for zero to few rides. 
+Philippine Daily Inquirer.  July 19. https://inqmobility.com/2022/07/19/
+public-transport/commuters-nightmare-returns-long-lines-for-zero-
+to-few-rides (accessed on November 15, 2022).
+———. 2022. MRT Line 7 project brief (as of September 30, 2022).  Quezon City, 
+Phillippines: PPP Center.  https://ppp.gov.ph/ppp_projects/mrt-line-7/ 
+(accessed on November 15, 2022).
+Rey, A. 2021. Revise, revise, revise: Duterte’s Build, Build, Build list evolving up 
+to the end, Rappler. July 20. https://www.rappler.com/business/duterte-
+build-build-build-program-evolving-list-moving-timelines-end-term# 
+(accessed on August 30, 2022). 
+Rosales, E. 2022. Government still wants China as railway loan source. Philstar. 
+August 20. https://www.philstar.com/business/2022/08/20/2203778/
+government-still-wants-china-railway-loan-source (accessed on 
+August 30, 2022).
+Statista. 2022. Total number of commuter train passengers of the Manila Light 
+Rail Transit Line 1 (LRT-1) in the Philippines from 2012 to 2021. Statista.
+com. https://www.statista.com/statistics/1274257/philippines-number-
+commuter-train-passengers-lrt-1/ (accessed on February 28, 2023).
+Subingsubing, K. 2018. Right-of-way problems threaten to delay MRT 7 project. 
+Inquirer. August 8. https://newsinfo.inquirer.net/1018815/right-of-way-
+problems-threaten-to-delay-mrt-7-project (accessed on August 12, 2021).
+urbanrail.net. n.d. Manila LRT & metro. http://www.urbanrail.net/as/manila/
+manila.htm (accessed on February 28, 2021).
+World Bank. 2020. World development indicators. https://datatopics.
+worldbank.org/world-development-indicators (accessed on February 28, 2021).
+World Economic Forum (WEF). 2019. The Global Competitiveness Report 2019. 
+Geneva, Switzerland: WEF. https://www3.weforum.org/docs/WEF_
+TheGlobalCompetitivenessReport2019.pdf (accessed on January 31, 
+2021).
+
+=====PAGE=====
+
+81
+The Authors
+Adoracion M. Navarro is a senior research fellow at PIDS. She has 
+a PhD in Economics from the Unversity of the Philippines (UP). Her 
+research interests are regional (subnational) development, energy and 
+other infrastructure sectors, and public-private partnerships.
+Jokkaz S. Latigar is a former research analyst at PIDS. He has a 
+bachelor’s degree in Sociology from UP and is currently finishing his 
+master’s in Agricultural Economics at the University of Hohenheim in 
+Germany. He is involved in research on agriculture and rural development.
+
+=====PAGE=====
+
+
+
+=====PAGE=====
+
+
+
+=====PAGE=====
+

@@ -1,0 +1,692 @@
+[
+ [
+  "farrar2007",
+  "An introduction to structural health monitoring",
+  "Farrar",
+  2007
+ ],
+ [
+  "brownjohn2007",
+  "Structural health monitoring of civil infrastructure",
+  "Brownjohn",
+  2007
+ ],
+ [
+  "worden2007",
+  "The fundamental axioms of structural health monitoring",
+  "Worden",
+  2007
+ ],
+ [
+  "doebling1998",
+  "A summary review of vibration-based damage identification methods",
+  "Doebling",
+  1998
+ ],
+ [
+  "salawu1997",
+  "Detection of structural damage through changes in frequency: a review",
+  "Salawu",
+  1997
+ ],
+ [
+  "carden2004",
+  "Vibration based condition monitoring: a review",
+  "Carden",
+  2004
+ ],
+ [
+  "fan2011",
+  "Vibration-based damage identification methods: a review and comparative study",
+  "Fan",
+  2011
+ ],
+ [
+  "das2016",
+  "Vibration-based damage detection techniques used for health monitoring of structures: a review",
+  "Das",
+  2016
+ ],
+ [
+  "avci2021",
+  "A review of vibration-based damage detection in civil structures: from traditional methods to machine learning and deep learning applications",
+  "Avci",
+  2021
+ ],
+ [
+  "azhar2024",
+  "Recent vibration-based structural health monitoring on steel bridges: systematic literature review",
+  "Azhar",
+  2024
+ ],
+ [
+  "deng2023",
+  "The current development of structural health monitoring for bridges: a review",
+  "Deng",
+  2023
+ ],
+ [
+  "ko2005",
+  "Technology developments in structural health monitoring of large-scale bridges",
+  "Ko",
+  2005
+ ],
+ [
+  "brownjohn2011",
+  "Vibration-based monitoring of civil infrastructure: challenges and successes",
+  "Brownjohn",
+  2011
+ ],
+ [
+  "hasani2023",
+  "Operational modal analysis on bridges: a comprehensive review",
+  "Hasani",
+  2023
+ ],
+ [
+  "moravvej2024",
+  "Reference-free vibration-based damage identification techniques for bridge structural health monitoring—a critical review and perspective",
+  "Moravvej",
+  2024
+ ],
+ [
+  "chaudhari2026",
+  "Next generation vibration-based structural health monitoring for bridges: a systematic review of AI, IoT, and digital twin integrations",
+  "Chaudhari",
+  2026
+ ],
+ [
+  "an2019",
+  "Recent progress and future trends on damage identification methods for bridge structures",
+  "An",
+  2019
+ ],
+ [
+  "sun2020",
+  "Review of bridge structural health monitoring aided by big data and artificial intelligence: from condition assessment to damage detection",
+  "Sun",
+  2020
+ ],
+ [
+  "rizzo2021",
+  "Challenges in bridge health monitoring: a review",
+  "Rizzo",
+  2021
+ ],
+ [
+  "seo2016",
+  "Summary review of structural health monitoring applications for highway bridges",
+  "Seo",
+  2016
+ ],
+ [
+  "agdas2016",
+  "Comparison of visual inspection and structural-health monitoring as bridge condition assessment methods",
+  "Agdas",
+  2016
+ ],
+ [
+  "phares2004",
+  "Routine highway bridge inspection condition documentation accuracy and reliability",
+  "Phares",
+  2004
+ ],
+ [
+  "graybeal2002",
+  "Visual inspection of highway bridges",
+  "Graybeal",
+  2002
+ ],
+ [
+  "cawley2018",
+  "Structural health monitoring: closing the gap between research and industrial deployment",
+  "Cawley",
+  2018
+ ],
+ [
+  "wenzel2009",
+  "Health monitoring of bridges",
+  "Wenzel",
+  2009
+ ],
+ [
+  "rainieri2014",
+  "Operational modal analysis of civil engineering structures: an introduction and guide for applications",
+  "Rainieri",
+  2014
+ ],
+ [
+  "brincker2015",
+  "Introduction to operational modal analysis",
+  "Brincker",
+  2015
+ ],
+ [
+  "bendat2010",
+  "Random data: analysis and measurement procedures",
+  "Bendat",
+  2010
+ ],
+ [
+  "brincker2001",
+  "Modal identification of output-only systems using frequency domain decomposition",
+  "Brincker",
+  2001
+ ],
+ [
+  "peeters1999",
+  "Reference-based stochastic subspace identification for output-only modal analysis",
+  "Peeters",
+  1999
+ ],
+ [
+  "reynders2012",
+  "System identification methods for (operational) modal analysis: review and comparison",
+  "Reynders",
+  2012
+ ],
+ [
+  "cooley1965",
+  "An algorithm for the machine calculation of complex Fourier series",
+  "Cooley",
+  1965
+ ],
+ [
+  "welch1967",
+  "The use of fast Fourier transform for the estimation of power spectra: a method based on time averaging over short, modified periodograms",
+  "Welch",
+  1967
+ ],
+ [
+  "harris1978",
+  "On the use of windows for harmonic analysis with the discrete Fourier transform",
+  "Harris",
+  1978
+ ],
+ [
+  "shannon1949",
+  "Communication in the presence of noise",
+  "Shannon",
+  1949
+ ],
+ [
+  "magalhaes2012",
+  "Vibration based structural health monitoring of an arch bridge: from automated OMA to damage detection",
+  "Magalhães",
+  2012
+ ],
+ [
+  "chen2017",
+  "Operational modal analysis of an eleven-span concrete bridge subjected to weak ambient excitations",
+  "Chen",
+  2017
+ ],
+ [
+  "whelan2009",
+  "Real-time wireless vibration monitoring for operational modal analysis of an integral abutment highway bridge",
+  "Whelan",
+  2009
+ ],
+ [
+  "ren2004",
+  "Experimental and analytical modal analysis of steel arch bridge",
+  "Ren",
+  2004
+ ],
+ [
+  "sohn2007",
+  "Effects of environmental and operational variability on structural health monitoring",
+  "Sohn",
+  2007
+ ],
+ [
+  "peeters2001",
+  "One-year monitoring of the Z24-Bridge: environmental effects versus damage events",
+  "Peeters",
+  2001
+ ],
+ [
+  "cornwell1999",
+  "Environmental variability of modal properties",
+  "Cornwell",
+  1999
+ ],
+ [
+  "moser2011",
+  "Environmental effects on the identified natural frequencies of the Dowling Hall Footbridge",
+  "Moser",
+  2011
+ ],
+ [
+  "xia2012",
+  "Temperature effect on vibration properties of civil structures: a literature review and case studies",
+  "Xia",
+  2012
+ ],
+ [
+  "cross2013",
+  "Long-term monitoring and data analysis of the Tamar Bridge",
+  "Cross",
+  2013
+ ],
+ [
+  "zhou2019",
+  "Effects of environmental and operational actions on the modal frequency variations of a sea-crossing bridge: a periodicity perspective",
+  "Zhou",
+  2019
+ ],
+ [
+  "wang2022",
+  "Eliminating environmental and operational effects on structural modal frequency: a comprehensive review",
+  "Wang",
+  2022
+ ],
+ [
+  "kim2003",
+  "Effect of vehicle weight on natural frequencies of bridges measured from traffic-induced vibration",
+  "Kim",
+  2003
+ ],
+ [
+  "chang2014",
+  "Variability in bridge frequency induced by a parked vehicle",
+  "Chang",
+  2014
+ ],
+ [
+  "cantero2017",
+  "Evolution of bridge frequencies and modes of vibration during truck passage",
+  "Cantero",
+  2017
+ ],
+ [
+  "deraemaeker2008",
+  "Vibration-based structural health monitoring using output-only measurements under changing environment",
+  "Deraemaeker",
+  2008
+ ],
+ [
+  "gorski2020",
+  "Variability evaluation of dynamic characteristics of highway steel bridge based on daily traffic-induced vibrations",
+  "Górski",
+  2020
+ ],
+ [
+  "soyoz2009",
+  "Long-term monitoring and identification of bridge structural parameters",
+  "Soyoz",
+  2009
+ ],
+ [
+  "kim2016truss",
+  "A field experiment on a steel Gerber-truss bridge for damage detection utilizing vibration monitoring data",
+  "Kim",
+  2016
+ ],
+ [
+  "chang2016truss",
+  "Modal-parameter identification and vibration-based damage detection of a damaged steel truss bridge",
+  "Chang",
+  2016
+ ],
+ [
+  "siriwardane2015",
+  "Vibration measurement-based simple technique for damage detection of truss bridges: a case study",
+  "Siriwardane",
+  2015
+ ],
+ [
+  "paultre1992",
+  "Bridge dynamics and dynamic amplification factors — a review of analytical and experimental findings",
+  "Paultre",
+  1992
+ ],
+ [
+  "karimi2022",
+  "A simple conceptual model for estimating the first bending natural frequency of bridge superstructures",
+  "Karimi",
+  2022
+ ],
+ [
+  "lynch2006",
+  "A summary review of wireless sensors and sensor networks for structural health monitoring",
+  "Lynch",
+  2006
+ ],
+ [
+  "lynch2007",
+  "An overview of wireless structural health monitoring for civil structures",
+  "Lynch",
+  2007
+ ],
+ [
+  "celebi2006",
+  "Real-time seismic monitoring of the new Cape Girardeau Bridge and preliminary analyses of recorded data: an overview",
+  "Çelebi",
+  2006
+ ],
+ [
+  "kim2007",
+  "Health monitoring of civil infrastructures using wireless sensor networks",
+  "Kim",
+  2007
+ ],
+ [
+  "jang2010",
+  "Structural health monitoring of a cable-stayed bridge using smart sensor technology: deployment and evaluation",
+  "Jang",
+  2010
+ ],
+ [
+  "pakzad2008",
+  "Design and implementation of scalable wireless sensor network for structural monitoring",
+  "Pakzad",
+  2008
+ ],
+ [
+  "rice2010",
+  "Flexible smart sensor framework for autonomous structural health monitoring",
+  "Rice",
+  2010
+ ],
+ [
+  "spencer2004",
+  "Smart sensing technology: opportunities and challenges",
+  "Spencer",
+  2004
+ ],
+ [
+  "noel2017",
+  "Structural health monitoring using wireless sensor networks: a comprehensive survey",
+  "Noel",
+  2017
+ ],
+ [
+  "abdulkarem2020",
+  "Wireless sensor network for structural health monitoring: a contemporary review of technologies, challenges, and future direction",
+  "Abdulkarem",
+  2020
+ ],
+ [
+  "sofi2022",
+  "Structural health monitoring using wireless smart sensor network – an overview",
+  "Sofi",
+  2022
+ ],
+ [
+  "wong2004",
+  "Instrumentation and health monitoring of cable-supported bridges",
+  "Wong",
+  2004
+ ],
+ [
+  "komarizadehasl2022a",
+  "Low-cost wireless structural health monitoring of bridges",
+  "Komarizadehasl",
+  2022
+ ],
+ [
+  "komarizadehasl2022b",
+  "Operational and analytical modal analysis of a bridge using low-cost wireless Arduino-based accelerometers",
+  "Komarizadehasl",
+  2022
+ ],
+ [
+  "komarizadehasl2024",
+  "Eigenfrequency analysis of bridges using a smartphone and a novel low-cost accelerometer prototype",
+  "Komarizadehasl",
+  2024
+ ],
+ [
+  "komarizadehasl2021",
+  "Development of a low-cost system for the accurate measurement of structural vibrations",
+  "Komarizadehasl",
+  2021
+ ],
+ [
+  "hasani2024",
+  "A wireless data acquisition system based on MEMS accelerometers for operational modal analysis of bridges",
+  "Hasani",
+  2024
+ ],
+ [
+  "hidalgo2024",
+  "Low-cost, low-power edge computing system for structural health monitoring in an IoT framework",
+  "Hidalgo-Fort",
+  2024
+ ],
+ [
+  "giermann2025",
+  "Structural monitoring without a budget—laboratory results and field report on the use of low-cost acceleration sensors",
+  "Giermann",
+  2025
+ ],
+ [
+  "ribeiro2019",
+  "Evaluation of low-cost MEMS accelerometers for SHM: frequency and damping identification of civil structures",
+  "Ribeiro",
+  2019
+ ],
+ [
+  "ali2019",
+  "Ambient vibration testing of a pedestrian bridge using low-cost accelerometers for SHM applications",
+  "Ali",
+  2019
+ ],
+ [
+  "eldahr2022",
+  "Design and validation of an accurate low-cost data acquisition system for structural health monitoring of a pedestrian bridge",
+  "El Dahr",
+  2022
+ ],
+ [
+  "villacorta2021",
+  "Design and validation of a scalable, reconfigurable and low-cost structural health monitoring system",
+  "Villacorta",
+  2021
+ ],
+ [
+  "zhu2018",
+  "Development of a high-sensitivity wireless accelerometer for structural health monitoring",
+  "Zhu",
+  2018
+ ],
+ [
+  "sabato2017",
+  "Wireless MEMS-based accelerometer sensor boards for structural vibration monitoring: a review",
+  "Sabato",
+  2017
+ ],
+ [
+  "bedon2018",
+  "Prototyping and validation of MEMS accelerometers for structural health monitoring—the case study of the Pietratagliata cable-stayed bridge",
+  "Bedon",
+  2018
+ ],
+ [
+  "ozdagli2018",
+  "Low-cost, efficient wireless intelligent sensors (LEWIS) measuring real-time reference-free dynamic displacements",
+  "Ozdagli",
+  2018
+ ],
+ [
+  "grimmelsman2020",
+  "Experimental evaluation of low-cost accelerometers for dynamic characterization of bridges",
+  "Grimmelsman",
+  2020
+ ],
+ [
+  "girolami2018",
+  "Modal analysis of structures with low-cost embedded systems",
+  "Girolami",
+  2018
+ ],
+ [
+  "varanis2018",
+  "MEMS accelerometers for mechanical vibrations analysis: a comprehensive review with applications",
+  "Varanis",
+  2018
+ ],
+ [
+  "emadi2025",
+  "Application of intelligent low-cost accelerometers for bridge monitoring with a deep learning approach",
+  "Emadi",
+  2025
+ ],
+ [
+  "feng2015",
+  "Citizen sensors for SHM: use of accelerometer data from smartphones",
+  "Feng",
+  2015
+ ],
+ [
+  "ozer2015",
+  "Citizen sensors for SHM: towards a crowdsourcing platform",
+  "Ozer",
+  2015
+ ],
+ [
+  "matarazzo2018",
+  "Crowdsensing framework for monitoring bridge vibrations using moving smartphones",
+  "Matarazzo",
+  2018
+ ],
+ [
+  "alavi2019",
+  "An overview of smartphone technology for citizen-centered, real-time and scalable civil infrastructure monitoring",
+  "Alavi",
+  2019
+ ],
+ [
+  "delgado2018",
+  "Structural performance monitoring using a dynamic data-driven BIM environment",
+  "Delgado",
+  2018
+ ],
+ [
+  "boddupalli2019",
+  "Improved visualization of infrastructure monitoring data using building information modeling",
+  "Boddupalli",
+  2019
+ ],
+ [
+  "opoku2021",
+  "Digital twin application in the construction industry: a literature review",
+  "Opoku",
+  2021
+ ],
+ [
+  "jiang2021",
+  "Digital twin and its implementations in the civil engineering sector",
+  "Jiang",
+  2021
+ ],
+ [
+  "shim2019",
+  "Development of a bridge maintenance system for prestressed concrete bridges using 3D digital twin model",
+  "Shim",
+  2019
+ ],
+ [
+  "haklay2008",
+  "OpenStreetMap: user-generated street maps",
+  "Haklay",
+  2008
+ ],
+ [
+  "glisic2014",
+  "Advanced visualization and accessibility to heterogeneous monitoring data",
+  "Glisic",
+  2014
+ ],
+ [
+  "gou2021",
+  "Knowledge distillation: a survey",
+  "Gou",
+  2021
+ ],
+ [
+  "hsieh2023",
+  "Distilling step-by-step! Outperforming larger language models with less training data and smaller model sizes",
+  "Hsieh",
+  2023
+ ],
+ [
+  "malekloo2022",
+  "Machine learning and structural health monitoring overview with emerging technology and high-dimensional data source highlights",
+  "Malekloo",
+  2022
+ ],
+ [
+  "bao2021",
+  "Machine learning paradigm for structural health monitoring",
+  "Bao",
+  2021
+ ],
+ [
+  "azimi2020",
+  "Data-driven structural health monitoring and damage detection through deep learning: state-of-the-art review",
+  "Azimi",
+  2020
+ ],
+ [
+  "flah2021",
+  "Machine learning algorithms in civil structural health monitoring: a systematic review",
+  "Flah",
+  2021
+ ],
+ [
+  "zinno2022",
+  "Artificial intelligence and structural health monitoring of bridges: a review of the state-of-the-art",
+  "Zinno",
+  2022
+ ],
+ [
+  "saka2023",
+  "Conversational artificial intelligence in the AEC industry: a review of present status, challenges and opportunities",
+  "Saka",
+  2023
+ ],
+ [
+  "ray2022",
+  "A review on TinyML: state-of-the-art and prospects",
+  "Ray",
+  2022
+ ],
+ [
+  "west2022",
+  "Symbolic knowledge distillation: from general language models to commonsense models",
+  "West",
+  2022
+ ],
+ [
+  "gavina2017",
+  "Wireless smart sensor network system using SmartBridge sensor nodes for structural health monitoring of existing concrete bridges",
+  "Gaviña",
+  2017
+ ],
+ [
+  "payawal2017",
+  "Data calibration of the actual versus the theoretical micro electro mechanical systems (MEMS) based accelerometer reading through remote monitoring of Padre Jacinto Zamora Flyover",
+  "Payawal",
+  2017
+ ],
+ [
+  "lau2018",
+  "Fuzzy based bridge structural health rating of existing bridges using accelerometer sensors: case of Zamora Bridge",
+  "Lau",
+  2018
+ ],
+ [
+  "richey2005",
+  "Developmental research methods: creating knowledge from instructional design and development practice",
+  "Richey",
+  2005
+ ],
+ [
+  "oecd2024",
+  "Economic outlook for Southeast Asia, China and India 2024: developing amid disaster risks",
+  "OECD",
+  2024
+ ]
+]

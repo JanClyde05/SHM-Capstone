@@ -1,0 +1,400 @@
+{
+ "supplies": [
+  {
+   "from": "J1.A4",
+   "to": "F1.1",
+   "net": "/VBUS",
+   "connected": true,
+   "lengthMm": 6.74,
+   "narrowestMm": 0.5,
+   "milliohms": 9.5,
+   "vias": 2,
+   "layers": [
+    "B.Cu",
+    "F.Cu"
+   ],
+   "assumedA": 0.5,
+   "dropMv": 4.8
+  },
+  {
+   "from": "J1.B4",
+   "to": "F1.1",
+   "net": "/VBUS",
+   "connected": true,
+   "lengthMm": 0.92,
+   "narrowestMm": 0.5,
+   "milliohms": 0.9,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ],
+   "assumedA": 0.5,
+   "dropMv": 0.5
+  },
+  {
+   "from": "F1.2",
+   "to": "U8.1",
+   "net": "+5V",
+   "connected": true,
+   "lengthMm": 29.96,
+   "narrowestMm": 0.5,
+   "milliohms": 32.4,
+   "vias": 2,
+   "layers": [
+    "F.Cu",
+    "B.Cu"
+   ],
+   "assumedA": 0.5,
+   "dropMv": 16.2
+  },
+  {
+   "from": "F1.2",
+   "to": "R5.1",
+   "net": "+5V",
+   "connected": true,
+   "lengthMm": 16.41,
+   "narrowestMm": 0.5,
+   "milliohms": 19.0,
+   "vias": 2,
+   "layers": [
+    "F.Cu",
+    "B.Cu"
+   ],
+   "assumedA": 0.03,
+   "dropMv": 0.6
+  },
+  {
+   "from": "R5.2",
+   "to": "U9.1",
+   "net": "/5V_FILT",
+   "connected": true,
+   "lengthMm": 6.28,
+   "narrowestMm": 0.3,
+   "milliohms": 9.2,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ],
+   "assumedA": 0.03,
+   "dropMv": 0.3
+  },
+  {
+   "from": "U8.5",
+   "to": "U1.2",
+   "net": "+3.3V",
+   "connected": true,
+   "lengthMm": 5.4,
+   "narrowestMm": 0.5,
+   "milliohms": 5.3,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ],
+   "assumedA": 0.5,
+   "dropMv": 2.6
+  }
+ ],
+ "decoupling": [
+  {
+   "pin": "U1.2",
+   "what": "module 3V3",
+   "capacitor": "C4.1",
+   "straightMm": 1.57,
+   "byTrackMm": 1.3,
+   "pinToViaMm": 4.73,
+   "capToViaMm": 3.89
+  },
+  {
+   "pin": "U8.1",
+   "what": "U8 input",
+   "capacitor": "C1.1",
+   "straightMm": 3.29,
+   "byTrackMm": 5.42,
+   "pinToViaMm": 1.12,
+   "capToViaMm": 0.88
+  },
+  {
+   "pin": "U8.5",
+   "what": "U8 output",
+   "capacitor": "C3.1",
+   "straightMm": 2.84,
+   "byTrackMm": 2.3,
+   "pinToViaMm": 1.23,
+   "capToViaMm": 4.04
+  },
+  {
+   "pin": "U9.1",
+   "what": "U9 input",
+   "capacitor": "C6.1",
+   "straightMm": 6.27,
+   "byTrackMm": 7.2,
+   "pinToViaMm": null,
+   "capToViaMm": null
+  },
+  {
+   "pin": "U9.5",
+   "what": "U9 output",
+   "capacitor": "C7.1",
+   "straightMm": 2.91,
+   "byTrackMm": 2.49,
+   "pinToViaMm": 2.18,
+   "capToViaMm": 1.01
+  },
+  {
+   "pin": "U5.1",
+   "what": "ADC A AVDD",
+   "capacitor": "C17.1",
+   "straightMm": 1.35,
+   "byTrackMm": 1.3,
+   "pinToViaMm": 0.65,
+   "capToViaMm": 0.7
+  },
+  {
+   "pin": "U5.20",
+   "what": "ADC A DVDD",
+   "capacitor": "C18.1",
+   "straightMm": 1.35,
+   "byTrackMm": 2.22,
+   "pinToViaMm": 1.51,
+   "capToViaMm": 0.77
+  },
+  {
+   "pin": "U5.18",
+   "what": "ADC A CAP",
+   "capacitor": "C19.1",
+   "straightMm": 2.1,
+   "byTrackMm": 1.76,
+   "pinToViaMm": null,
+   "capToViaMm": null
+  },
+  {
+   "pin": "U6.1",
+   "what": "ADC B AVDD",
+   "capacitor": "C27.1",
+   "straightMm": 1.93,
+   "byTrackMm": 1.57,
+   "pinToViaMm": 1.29,
+   "capToViaMm": 0.76
+  },
+  {
+   "pin": "U6.20",
+   "what": "ADC B DVDD",
+   "capacitor": "C28.1",
+   "straightMm": 2.75,
+   "byTrackMm": null,
+   "pinToViaMm": 0.65,
+   "capToViaMm": 0.88
+  },
+  {
+   "pin": "U6.18",
+   "what": "ADC B CAP",
+   "capacitor": "C29.1",
+   "straightMm": 1.81,
+   "byTrackMm": 1.51,
+   "pinToViaMm": null,
+   "capToViaMm": null
+  },
+  {
+   "pin": "U7.1",
+   "what": "ADC C AVDD",
+   "capacitor": "C37.1",
+   "straightMm": 1.92,
+   "byTrackMm": 1.84,
+   "pinToViaMm": 2.13,
+   "capToViaMm": 0.82
+  },
+  {
+   "pin": "U7.20",
+   "what": "ADC C DVDD",
+   "capacitor": "C38.1",
+   "straightMm": 2.75,
+   "byTrackMm": null,
+   "pinToViaMm": 0.65,
+   "capToViaMm": 0.9
+  },
+  {
+   "pin": "U7.18",
+   "what": "ADC C CAP",
+   "capacitor": "C39.1",
+   "straightMm": 1.8,
+   "byTrackMm": 1.76,
+   "pinToViaMm": null,
+   "capToViaMm": null
+  },
+  {
+   "pin": "U2.15",
+   "what": "sensor A VS",
+   "capacitor": "C11.1",
+   "straightMm": 1.81,
+   "byTrackMm": 1.62,
+   "pinToViaMm": null,
+   "capToViaMm": null
+  },
+  {
+   "pin": "U3.15",
+   "what": "sensor B VS",
+   "capacitor": "C22.1",
+   "straightMm": 1.23,
+   "byTrackMm": 0.98,
+   "pinToViaMm": null,
+   "capToViaMm": null
+  },
+  {
+   "pin": "U4.15",
+   "what": "sensor C VS",
+   "capacitor": "C32.1",
+   "straightMm": 1.54,
+   "byTrackMm": 1.37,
+   "pinToViaMm": null,
+   "capToViaMm": null
+  }
+ ],
+ "analog": [
+  {
+   "net": "/ACC_A_X",
+   "trackMm": 6.3,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ]
+  },
+  {
+   "net": "/ACC_A_Y",
+   "trackMm": 6.3,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ]
+  },
+  {
+   "net": "/ACC_A_Z",
+   "trackMm": 7.1,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ]
+  },
+  {
+   "net": "/ACC_B_X",
+   "trackMm": 8.2,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ]
+  },
+  {
+   "net": "/ACC_B_Y",
+   "trackMm": 8.5,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ]
+  },
+  {
+   "net": "/ACC_B_Z",
+   "trackMm": 10.1,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ]
+  },
+  {
+   "net": "/ACC_C_X",
+   "trackMm": 8.1,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ]
+  },
+  {
+   "net": "/ACC_C_Y",
+   "trackMm": 8.3,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ]
+  },
+  {
+   "net": "/ACC_C_Z",
+   "trackMm": 10.1,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ]
+  },
+  {
+   "net": "/VMID_A",
+   "trackMm": 13.5,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ]
+  },
+  {
+   "net": "/VMID_B",
+   "trackMm": 15.3,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ]
+  },
+  {
+   "net": "/VMID_C",
+   "trackMm": 15.8,
+   "vias": 0,
+   "layers": [
+    "F.Cu"
+   ]
+  }
+ ],
+ "usb": [
+  {
+   "from": "J1.B7",
+   "to": "U10.1",
+   "lengthMm": 3.32,
+   "vias": 0
+  },
+  {
+   "from": "J1.A7",
+   "to": "U10.1",
+   "lengthMm": 6.63,
+   "vias": 0
+  },
+  {
+   "from": "J1.A6",
+   "to": "U10.3",
+   "lengthMm": 6.8,
+   "vias": 0
+  },
+  {
+   "from": "J1.B6",
+   "to": "U10.3",
+   "lengthMm": 6.8,
+   "vias": 0
+  },
+  {
+   "from": "U10.6",
+   "to": "R3.1",
+   "lengthMm": 9.76,
+   "vias": 0
+  },
+  {
+   "from": "U10.4",
+   "to": "R4.1",
+   "lengthMm": 9.76,
+   "vias": 0
+  },
+  {
+   "from": "R3.2",
+   "to": "U1.13",
+   "lengthMm": 1.29,
+   "vias": 0
+  },
+  {
+   "from": "R4.2",
+   "to": "U1.14",
+   "lengthMm": 1.29,
+   "vias": 0
+  }
+ ]
+}

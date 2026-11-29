@@ -1,0 +1,43 @@
+{
+ "comparedWith": "DOST-ASTI EPDC, Annex A of EPDC-MAN-PM-001 rev 02 (28 September 2026), read first-hand: pattern width 0.3 mm, pattern space 0.254 mm, hole 0.4 mm, annular ring 0.254 mm, outline to copper 0.3 mm",
+ "belowLimits": [
+  {
+   "feature": "trackWidth",
+   "mm": 0.26,
+   "what": "a track of Net-(J1-D--PadA7) on F.Cu",
+   "at": [
+    127.75,
+    81.125
+   ],
+   "limit": 0.3
+  },
+  {
+   "feature": "clearance",
+   "mm": 0.24,
+   "what": "a track of Net-(J1-CC1) and a track of Net-(J1-D--PadA7) on F.Cu",
+   "at": [
+    127.95,
+    80.425
+   ],
+   "limit": 0.254
+  },
+  {
+   "feature": "clearance",
+   "mm": 0.24,
+   "what": "J1.A5 and J1.B7 on F.Cu",
+   "at": [
+    128.27,
+    80.49
+   ],
+   "limit": 0.254
+  }
+ ],
+ "alsoToAsk": [
+  "three 3.2 mm mounting holes: Annex A lists drills from 0.4 to 2.0 mm only",
+  "the receptacle's two 0.65 mm unplated locating holes: Annex A rounds drill sizes to the nearest 0.1 mm (ask for 0.7 mm)",
+  "two paste-plated vias, at (132.6, 84.175) and (126.425, 61.1), carry the board's whole supply current",
+  "R42 and R43 are on the back of the board (the inquiry form's box \"Double-sided Mount\")",
+  "D-, CC1 and CC2 tracks run under the receptacle's metal shell: the board needs solder mask"
+ ],
+ "fullList": "PCB Files/Claude Build/docs/10_EPDC_VARIANT_STATUS.md, sections 5 and 8"
+}

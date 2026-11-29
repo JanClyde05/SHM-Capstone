@@ -1,0 +1,108 @@
+https://www.dora.lib4ri.ch/empa/item/empa:16409
+Dynamic Load Tests on Highway Bridges in Switzerland. 60 Years Experience of EMPA | Lib4RI
+
+Repositories
+About DORA
+SUBMIT PUBLICATION
+DORA Empa
+Browse Empa repository
+Author list
+Laboratory list
+Advanced search
+BOOK
+Empa repository
+Dynamic Load Tests on Highway Bridges in Switzerland. 60 Years Experience of EMPA
+Cantieni R
+1983. Empa-Berichte.
+Citation
+Details
+Abstract
+In the main body of this report (Sections 3 and 4) the technology and results of dynamic load tests on highway bridges which the Section Concrete Structures of the EMPA carried out in standardized form since 1958 are given. The degree of standardization of the tests on 226 bridges (predominantly concrete) proved sufficiently high to draw some general conclusions about the behavior of highway bridges under dynamic loading with a single, heavy, two-axle truck.
+In particular, it was found that a highway bridge exhibits a pronounced dynamic response to the passage of a truck only if its lowest natural frequency lies in the same frequency region as one of the two vehicle modes and if the vehicle speed and pavement roughness are "tuned" to each other so that the corresponding vibrations of the vehicle will be excited.
+Based on the results, an empirical formula was developed for estimating the fundamental frequency of a bridge as a function of its largest span.
+Analysis of the measured damping values allowed a rather clear separation of bridges having strong and weak damping.
+These central portions of the report are preceded by two sections in which the history and general problems of dynamic load tests on highway bridges are briefly discussed. In addition, Section 5 illustrates specific problems through examples of tests on four bridges. The final section describes further development including research, measuring and test procedures, code provisions and signal analysis.
+SHOW MORE
+Citation
+Citation Style: APA
+Cantieni, R. (1983). Dynamic Load Tests on Highway Bridges in Switzerland. 60 Years Experience of EMPA. Empa-Berichte: Vol. 211. Dübendorf: Empa.
+COPY CITATION
+
+Persistent URL
+
+https://www.dora.lib4ri.ch/empa/item/empa:16409
+COPY PERSISTENT URL
+Details
+Publication Type
+Book
+Title
+Dynamic Load Tests on Highway Bridges in Switzerland. 60 Years Experience of EMPA
+Author(s)
+Cantieni, R.
+	
+000 Empa
+Series Title
+Empa-Berichte
+Volume
+211
+Publisher
+Empa
+Publication Place
+Dübendorf
+Pages
+72
+Publication Year
+1983
+Collections
+Empa Publications
+Open Access
+Download
+PUBLISHED VERSION
+PDF
+License:
+in copyright
+Citation Counts
+Web of Science :
+
+not available
+
+Scopus :
+
+not available
+
+CrossRef :
+
+not available
+
+Statistics
+Views :
+
+1563
+
+Downloads :
+
+1523
+
+Feedback
+SUGGEST A CORRECTION
+SUBMIT AN ACCEPTED VERSION
+ADD A DOI OF RELATED RESEARCH DATA
+CONTACT
+Lib4RI c/o Eawag
+Überlandstrasse 133
+Dübendorf
+Switzerland
++41 58 765 57 00
+dora@lib4ri.ch
+www.lib4ri.ch
+COPYRIGHT
+All metadata is available for reuse under a CC0 license and may be used, modified and redistributed without prior consent. Full-texts are free to download for personal use. All other uses require the rights holder's permission.
+PARTNER INSTITUTES
+Eawag
+Empa
+PSI
+WSL
+DORA LINKS
+Content policy
+Data protection policy
+Service provided by

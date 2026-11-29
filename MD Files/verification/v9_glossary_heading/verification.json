@@ -1,0 +1,73 @@
+{
+  "record": "V9 Definition of Terms heading spacing correction",
+  "created_local": "2026-10-30T21:13:08+08:00",
+  "status": "passed for scoped glossary formatting, DOCX integrity, pagination, and rendered layout checks",
+  "authority": "User requested spacing correction based on PDF annotation at physical page 20.",
+  "approval_boundary": "V2 remains the approved source; V9 remains a separate review candidate.",
+  "artifacts": {
+    "pre_spacing_docx": {
+      "path": "MD Files\\verification\\v9_glossary_heading\\SHM_Research_Aligned_Revision_Draft_v9_pre_spacing.docx",
+      "bytes": 3075651,
+      "sha256": "BCD8B916EE54AAA4414DC7A3D4AAC5FD7B79A193110E2ADE21625A17A6CD1B80"
+    },
+    "final_docx": {
+      "path": "Documents\\The Real Research Paper\\GPT Paper\\SHM_Research_Aligned_Revision_Draft_v9.docx",
+      "bytes": 3075662,
+      "sha256": "0628038E09AD0D814B7933616EB2153DD5389316FCAE01325CEEB7681CA47ECF"
+    },
+    "pre_spacing_pdf": {
+      "path": "MD Files\\verification\\v9_glossary_heading\\SHM_Research_Aligned_Revision_Draft_v9_pre_spacing.pdf",
+      "bytes": 1722142,
+      "sha256": "ED6DAE71277C2A7C2D69095E260E453E213A0859C576CEF28926A6D0814D712D"
+    },
+    "final_pdf": {
+      "path": "Documents\\The Real Research Paper\\GPT Paper\\SHM_Research_Aligned_Revision_Draft_v9.pdf",
+      "bytes": 1722268,
+      "sha256": "A4A7E771DE9917682E82CA588E6EA0FF784EE93138C5F96F776458B3A9082683"
+    },
+    "verification_pdf_copy": {
+      "path": "MD Files\\verification\\v9_glossary_heading\\SHM_Research_Aligned_Revision_Draft_v9_spacing_preview.pdf",
+      "bytes": 1722268,
+      "sha256": "A4A7E771DE9917682E82CA588E6EA0FF784EE93138C5F96F776458B3A9082683"
+    }
+  },
+  "edit": {
+    "paragraph_index_zero_based": 162,
+    "heading_text": "1.7 Definition of Terms",
+    "spacing_before_twips": 240,
+    "spacing_after_twips": 240,
+    "keep_with_next": true,
+    "paragraph_text_changes": 0,
+    "docx_package_parts_changed": [
+      "word/document.xml"
+    ],
+    "glossary_entry_count": 14,
+    "glossary_term_labels": "bold",
+    "glossary_definitions": "regular weight",
+    "effective_glossary_line_spacing": "2.0 via Normal style (480 twips); existing keepLines preserved"
+  },
+  "pagination": {
+    "physical_pdf_pages": 80,
+    "page_size": "US Letter",
+    "physical_page_20_printed_number": 11,
+    "physical_page_21_printed_number": 12,
+    "page_text_unchanged_from_pre_edit_pdf": true,
+    "final_pdf_byte_identical_to_word_export_snapshot": true,
+    "printed_page_sequence": "Roman i–ix followed by Arabic 1–71 continuously"
+  },
+  "render_review": {
+    "renderer": "Microsoft Word 2019 / Word 16.0 read-only export; Poppler 26.07.0",
+    "all_pages_rendered_at_dpi": 75,
+    "contact_sheets_reviewed": 4,
+    "targeted_pages_rendered_at_dpi": 180,
+    "targeted_physical_pages_reviewed": [
+      20,
+      21
+    ],
+    "result": "Heading has clear space above and below; the first definition remains associated; glossary continues naturally; no page count or text-flow change observed."
+  },
+  "limits": [
+    "LibreOffice-based render_docx.py could not run because soffice.exe is absent from PATH; the established read-only Word export route was used.",
+    "This is a narrow formatting check; bibliography claim support, ethics/privacy, Turnitin/AI status, and institutional approval were not re-audited."
+  ]
+}

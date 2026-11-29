@@ -1,0 +1,667 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T20:13:31",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Polarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 109.8
+                    },
+                    "uuid": "325cadc3-716e-42b2-bef3-694f170922f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Sim.Pins' in footprint",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 124.04,
+                        "y": 99.64
+                    },
+                    "uuid": "a82a9917-0b55-44e6-b92c-792eeb982e7e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Sim.Pins' in footprint",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 124.04,
+                        "y": 104.72
+                    },
+                    "uuid": "30e8f714-4b9a-4cc5-80ad-cc9093096653"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 54.0
+                    },
+                    "uuid": "a90ab7d5-b156-4326-b3f8-ee013090a6a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Mounting Hole without connection')",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 54.0
+                    },
+                    "uuid": "a90ab7d5-b156-4326-b3f8-ee013090a6a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 54.0
+                    },
+                    "uuid": "89d0f3cd-4593-412a-bbf9-ccc9d4ca29b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Mounting Hole without connection')",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 54.0
+                    },
+                    "uuid": "89d0f3cd-4593-412a-bbf9-ccc9d4ca29b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 116.0
+                    },
+                    "uuid": "446cca74-d2c7-43d9-8c33-15d6de9e8d06"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Mounting Hole without connection')",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 116.0
+                    },
+                    "uuid": "446cca74-d2c7-43d9-8c33-15d6de9e8d06"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 116.0
+                    },
+                    "uuid": "fe23d694-4b71-4508-a026-1f4ec0a20982"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Mounting Hole without connection')",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 116.0
+                    },
+                    "uuid": "fe23d694-4b71-4508-a026-1f4ec0a20982"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 59.0
+                    },
+                    "uuid": "2cefd417-66ed-4b7d-bf16-f1d0d87d642e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 86.94
+                    },
+                    "uuid": "e7c403e6-b145-44d7-bd1a-fcbe2e4b79e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 104.72
+                    },
+                    "uuid": "0cd749c3-e33b-49dd-a6bb-be4de4754fa7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 109.86,
+                        "y": 59.0
+                    },
+                    "uuid": "92661365-31f5-403c-8240-3746a433cb47"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 109.86,
+                        "y": 97.1
+                    },
+                    "uuid": "f434c554-2f7e-4176-b23b-1b613d1a522e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 109.86,
+                        "y": 109.8
+                    },
+                    "uuid": "96575cc8-5583-4a95-ae6c-8d7ed54275ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "Footprint M1",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 66.62
+                    },
+                    "uuid": "c5611518-47a3-4272-aa25-9ec324074136"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "Footprint M2",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 99.64
+                    },
+                    "uuid": "cf64433c-1700-4757-a393-d1ea53cf9e32"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "Footprint M3",
+                    "pos": {
+                        "x": 130.9,
+                        "y": 64.08
+                    },
+                    "uuid": "61010d0f-ce81-433b-bb7a-fed54a7ac0eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 117.5,
+                        "y": 99.64
+                    },
+                    "uuid": "fd13268a-8bbf-447d-b296-fef4778cd5c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 117.5,
+                        "y": 102.18
+                    },
+                    "uuid": "11af48d3-8a18-4f1e-80a0-0827deeff7b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'test point')",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 62.0
+                    },
+                    "uuid": "8211b56a-eca0-4524-8b6f-8c56a8f2a951"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'test point')",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 77.0
+                    },
+                    "uuid": "c3eb046e-c440-4069-a13f-5eb9dc92a193"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'test point')",
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 81.0,
+                        "y": 59.0
+                    },
+                    "uuid": "28db4494-732b-472c-9393-7eef11dfc818"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        }
+    ],
+    "source": "Claude Build Prototype.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Clearance violation (netclass 'Power' clearance 0.6000 mm; actual 0.5400 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of D1",
+                    "pos": {
+                        "x": 124.04,
+                        "y": 99.64
+                    },
+                    "uuid": "cad8892f-535f-449b-bb47-b11a2e378795"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(D1-A)] of D1",
+                    "pos": {
+                        "x": 121.5,
+                        "y": 99.64
+                    },
+                    "uuid": "d238b65b-5723-48cc-bf17-fdb23ad4c998"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Power' clearance 0.6000 mm; actual 0.5400 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of D2",
+                    "pos": {
+                        "x": 124.04,
+                        "y": 104.72
+                    },
+                    "uuid": "9378500a-d8de-4e73-abf0-ab032705a22a"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(D2-A)] of D2",
+                    "pos": {
+                        "x": 121.5,
+                        "y": 104.72
+                    },
+                    "uuid": "8232a2d8-88ed-44c2-bb75-42fdfb1e514b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Power' clearance 0.6000 mm; actual 0.5400 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of D1",
+                    "pos": {
+                        "x": 124.04,
+                        "y": 99.64
+                    },
+                    "uuid": "cad8892f-535f-449b-bb47-b11a2e378795"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(D1-A)] of D1",
+                    "pos": {
+                        "x": 121.5,
+                        "y": 99.64
+                    },
+                    "uuid": "d238b65b-5723-48cc-bf17-fdb23ad4c998"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Power' clearance 0.6000 mm; actual 0.5400 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of D2",
+                    "pos": {
+                        "x": 124.04,
+                        "y": 104.72
+                    },
+                    "uuid": "9378500a-d8de-4e73-abf0-ab032705a22a"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(D2-A)] of D2",
+                    "pos": {
+                        "x": 121.5,
+                        "y": 104.72
+                    },
+                    "uuid": "8232a2d8-88ed-44c2-bb75-42fdfb1e514b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 104.72
+                    },
+                    "uuid": "0cd749c3-e33b-49dd-a6bb-be4de4754fa7"
+                },
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 109.8
+                    },
+                    "uuid": "325cadc3-716e-42b2-bef3-694f170922f0"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 62.0
+                    },
+                    "uuid": "8211b56a-eca0-4524-8b6f-8c56a8f2a951"
+                },
+                {
+                    "description": "Footprint M1",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 66.62
+                    },
+                    "uuid": "c5611518-47a3-4272-aa25-9ec324074136"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "PTH pad 1 [+5V] of TP1",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 62.0
+                    },
+                    "uuid": "3d8620de-92f1-465e-8757-02374d231a01"
+                },
+                {
+                    "description": "Footprint M1",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 66.62
+                    },
+                    "uuid": "c5611518-47a3-4272-aa25-9ec324074136"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 50.0
+                    },
+                    "uuid": "ed851543-f1fc-454f-81ad-040e31efd9de"
+                },
+                {
+                    "description": "Reference field of H2",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 49.85
+                    },
+                    "uuid": "e94d783d-fcd5-4455-a0fe-e29501ec089d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 50.0
+                    },
+                    "uuid": "ed851543-f1fc-454f-81ad-040e31efd9de"
+                },
+                {
+                    "description": "Reference field of H1",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 49.85
+                    },
+                    "uuid": "c23ea7ed-0bae-4066-b778-15bca6c88d80"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 117.5,
+                        "y": 102.84
+                    },
+                    "uuid": "adfec1c0-76a7-457b-b633-94d1326db7aa"
+                },
+                {
+                    "description": "Pad 2 [Net-(D2-A)] of R2 on B.Cu",
+                    "pos": {
+                        "x": 118.75,
+                        "y": 102.18
+                    },
+                    "uuid": "278e1075-ba6b-4436-acbd-8226ca73a355"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 117.5,
+                        "y": 102.84
+                    },
+                    "uuid": "adfec1c0-76a7-457b-b633-94d1326db7aa"
+                },
+                {
+                    "description": "Pad 1 [Net-(J5-Pin_3)] of R2 on B.Cu",
+                    "pos": {
+                        "x": 116.25,
+                        "y": 102.18
+                    },
+                    "uuid": "fcfc6c80-2ac9-4c53-8e2a-dae5e873df2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

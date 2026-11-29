@@ -1,0 +1,3 @@
+# Files KiCad makes while a project is open
+~*.lck
+fp-info-cache

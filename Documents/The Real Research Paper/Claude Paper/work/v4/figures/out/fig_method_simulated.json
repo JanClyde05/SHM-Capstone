@@ -1,0 +1,82 @@
+{
+ "what": "numerical illustration, not a measurement",
+ "rates": {
+  "converter_SPS": 3906.25,
+  "kept_1_of": 39,
+  "output_SPS": 100.16025641025641
+ },
+ "samples_per_window": 6009,
+ "bin_spacing_Hz": 0.0166683735081139,
+ "assumed_modes_Hz_damping_rms_g": [
+  [
+   2.4,
+   0.015,
+   0.002
+  ],
+  [
+   6.8,
+   0.015,
+   0.001
+  ],
+  [
+   11.5,
+   0.02,
+   0.0005
+  ]
+ ],
+ "windows": [
+  {
+   "window": 1,
+   "peak_Hz": 2.3669,
+   "samples": 6009
+  },
+  {
+   "window": 2,
+   "peak_Hz": 2.4169,
+   "samples": 6009
+  },
+  {
+   "window": 3,
+   "peak_Hz": 2.3836,
+   "samples": 6009
+  },
+  {
+   "window": 4,
+   "peak_Hz": 2.4336,
+   "samples": 6009
+  },
+  {
+   "window": 5,
+   "peak_Hz": 2.3836,
+   "samples": 6009
+  },
+  {
+   "window": 6,
+   "peak_Hz": 2.3502,
+   "samples": 6009
+  },
+  {
+   "window": 7,
+   "peak_Hz": 2.4002,
+   "samples": 6009
+  },
+  {
+   "window": 8,
+   "peak_Hz": 2.4002,
+   "samples": 6009
+  },
+  {
+   "window": 9,
+   "peak_Hz": 2.3502,
+   "samples": 6009
+  },
+  {
+   "window": 10,
+   "peak_Hz": 2.3669,
+   "samples": 6009
+  }
+ ],
+ "median_Hz": 2.3836,
+ "lowest_Hz": 2.3502,
+ "highest_Hz": 2.4336
+}

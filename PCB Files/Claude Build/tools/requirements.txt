@@ -1,0 +1,4 @@
+# For tools/sim_signal_chain.py and tools/plot_ngspice_output.py (versions used on 2026-11-27: Python 3.13.11)
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.8

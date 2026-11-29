@@ -1,0 +1,19 @@
+* S5 three channels of one ADS131M04 sharing VMID; only the X axis is driven
+VA va 0 DC 3.3
+E1 half 0 va 0 0.5
+VX sx half DC 0 AC 1
+VY sy half DC 0 AC 0
+VZ sz half DC 0 AC 0
+RX sx px 32000.0
+CX px 0 1e-07
+RINX px n 337920.0
+RY sy py 32000.0
+CY py 0 1e-07
+RINY py n 337920.0
+RZ sz pz 32000.0
+CZ pz 0 1e-07
+RINZ pz n 337920.0
+R12 va n 1000.0
+R13 n 0 1000.0
+C16 n 0 4.7e-06
+.end

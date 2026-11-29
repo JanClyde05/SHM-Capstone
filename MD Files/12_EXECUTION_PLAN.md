@@ -112,3 +112,7 @@ Acceptance checks passed for active-source hashes, OOXML package CRC, narrow pac
 
 A final rendered-page check found the Table 1 caption stranded on printed p. 35 while its table began on p. 36. The caption and existing spacer were set to keep with the following table. The final Word-export PDF places the complete caption and Table 1 together on p. 36; the List of Tables agrees, and the full 80-page render plus targeted pages passed visual inspection. This supersedes only the earlier V9 output hashes and caption-location note; see the latest V9 verification record for the current hash pair. V2 remains the approved source, V9 remains a review candidate, and research/ethics/site/physical validation gates are unchanged.
 
+## V9 glossary heading spacing closeout — 2026-10-30
+
+The user flagged insufficient separation between the “1.7 Definition of Terms” heading and its first term. The V9 review candidate now has 12 pt above and below the centered heading, with keep-with-next enabled. No text or pagination changed; all 14 glossary labels remain bold and their meanings regular, with inherited 2.0 line spacing. The 80-page Word-export PDF and all-page/contact-sheet review passed. Current hashes and bounded evidence are recorded in `09_VERIFICATION_LEDGER.md` and `verification/v9_glossary_heading/verification.json`. V2 remains approved; V9 remains a review candidate. No source audit or approval gate was changed.
+

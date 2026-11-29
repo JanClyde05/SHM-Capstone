@@ -1,0 +1,444 @@
+{
+ "edge": [
+  99.1,
+  53.5,
+  178.7,
+  104.05
+ ],
+ "thicknessMm": 1.6,
+ "parts": {
+  "TP4": {
+   "at": [
+    102.6,
+    68.3
+   ],
+   "rotation": 0.0,
+   "body": null,
+   "value": "GND",
+   "model": []
+  },
+  "TP7": {
+   "at": [
+    149.0,
+    76.3
+   ],
+   "rotation": 0.0,
+   "body": null,
+   "value": "ADC_MOSI",
+   "model": []
+  },
+  "U2": {
+   "at": [
+    141.05,
+    96.525
+   ],
+   "rotation": 90.0,
+   "body": [
+    139.0,
+    94.475,
+    143.1,
+    98.575
+   ],
+   "value": "ADXL335BCPZ",
+   "model": [
+    "${KICAD10_3DMODEL_DIR}/Package_CSP.3dshapes/Analog_LFCSP-16-1EP_4x4mm_P0.65mm_EP2.35x2.35mm.step"
+   ]
+  },
+  "TP10": {
+   "at": [
+    146.5,
+    81.2
+   ],
+   "rotation": 0.0,
+   "body": null,
+   "value": "ADC_SYNC",
+   "model": []
+  },
+  "TP9": {
+   "at": [
+    146.5,
+    78.8
+   ],
+   "rotation": 0.0,
+   "body": null,
+   "value": "ADC_CLK",
+   "model": []
+  },
+  "U10": {
+   "at": [
+    133.4,
+    79.575
+   ],
+   "rotation": 90.0,
+   "body": [
+    131.9,
+    78.725,
+    134.9,
+    80.425
+   ],
+   "value": "USBLC6-2SC6",
+   "model": [
+    "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
+   ]
+  },
+  "H3": {
+   "at": [
+    133.2,
+    98.5
+   ],
+   "rotation": 0.0,
+   "body": null,
+   "value": "M3",
+   "model": []
+  },
+  "TP3": {
+   "at": [
+    154.1,
+    80.4
+   ],
+   "rotation": 0.0,
+   "body": null,
+   "value": "+3.3VA",
+   "model": []
+  },
+  "TP5": {
+   "at": [
+    175.2,
+    60.1
+   ],
+   "rotation": 180.0,
+   "body": null,
+   "value": "GND",
+   "model": []
+  },
+  "H1": {
+   "at": [
+    116.0,
+    58.0
+   ],
+   "rotation": 0.0,
+   "body": null,
+   "value": "M3",
+   "model": []
+  },
+  "U3": {
+   "at": [
+    172.25,
+    64.35
+   ],
+   "rotation": 180.0,
+   "body": [
+    170.2,
+    62.3,
+    174.3,
+    66.4
+   ],
+   "value": "ADXL335BCPZ",
+   "model": [
+    "${KICAD10_3DMODEL_DIR}/Package_CSP.3dshapes/Analog_LFCSP-16-1EP_4x4mm_P0.65mm_EP2.35x2.35mm.step"
+   ]
+  },
+  "D3": {
+   "at": [
+    151.05,
+    59.5
+   ],
+   "rotation": 0.0,
+   "body": [
+    149.4,
+    58.65,
+    152.7,
+    60.35
+   ],
+   "value": "ACT",
+   "model": [
+    "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_1206_3216Metric.step"
+   ]
+  },
+  "SW1": {
+   "at": [
+    127.2,
+    65.2
+   ],
+   "rotation": 90.0,
+   "body": [
+    125.65,
+    63.2,
+    128.75,
+    67.2
+   ],
+   "value": "RESET",
+   "model": [
+    "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_TS-1088-xR020.step"
+   ]
+  },
+  "TP2": {
+   "at": [
+    121.2,
+    55.4
+   ],
+   "rotation": 0.0,
+   "body": null,
+   "value": "+3.3V",
+   "model": []
+  },
+  "U4": {
+   "at": [
+    105.625,
+    64.35
+   ],
+   "rotation": 0.0,
+   "body": [
+    103.575,
+    62.3,
+    107.675,
+    66.4
+   ],
+   "value": "ADXL335BCPZ",
+   "model": [
+    "${KICAD10_3DMODEL_DIR}/Package_CSP.3dshapes/Analog_LFCSP-16-1EP_4x4mm_P0.65mm_EP2.35x2.35mm.step"
+   ]
+  },
+  "H2": {
+   "at": [
+    161.8,
+    70.4
+   ],
+   "rotation": 0.0,
+   "body": null,
+   "value": "M3",
+   "model": []
+  },
+  "J1": {
+   "at": [
+    125.1,
+    81.675
+   ],
+   "rotation": -90.0,
+   "body": [
+    121.375,
+    77.155,
+    128.825,
+    86.195
+   ],
+   "value": "USB-C 16P",
+   "model": [
+    "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
+   ]
+  },
+  "SW2": {
+   "at": [
+    150.9,
+    69.6
+   ],
+   "rotation": 90.0,
+   "body": [
+    149.35,
+    67.6,
+    152.45,
+    71.6
+   ],
+   "value": "BOOT",
+   "model": [
+    "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_TS-1088-xR020.step"
+   ]
+  },
+  "U1": {
+   "at": [
+    138.9,
+    60.2
+   ],
+   "rotation": 0.0,
+   "body": [
+    129.85,
+    47.4,
+    147.95,
+    73.0
+   ],
+   "value": "ESP32-S3-WROOM-1-N16R8",
+   "model": [
+    "${KICAD10_3DMODEL_DIR}/RF_Module.3dshapes/ESP32-S3-WROOM-1.step"
+   ]
+  },
+  "D1": {
+   "at": [
+    128.6,
+    88.2
+   ],
+   "rotation": 0.0,
+   "body": [
+    126.95,
+    87.35,
+    130.25,
+    89.05
+   ],
+   "value": "PWR",
+   "model": [
+    "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_1206_3216Metric.step"
+   ]
+  },
+  "TP1": {
+   "at": [
+    136.2,
+    85.75
+   ],
+   "rotation": 0.0,
+   "body": null,
+   "value": "+5V",
+   "model": []
+  },
+  "D2": {
+   "at": [
+    151.05,
+    55.2
+   ],
+   "rotation": 0.0,
+   "body": [
+    149.4,
+    54.35,
+    152.7,
+    56.05
+   ],
+   "value": "STATUS",
+   "model": [
+    "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_1206_3216Metric.step"
+   ]
+  },
+  "TP8": {
+   "at": [
+    151.5,
+    76.3
+   ],
+   "rotation": 0.0,
+   "body": null,
+   "value": "ADC_MISO",
+   "model": []
+  },
+  "TP6": {
+   "at": [
+    146.5,
+    76.3
+   ],
+   "rotation": 0.0,
+   "body": null,
+   "value": "ADC_SCLK",
+   "model": []
+  }
+ },
+ "holes": [
+  {
+   "at": [
+    133.2,
+    98.5
+   ],
+   "drillMm": 3.2,
+   "of": "H3"
+  },
+  {
+   "at": [
+    116.0,
+    58.0
+   ],
+   "drillMm": 3.2,
+   "of": "H1"
+  },
+  {
+   "at": [
+    161.8,
+    70.4
+   ],
+   "drillMm": 3.2,
+   "of": "H2"
+  }
+ ],
+ "withoutModel": [
+  "H1",
+  "H2",
+  "H3",
+  "TP1",
+  "TP10",
+  "TP2",
+  "TP3",
+  "TP4",
+  "TP5",
+  "TP6",
+  "TP7",
+  "TP8",
+  "TP9"
+ ],
+ "modelHeights": {
+  "U1 ESP32-S3-WROOM-1": {
+   "heightAboveBoardMm": 3.1,
+   "lowestMm": 0.0,
+   "sizeXY": [
+    18.0,
+    25.5
+   ]
+  },
+  "J1 USB-C receptacle": {
+   "heightAboveBoardMm": 3.73,
+   "lowestMm": -0.95,
+   "sizeXY": [
+    11.67,
+    7.78
+   ]
+  },
+  "SW1, SW2 push button": {
+   "heightAboveBoardMm": 2.0,
+   "lowestMm": 0.0,
+   "sizeXY": [
+    5.0,
+    3.0
+   ]
+  },
+  "D1-D3 LED 1206": {
+   "heightAboveBoardMm": 1.1,
+   "lowestMm": -0.0,
+   "sizeXY": [
+    3.2,
+    2.0
+   ]
+  },
+  "C3 0805 capacitor": {
+   "heightAboveBoardMm": 1.25,
+   "lowestMm": 0.0,
+   "sizeXY": [
+    2.0,
+    1.25
+   ]
+  },
+  "U8, U9 SOT-23-5": {
+   "heightAboveBoardMm": 1.55,
+   "lowestMm": 0.0,
+   "sizeXY": [
+    2.8,
+    2.9
+   ]
+  },
+  "U5-U7 TSSOP-20": {
+   "heightAboveBoardMm": 1.2,
+   "lowestMm": -0.0,
+   "sizeXY": [
+    6.4,
+    6.5
+   ]
+  },
+  "U2-U4 LFCSP-16": {
+   "heightAboveBoardMm": 0.76,
+   "lowestMm": 0.0,
+   "sizeXY": [
+    4.0,
+    4.0
+   ]
+  },
+  "F1 fuse 1206": {
+   "heightAboveBoardMm": 0.55,
+   "lowestMm": 0.0,
+   "sizeXY": [
+    3.2,
+    1.6
+   ]
+  }
+ },
+ "notes": "Heights are the highest point of KiCad's own 3D model of each part above its seating plane, read from the model files; they are not measurements of the owner's parts. The USB-C model is GCT USB4105; the owner's receptacle is a generic 16-pin part."
+}

@@ -1,0 +1,68 @@
+{
+ "variant": "EPDC",
+ "state": "complete in CAD, manufacturing files exported; six points need EPDC's acceptance before an order; not built",
+ "date": "2026-11-28",
+ "boardSha256": "73db72179e4904ff7fce7d6c290003680dcce318a5c3f051032f5f75bb8a0b58",
+ "schematicSha256": "6057bc04232806874a230cfef06d81dac7e36645c291f302537c0fe3f1d133e9",
+ "schematicRevision": "D",
+ "schematicErc": {
+  "errors": 0,
+  "warnings": 0
+ },
+ "footprints": 91,
+ "footprintsOnBack": [
+  "R42",
+  "R43"
+ ],
+ "pads": 330,
+ "trackSegments": 1037,
+ "vias": {
+  "total": 162,
+  "ground": 108,
+  "otherNets": 54,
+  "drillMm": 0.4,
+  "diameterMm": 1.0
+ },
+ "trackLengthMm": {
+  "F.Cu": 857.5,
+  "B.Cu": 319.6
+ },
+ "zones": [
+  "GND pour F.Cu (thermal reliefs; single-spoke pads set solid)",
+  "GND pour B.Cu (solid)"
+ ],
+ "kicadDrc": {
+  "report": "reports/drc.json",
+  "kicadVersion": "10.0.6",
+  "ranAt": "2026-11-28T16:33:27",
+  "unconnected": 0,
+  "errors": 0,
+  "warnings": {
+   "silk_edge_clearance": 2,
+   "silk_over_copper": 2
+  },
+  "schematicParityDifferences": 0,
+  "command": "kicad-cli pcb drc --format json --severity-all --all-track-errors --schematic-parity"
+ },
+ "smallest": {
+  "trackWidthMm": 0.26,
+  "clearanceMm": 0.24,
+  "drillMm": 0.4,
+  "ringMm": 0.3,
+  "holeToHoleMm": 0.6277,
+  "copperToEdgeMm": 0.5082
+ },
+ "belowEpdcLimits": [
+  "USB-C contact pads: 0.26 mm wide with 0.24 mm between them (limits 0.30 and 0.254 mm)",
+  "D+, D-, CC1, CC2 tracks: 0.26 mm wide beside the receptacle's pads, CC1 and D- 0.24 mm apart there (limits 0.30 and 0.254 mm)"
+ ],
+ "alsoToAsk": [
+  "three 3.2 mm mounting holes: Annex A lists drills from 0.4 to 2.0 mm only",
+  "the receptacle's two 0.65 mm locating holes: Annex A rounds drill sizes to the nearest 0.1 mm",
+  "two paste-plated vias carry the board's whole supply current",
+  "R42 and R43 are on the back of the board",
+  "D-, CC1 and CC2 tracks run under the receptacle's metal shell: the board needs solder mask"
+ ],
+ "fabricationFiles": "fabrication/",
+ "earlierState": "reports/status-work-in-progress.json"
+}

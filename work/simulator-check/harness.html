@@ -1,0 +1,33 @@
+<!doctype html><meta charset="utf-8"><body><pre id="out">starting</pre>
+<script src="../../Code Files/Claude Build/simulator/generated/firmware.js"></script>
+<script src="../../Code Files/Claude Build/simulator/js/engine.js"></script>
+<script src="../../Code Files/Claude Build/simulator/js/node.js"></script>
+<script src="../../Code Files/Claude Build/simulator/js/charts.js"></script>
+<canvas id="c" style="width:900px;height:200px"></canvas>
+<script>
+const out = {};
+try {
+  const E = window.SHM_ENGINE, node = new window.SHM_NODE.SimulatedNode({persist: false});
+  let t = performance.now();
+  for (let n = Math.round(61 * E.ADC_RATE); n > 0; n--) node.convert();
+  out.convertMs = Math.round(performance.now() - t);
+  out.recentCount = node.recentCount;
+  t = performance.now();
+  const samples = node.recentSamples(2, Math.round(60 * E.OUTPUT_RATE));
+  out.samples = samples.length;
+  out.recentMs = Math.round(performance.now() - t);
+  t = performance.now();
+  const rule = E.analyzeAxis(samples, E.OUTPUT_RATE, 0.5, 20, 1e-4);
+  out.ruleMs = Math.round(performance.now() - t);
+  out.ruleHz = rule.frequencyHz;
+  t = performance.now();
+  const spectrum = E.spectrumForDisplay(samples, E.OUTPUT_RATE, 8192);
+  out.spectrumMs = Math.round(performance.now() - t);
+  t = performance.now();
+  const y = Array.from(spectrum.amplitude, (v) => Math.max(v, 1e-5));
+  window.SHM_CHART.draw(document.getElementById("c"), { series: [{ x: spectrum.frequency, y, color: "#0f0", label: "Z" }], xMin: 0, xMax: 30, yMin: 0.002, yMax: 20, yLog: true,
+    markers: [{ x: 2.4, label: "2.40" }] });
+  out.chartMs = Math.round(performance.now() - t);
+} catch (error) { out.error = String(error.stack || error); }
+document.getElementById("out").textContent = JSON.stringify(out);
+</script></body>

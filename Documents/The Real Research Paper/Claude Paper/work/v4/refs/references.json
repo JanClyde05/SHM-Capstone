@@ -1,0 +1,4118 @@
+{
+ "doebling1998": {
+  "type": "journal",
+  "authors": [
+   [
+    "Doebling",
+    "S. W."
+   ],
+   [
+    "Farrar",
+    "C. R."
+   ],
+   [
+    "Prime",
+    "M. B."
+   ]
+  ],
+  "year": 1998,
+  "title": "A summary review of vibration-based damage identification methods",
+  "container": "The Shock and Vibration Digest",
+  "volume": "30",
+  "issue": "2",
+  "pages": "91–105",
+  "publisher": "SAGE Publications",
+  "doi": "10.1177/058310249803000201",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "worden2007": {
+  "type": "journal",
+  "authors": [
+   [
+    "Worden",
+    "Keith"
+   ],
+   [
+    "Farrar",
+    "Charles R"
+   ],
+   [
+    "Manson",
+    "Graeme"
+   ],
+   [
+    "Park",
+    "Gyuhae"
+   ]
+  ],
+  "year": 2007,
+  "title": "The fundamental axioms of structural health monitoring",
+  "container": "Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+  "volume": "463",
+  "issue": "2082",
+  "pages": "1639–1664",
+  "publisher": "The Royal Society",
+  "doi": "10.1098/rspa.2007.1834",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "carden2004": {
+  "type": "journal",
+  "authors": [
+   [
+    "Carden",
+    "E. Peter"
+   ],
+   [
+    "Fanning",
+    "Paul"
+   ]
+  ],
+  "year": 2004,
+  "title": "Vibration based condition monitoring: A review",
+  "container": "Structural Health Monitoring",
+  "volume": "3",
+  "issue": "4",
+  "pages": "355–377",
+  "publisher": "SAGE Publications",
+  "doi": "10.1177/1475921704047500",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "farrar2007": {
+  "type": "journal",
+  "authors": [
+   [
+    "Farrar",
+    "Charles R"
+   ],
+   [
+    "Worden",
+    "Keith"
+   ]
+  ],
+  "year": 2007,
+  "title": "An introduction to structural health monitoring",
+  "container": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+  "volume": "365",
+  "issue": "1851",
+  "pages": "303–315",
+  "publisher": "The Royal Society",
+  "doi": "10.1098/rsta.2006.1928",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "salawu1997": {
+  "type": "journal",
+  "authors": [
+   [
+    "Salawu",
+    "O.S."
+   ]
+  ],
+  "year": 1997,
+  "title": "Detection of structural damage through changes in frequency: A review",
+  "container": "Engineering Structures",
+  "volume": "19",
+  "issue": "9",
+  "pages": "718–723",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/s0141-0296(96)00149-6",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "brownjohn2007": {
+  "type": "journal",
+  "authors": [
+   [
+    "Brownjohn",
+    "J.M.W"
+   ]
+  ],
+  "year": 2007,
+  "title": "Structural health monitoring of civil infrastructure",
+  "container": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+  "volume": "365",
+  "issue": "1851",
+  "pages": "589–622",
+  "publisher": "The Royal Society",
+  "doi": "10.1098/rsta.2006.1925",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "fan2011": {
+  "type": "journal",
+  "authors": [
+   [
+    "Fan",
+    "Wei"
+   ],
+   [
+    "Qiao",
+    "Pizhong"
+   ]
+  ],
+  "year": 2011,
+  "title": "Vibration-based damage identification methods: A review and comparative study",
+  "container": "Structural Health Monitoring",
+  "volume": "10",
+  "issue": "1",
+  "pages": "83–111",
+  "publisher": "SAGE Publications",
+  "doi": "10.1177/1475921710365419",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "das2016": {
+  "type": "journal",
+  "authors": [
+   [
+    "Das",
+    "Swagato"
+   ],
+   [
+    "Saha",
+    "P."
+   ],
+   [
+    "Patro",
+    "S. K."
+   ]
+  ],
+  "year": 2016,
+  "title": "Vibration-based damage detection techniques used for health monitoring of structures: A review",
+  "container": "Journal of Civil Structural Health Monitoring",
+  "volume": "6",
+  "issue": "3",
+  "pages": "477–507",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/s13349-016-0168-5",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "avci2021": {
+  "type": "journal",
+  "authors": [
+   [
+    "Avci",
+    "Onur"
+   ],
+   [
+    "Abdeljaber",
+    "Osama"
+   ],
+   [
+    "Kiranyaz",
+    "Serkan"
+   ],
+   [
+    "Hussein",
+    "Mohammed"
+   ],
+   [
+    "Gabbouj",
+    "Moncef"
+   ],
+   [
+    "Inman",
+    "Daniel J."
+   ]
+  ],
+  "year": 2021,
+  "title": "A review of vibration-based damage detection in civil structures: From traditional methods to machine learning and deep learning applications",
+  "container": "Mechanical Systems and Signal Processing",
+  "volume": "147",
+  "issue": "",
+  "pages": "107077",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.ymssp.2020.107077",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "azhar2024": {
+  "type": "journal",
+  "authors": [
+   [
+    "Azhar",
+    "Anis Shafiqah"
+   ],
+   [
+    "Kudus",
+    "Sakhiah Abdul"
+   ],
+   [
+    "Jamadin",
+    "Adiza"
+   ],
+   [
+    "Mustaffa",
+    "Nur Kamaliah"
+   ],
+   [
+    "Sugiura",
+    "Kunitomo"
+   ]
+  ],
+  "year": 2024,
+  "title": "Recent vibration-based structural health monitoring on steel bridges: Systematic literature review",
+  "container": "Ain Shams Engineering Journal",
+  "volume": "15",
+  "issue": "3",
+  "pages": "102501",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.asej.2023.102501",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "ko2005": {
+  "type": "journal",
+  "authors": [
+   [
+    "Ko",
+    "J.M."
+   ],
+   [
+    "Ni",
+    "Y.Q."
+   ]
+  ],
+  "year": 2005,
+  "title": "Technology developments in structural health monitoring of large-scale bridges",
+  "container": "Engineering Structures",
+  "volume": "27",
+  "issue": "12",
+  "pages": "1715–1725",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.engstruct.2005.02.021",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "brownjohn2011": {
+  "type": "journal",
+  "authors": [
+   [
+    "Brownjohn",
+    "James M. W."
+   ],
+   [
+    "De Stefano",
+    "Alessandro"
+   ],
+   [
+    "Xu",
+    "You-Lin"
+   ],
+   [
+    "Wenzel",
+    "Helmut"
+   ],
+   [
+    "Aktan",
+    "A. Emin"
+   ]
+  ],
+  "year": 2011,
+  "title": "Vibration-based monitoring of civil infrastructure: Challenges and successes",
+  "container": "Journal of Civil Structural Health Monitoring",
+  "volume": "1",
+  "issue": "3–4",
+  "pages": "79–95",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/s13349-011-0009-5",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "hasani2023": {
+  "type": "journal",
+  "authors": [
+   [
+    "Hasani",
+    "Hamed"
+   ],
+   [
+    "Freddi",
+    "Francesco"
+   ]
+  ],
+  "year": 2023,
+  "title": "Operational modal analysis on bridges: A comprehensive review",
+  "container": "Infrastructures",
+  "volume": "8",
+  "issue": "12",
+  "pages": "172",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/infrastructures8120172",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "moravvej2024": {
+  "type": "journal",
+  "authors": [
+   [
+    "Moravvej",
+    "Mohammad"
+   ],
+   [
+    "El-Badry",
+    "Mamdouh"
+   ]
+  ],
+  "year": 2024,
+  "title": "Reference-free vibration-based damage identification techniques for bridge structural health monitoring—A critical review and perspective",
+  "container": "Sensors",
+  "volume": "24",
+  "issue": "3",
+  "pages": "876",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s24030876",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "chaudhari2026": {
+  "type": "journal",
+  "authors": [
+   [
+    "Chaudhari",
+    "Rahul S."
+   ],
+   [
+    "Nama",
+    "Suresh"
+   ],
+   [
+    "Narkhede",
+    "Manish M."
+   ],
+   [
+    "Bhangale",
+    "Varun P."
+   ],
+   [
+    "Gaikwad",
+    "Rahul B."
+   ],
+   [
+    "More",
+    "Mukul M."
+   ]
+  ],
+  "year": 2026,
+  "title": "Next generation vibration-based structural health monitoring for bridges: A systematic review of AI, IoT, and digital twin integrations",
+  "container": "Journal of Building Pathology and Rehabilitation",
+  "volume": "11",
+  "issue": "2",
+  "pages": "136",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/s41024-026-00810-0",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "deng2023": {
+  "type": "journal",
+  "authors": [
+   [
+    "Deng",
+    "Zhihang"
+   ],
+   [
+    "Huang",
+    "Minshui"
+   ],
+   [
+    "Wan",
+    "Neng"
+   ],
+   [
+    "Zhang",
+    "Jianwei"
+   ]
+  ],
+  "year": 2023,
+  "title": "The current development of structural health monitoring for bridges: A review",
+  "container": "Buildings",
+  "volume": "13",
+  "issue": "6",
+  "pages": "1360",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/buildings13061360",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "sun2020": {
+  "type": "journal",
+  "authors": [
+   [
+    "Sun",
+    "Limin"
+   ],
+   [
+    "Shang",
+    "Zhiqiang"
+   ],
+   [
+    "Xia",
+    "Ye"
+   ],
+   [
+    "Bhowmick",
+    "Sutanu"
+   ],
+   [
+    "Nagarajaiah",
+    "Satish"
+   ]
+  ],
+  "year": 2020,
+  "title": "Review of bridge structural health monitoring aided by big data and artificial intelligence: From condition assessment to damage detection",
+  "container": "Journal of Structural Engineering",
+  "volume": "146",
+  "issue": "5",
+  "pages": "04020073",
+  "publisher": "American Society of Civil Engineers (ASCE)",
+  "doi": "10.1061/(asce)st.1943-541x.0002535",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "an2019": {
+  "type": "journal",
+  "authors": [
+   [
+    "An",
+    "Yonghui"
+   ],
+   [
+    "Chatzi",
+    "Eleni"
+   ],
+   [
+    "Sim",
+    "Sung‐Han"
+   ],
+   [
+    "Laflamme",
+    "Simon"
+   ],
+   [
+    "Blachowski",
+    "Bartlomiej"
+   ],
+   [
+    "Ou",
+    "Jinping"
+   ]
+  ],
+  "year": 2019,
+  "title": "Recent progress and future trends on damage identification methods for bridge structures",
+  "container": "Structural Control and Health Monitoring",
+  "volume": "26",
+  "issue": "10",
+  "pages": "e2416",
+  "publisher": "Wiley",
+  "doi": "10.1002/stc.2416",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "seo2016": {
+  "type": "journal",
+  "authors": [
+   [
+    "Seo",
+    "Junwon"
+   ],
+   [
+    "Hu",
+    "Jong Wan"
+   ],
+   [
+    "Lee",
+    "Jaeha"
+   ]
+  ],
+  "year": 2016,
+  "title": "Summary review of structural health monitoring applications for highway bridges",
+  "container": "Journal of Performance of Constructed Facilities",
+  "volume": "30",
+  "issue": "4",
+  "pages": "04015072",
+  "publisher": "American Society of Civil Engineers (ASCE)",
+  "doi": "10.1061/(asce)cf.1943-5509.0000824",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "agdas2016": {
+  "type": "journal",
+  "authors": [
+   [
+    "Agdas",
+    "Duzgun"
+   ],
+   [
+    "Rice",
+    "Jennifer A."
+   ],
+   [
+    "Martinez",
+    "Justin R."
+   ],
+   [
+    "Lasa",
+    "Ivan R."
+   ]
+  ],
+  "year": 2016,
+  "title": "Comparison of visual inspection and structural-health monitoring as bridge condition assessment methods",
+  "container": "Journal of Performance of Constructed Facilities",
+  "volume": "30",
+  "issue": "3",
+  "pages": "04015049",
+  "publisher": "American Society of Civil Engineers (ASCE)",
+  "doi": "10.1061/(asce)cf.1943-5509.0000802",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "phares2004": {
+  "type": "journal",
+  "authors": [
+   [
+    "Phares",
+    "Brent M."
+   ],
+   [
+    "Washer",
+    "Glenn A."
+   ],
+   [
+    "Rolander",
+    "Dennis D."
+   ],
+   [
+    "Graybeal",
+    "Benjamin A."
+   ],
+   [
+    "Moore",
+    "Mark"
+   ]
+  ],
+  "year": 2004,
+  "title": "Routine highway bridge inspection condition documentation accuracy and reliability",
+  "container": "Journal of Bridge Engineering",
+  "volume": "9",
+  "issue": "4",
+  "pages": "403–413",
+  "publisher": "American Society of Civil Engineers (ASCE)",
+  "doi": "10.1061/(asce)1084-0702(2004)9:4(403)",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "rizzo2021": {
+  "type": "journal",
+  "authors": [
+   [
+    "Rizzo",
+    "Piervincenzo"
+   ],
+   [
+    "Enshaeian",
+    "Alireza"
+   ]
+  ],
+  "year": 2021,
+  "title": "Challenges in bridge health monitoring: A review",
+  "container": "Sensors",
+  "volume": "21",
+  "issue": "13",
+  "pages": "4336",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s21134336",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "graybeal2002": {
+  "type": "journal",
+  "authors": [
+   [
+    "Graybeal",
+    "Benjamin A."
+   ],
+   [
+    "Phares",
+    "Brent M."
+   ],
+   [
+    "Rolander",
+    "Dennis D."
+   ],
+   [
+    "Moore",
+    "Mark"
+   ],
+   [
+    "Washer",
+    "Glenn"
+   ]
+  ],
+  "year": 2002,
+  "title": "Visual inspection of highway bridges",
+  "container": "Journal of Nondestructive Evaluation",
+  "volume": "21",
+  "issue": "3",
+  "pages": "67–83",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1023/a:1022508121821",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "wenzel2009": {
+  "type": "book",
+  "authors": [
+   [
+    "Wenzel",
+    "Helmut"
+   ]
+  ],
+  "year": 2009,
+  "title": "Health monitoring of bridges",
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "Wiley",
+  "doi": "10.1002/9780470740170",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "rainieri2014": {
+  "type": "book",
+  "authors": [
+   [
+    "Rainieri",
+    "Carlo"
+   ],
+   [
+    "Fabbrocino",
+    "Giovanni"
+   ]
+  ],
+  "year": 2014,
+  "title": "Operational modal analysis of civil engineering structures: An introduction and guide for applications",
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "Springer",
+  "doi": "10.1007/978-1-4939-0767-0",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "cawley2018": {
+  "type": "journal",
+  "authors": [
+   [
+    "Cawley",
+    "Peter"
+   ]
+  ],
+  "year": 2018,
+  "title": "Structural health monitoring: Closing the gap between research and industrial deployment",
+  "container": "Structural Health Monitoring",
+  "volume": "17",
+  "issue": "5",
+  "pages": "1225–1244",
+  "publisher": "SAGE Publications",
+  "doi": "10.1177/1475921717750047",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "bendat2010": {
+  "type": "book",
+  "authors": [
+   [
+    "Bendat",
+    "Julius S."
+   ],
+   [
+    "Piersol",
+    "Allan G."
+   ]
+  ],
+  "year": 2010,
+  "title": "Random data: Analysis and measurement procedures",
+  "container": "Wiley Series in Probability and Statistics",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "Wiley",
+  "doi": "10.1002/9781118032428",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree",
+  "edition": "4th ed."
+ },
+ "brincker2001": {
+  "type": "journal",
+  "authors": [
+   [
+    "Brincker",
+    "Rune"
+   ],
+   [
+    "Zhang",
+    "Lingmi"
+   ],
+   [
+    "Andersen",
+    "Palle"
+   ]
+  ],
+  "year": 2001,
+  "title": "Modal identification of output-only systems using frequency domain decomposition",
+  "container": "Smart Materials and Structures",
+  "volume": "10",
+  "issue": "3",
+  "pages": "441–445",
+  "publisher": "IOP Publishing",
+  "doi": "10.1088/0964-1726/10/3/303",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "peeters1999": {
+  "type": "journal",
+  "authors": [
+   [
+    "Peeters",
+    "BART"
+   ],
+   [
+    "De Roeck",
+    "GUIDO"
+   ]
+  ],
+  "year": 1999,
+  "title": "Reference-based stochastic subspace identification for output-only modal analysis",
+  "container": "Mechanical Systems and Signal Processing",
+  "volume": "13",
+  "issue": "6",
+  "pages": "855–878",
+  "publisher": "Elsevier BV",
+  "doi": "10.1006/mssp.1999.1249",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "brincker2015": {
+  "type": "book",
+  "authors": [
+   [
+    "Brincker",
+    "Rune"
+   ],
+   [
+    "Ventura",
+    "Carlos E."
+   ]
+  ],
+  "year": 2015,
+  "title": "Introduction to operational modal analysis",
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "Wiley",
+  "doi": "10.1002/9781118535141",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "reynders2012": {
+  "type": "journal",
+  "authors": [
+   [
+    "Reynders",
+    "Edwin"
+   ]
+  ],
+  "year": 2012,
+  "title": "System identification methods for (operational) modal analysis: Review and comparison",
+  "container": "Archives of Computational Methods in Engineering",
+  "volume": "19",
+  "issue": "1",
+  "pages": "51–124",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/s11831-012-9069-x",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "cooley1965": {
+  "type": "journal",
+  "authors": [
+   [
+    "Cooley",
+    "James W."
+   ],
+   [
+    "Tukey",
+    "John W."
+   ]
+  ],
+  "year": 1965,
+  "title": "An algorithm for the machine calculation of complex Fourier series",
+  "container": "Mathematics of Computation",
+  "volume": "19",
+  "issue": "90",
+  "pages": "297–301",
+  "publisher": "American Mathematical Society (AMS)",
+  "doi": "10.1090/s0025-5718-1965-0178586-1",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "welch1967": {
+  "type": "journal",
+  "authors": [
+   [
+    "Welch",
+    "Peter D."
+   ]
+  ],
+  "year": 1967,
+  "title": "The use of fast Fourier transform for the estimation of power spectra: A method based on time averaging over short, modified periodograms",
+  "container": "IEEE Transactions on Audio and Electroacoustics",
+  "volume": "15",
+  "issue": "2",
+  "pages": "70–73",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "doi": "10.1109/tau.1967.1161901",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "shannon1949": {
+  "type": "journal",
+  "authors": [
+   [
+    "Shannon",
+    "C.E."
+   ]
+  ],
+  "year": 1949,
+  "title": "Communication in the presence of noise",
+  "container": "Proceedings of the IRE",
+  "volume": "37",
+  "issue": "1",
+  "pages": "10–21",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "doi": "10.1109/jrproc.1949.232969",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "magalhaes2012": {
+  "type": "journal",
+  "authors": [
+   [
+    "Magalhães",
+    "F."
+   ],
+   [
+    "Cunha",
+    "A."
+   ],
+   [
+    "Caetano",
+    "E."
+   ]
+  ],
+  "year": 2012,
+  "title": "Vibration based structural health monitoring of an arch bridge: From automated OMA to damage detection",
+  "container": "Mechanical Systems and Signal Processing",
+  "volume": "28",
+  "issue": "",
+  "pages": "212–228",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.ymssp.2011.06.011",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "harris1978": {
+  "type": "journal",
+  "authors": [
+   [
+    "Harris",
+    "F.J."
+   ]
+  ],
+  "year": 1978,
+  "title": "On the use of windows for harmonic analysis with the discrete Fourier transform",
+  "container": "Proceedings of the IEEE",
+  "volume": "66",
+  "issue": "1",
+  "pages": "51–83",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "doi": "10.1109/proc.1978.10837",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "chen2017": {
+  "type": "journal",
+  "authors": [
+   [
+    "Chen",
+    "Ge-Wei"
+   ],
+   [
+    "Omenzetter",
+    "Piotr"
+   ],
+   [
+    "Beskhyroun",
+    "Sherif"
+   ]
+  ],
+  "year": 2017,
+  "title": "Operational modal analysis of an eleven-span concrete bridge subjected to weak ambient excitations",
+  "container": "Engineering Structures",
+  "volume": "151",
+  "issue": "",
+  "pages": "839–860",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.engstruct.2017.08.066",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "whelan2009": {
+  "type": "journal",
+  "authors": [
+   [
+    "Whelan",
+    "Matthew J."
+   ],
+   [
+    "Gangone",
+    "Michael V."
+   ],
+   [
+    "Janoyan",
+    "Kerop D."
+   ],
+   [
+    "Jha",
+    "Ratneshwar"
+   ]
+  ],
+  "year": 2009,
+  "title": "Real-time wireless vibration monitoring for operational modal analysis of an integral abutment highway bridge",
+  "container": "Engineering Structures",
+  "volume": "31",
+  "issue": "10",
+  "pages": "2224–2235",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.engstruct.2009.03.022",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "ren2004": {
+  "type": "journal",
+  "authors": [
+   [
+    "Ren",
+    "Wei-Xin"
+   ],
+   [
+    "Zhao",
+    "Tong"
+   ],
+   [
+    "Harik",
+    "Issam E."
+   ]
+  ],
+  "year": 2004,
+  "title": "Experimental and analytical modal analysis of steel arch bridge",
+  "container": "Journal of Structural Engineering",
+  "volume": "130",
+  "issue": "7",
+  "pages": "1022–1031",
+  "publisher": "American Society of Civil Engineers (ASCE)",
+  "doi": "10.1061/(asce)0733-9445(2004)130:7(1022)",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "sohn2007": {
+  "type": "journal",
+  "authors": [
+   [
+    "Sohn",
+    "Hoon"
+   ]
+  ],
+  "year": 2007,
+  "title": "Effects of environmental and operational variability on structural health monitoring",
+  "container": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+  "volume": "365",
+  "issue": "1851",
+  "pages": "539–560",
+  "publisher": "The Royal Society",
+  "doi": "10.1098/rsta.2006.1935",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "peeters2001": {
+  "type": "journal",
+  "authors": [
+   [
+    "Peeters",
+    "Bart"
+   ],
+   [
+    "De Roeck",
+    "Guido"
+   ]
+  ],
+  "year": 2001,
+  "title": "One-year monitoring of the Z24-Bridge: Environmental effects versus damage events",
+  "container": "Earthquake Engineering & Structural Dynamics",
+  "volume": "30",
+  "issue": "2",
+  "pages": "149–171",
+  "publisher": "Wiley",
+  "doi": "10.1002/1096-9845(200102)30:2<149::aid-eqe1>3.0.co;2-z",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "cornwell1999": {
+  "type": "journal",
+  "authors": [
+   [
+    "Cornwell",
+    "P."
+   ],
+   [
+    "Farrar",
+    "C.R."
+   ],
+   [
+    "Doebling",
+    "S.W."
+   ],
+   [
+    "Sohn",
+    "H."
+   ]
+  ],
+  "year": 1999,
+  "title": "Environmental variability of modal properties",
+  "container": "Experimental Techniques",
+  "volume": "23",
+  "issue": "6",
+  "pages": "45–48",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1111/j.1747-1567.1999.tb01320.x",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "moser2011": {
+  "type": "journal",
+  "authors": [
+   [
+    "Moser",
+    "Peter"
+   ],
+   [
+    "Moaveni",
+    "Babak"
+   ]
+  ],
+  "year": 2011,
+  "title": "Environmental effects on the identified natural frequencies of the Dowling Hall Footbridge",
+  "container": "Mechanical Systems and Signal Processing",
+  "volume": "25",
+  "issue": "7",
+  "pages": "2336–2357",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.ymssp.2011.03.005",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "xia2012": {
+  "type": "journal",
+  "authors": [
+   [
+    "Xia",
+    "Yong"
+   ],
+   [
+    "Chen",
+    "Bo"
+   ],
+   [
+    "Weng",
+    "Shun"
+   ],
+   [
+    "Ni",
+    "Yi-Qing"
+   ],
+   [
+    "Xu",
+    "You-Lin"
+   ]
+  ],
+  "year": 2012,
+  "title": "Temperature effect on vibration properties of civil structures: A literature review and case studies",
+  "container": "Journal of Civil Structural Health Monitoring",
+  "volume": "2",
+  "issue": "1",
+  "pages": "29–46",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/s13349-011-0015-7",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "cross2013": {
+  "type": "journal",
+  "authors": [
+   [
+    "Cross",
+    "E.J."
+   ],
+   [
+    "Koo",
+    "K.Y."
+   ],
+   [
+    "Brownjohn",
+    "J.M.W."
+   ],
+   [
+    "Worden",
+    "K."
+   ]
+  ],
+  "year": 2013,
+  "title": "Long-term monitoring and data analysis of the Tamar Bridge",
+  "container": "Mechanical Systems and Signal Processing",
+  "volume": "35",
+  "issue": "1–2",
+  "pages": "16–34",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.ymssp.2012.08.026",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "zhou2019": {
+  "type": "journal",
+  "authors": [
+   [
+    "Zhou",
+    "Yi"
+   ],
+   [
+    "Sun",
+    "Limin"
+   ]
+  ],
+  "year": 2019,
+  "title": "Effects of environmental and operational actions on the modal frequency variations of a sea-crossing bridge: A periodicity perspective",
+  "container": "Mechanical Systems and Signal Processing",
+  "volume": "131",
+  "issue": "",
+  "pages": "505–523",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.ymssp.2019.05.063",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "wang2022": {
+  "type": "journal",
+  "authors": [
+   [
+    "Wang",
+    "Zhen"
+   ],
+   [
+    "Yang",
+    "Dong‐Hui"
+   ],
+   [
+    "Yi",
+    "Ting‐Hua"
+   ],
+   [
+    "Zhang",
+    "Guan‐Hua"
+   ],
+   [
+    "Han",
+    "Ji‐Gang"
+   ]
+  ],
+  "year": 2022,
+  "title": "Eliminating environmental and operational effects on structural modal frequency: A comprehensive review",
+  "container": "Structural Control and Health Monitoring",
+  "volume": "29",
+  "issue": "11",
+  "pages": "e3073",
+  "publisher": "Wiley",
+  "doi": "10.1002/stc.3073",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "kim2003": {
+  "type": "journal",
+  "authors": [
+   [
+    "Kim",
+    "Chul-Young"
+   ],
+   [
+    "Jung",
+    "Dae-Sung"
+   ],
+   [
+    "Kim",
+    "Nam-Sik"
+   ],
+   [
+    "Kwon",
+    "Soon-Duck"
+   ],
+   [
+    "Feng",
+    "Maria Q."
+   ]
+  ],
+  "year": 2003,
+  "title": "Effect of vehicle weight on natural frequencies of bridges measured from traffic-induced vibration",
+  "container": "Earthquake Engineering and Engineering Vibration",
+  "volume": "2",
+  "issue": "1",
+  "pages": "109–115",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/bf02857543",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "chang2014": {
+  "type": "journal",
+  "authors": [
+   [
+    "Chang",
+    "K.C."
+   ],
+   [
+    "Kim",
+    "C.W."
+   ],
+   [
+    "Borjigin",
+    "Sudanna"
+   ]
+  ],
+  "year": 2014,
+  "title": "Variability in bridge frequency induced by a parked vehicle",
+  "container": "Smart Structures and Systems",
+  "volume": "13",
+  "issue": "5",
+  "pages": "755–773",
+  "publisher": "Techno-Press",
+  "doi": "10.12989/sss.2014.13.5.755",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "cantero2017": {
+  "type": "journal",
+  "authors": [
+   [
+    "Cantero",
+    "Daniel"
+   ],
+   [
+    "Hester",
+    "David"
+   ],
+   [
+    "Brownjohn",
+    "James"
+   ]
+  ],
+  "year": 2017,
+  "title": "Evolution of bridge frequencies and modes of vibration during truck passage",
+  "container": "Engineering Structures",
+  "volume": "152",
+  "issue": "",
+  "pages": "452–464",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.engstruct.2017.09.039",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "deraemaeker2008": {
+  "type": "journal",
+  "authors": [
+   [
+    "Deraemaeker",
+    "A."
+   ],
+   [
+    "Reynders",
+    "E."
+   ],
+   [
+    "De Roeck",
+    "G."
+   ],
+   [
+    "Kullaa",
+    "J."
+   ]
+  ],
+  "year": 2008,
+  "title": "Vibration-based structural health monitoring using output-only measurements under changing environment",
+  "container": "Mechanical Systems and Signal Processing",
+  "volume": "22",
+  "issue": "1",
+  "pages": "34–56",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.ymssp.2007.07.004",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "gorski2020": {
+  "type": "journal",
+  "authors": [
+   [
+    "Górski",
+    "Piotr"
+   ],
+   [
+    "Napieraj",
+    "Monika"
+   ],
+   [
+    "Konopka",
+    "Eduard"
+   ]
+  ],
+  "year": 2020,
+  "title": "Variability evaluation of dynamic characteristics of highway steel bridge based on daily traffic-induced vibrations",
+  "container": "Measurement",
+  "volume": "164",
+  "issue": "",
+  "pages": "108074",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.measurement.2020.108074",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "soyoz2009": {
+  "type": "journal",
+  "authors": [
+   [
+    "Soyoz",
+    "Serdar"
+   ],
+   [
+    "Feng",
+    "Maria Q."
+   ]
+  ],
+  "year": 2009,
+  "title": "Long-term monitoring and identification of bridge structural parameters",
+  "container": "Computer-Aided Civil and Infrastructure Engineering",
+  "volume": "24",
+  "issue": "2",
+  "pages": "82–92",
+  "publisher": "Elsevier BV",
+  "doi": "10.1111/j.1467-8667.2008.00572.x",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "kim2016truss": {
+  "type": "journal",
+  "authors": [
+   [
+    "Kim",
+    "Chul-Woo"
+   ],
+   [
+    "Chang",
+    "Kai-Chun"
+   ],
+   [
+    "Kitauchi",
+    "Sotaro"
+   ],
+   [
+    "McGetrick",
+    "Patrick J"
+   ]
+  ],
+  "year": 2016,
+  "title": "A field experiment on a steel Gerber-truss bridge for damage detection utilizing vehicle-induced vibrations",
+  "container": "Structural Health Monitoring",
+  "volume": "15",
+  "issue": "2",
+  "pages": "174–192",
+  "publisher": "SAGE Publications",
+  "doi": "10.1177/1475921715627506",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "chang2016truss": {
+  "type": "journal",
+  "authors": [
+   [
+    "Chang",
+    "Kai-Chun"
+   ],
+   [
+    "Kim",
+    "Chul-Woo"
+   ]
+  ],
+  "year": 2016,
+  "title": "Modal-parameter identification and vibration-based damage detection of a damaged steel truss bridge",
+  "container": "Engineering Structures",
+  "volume": "122",
+  "issue": "",
+  "pages": "156–173",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.engstruct.2016.04.057",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "siriwardane2015": {
+  "type": "journal",
+  "authors": [
+   [
+    "Siriwardane",
+    "Sudath C."
+   ]
+  ],
+  "year": 2015,
+  "title": "Vibration measurement-based simple technique for damage detection of truss bridges: A case study",
+  "container": "Case Studies in Engineering Failure Analysis",
+  "volume": "4",
+  "issue": "",
+  "pages": "50–58",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.csefa.2015.08.001",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "paultre1992": {
+  "type": "journal",
+  "authors": [
+   [
+    "Paultre",
+    "Patrick"
+   ],
+   [
+    "Chaallal",
+    "Omar"
+   ],
+   [
+    "Proulx",
+    "Jean"
+   ]
+  ],
+  "year": 1992,
+  "title": "Bridge dynamics and dynamic amplification factors—A review of analytical and experimental findings",
+  "container": "Canadian Journal of Civil Engineering",
+  "volume": "19",
+  "issue": "2",
+  "pages": "260–278",
+  "publisher": "Canadian Science Publishing",
+  "doi": "10.1139/l92-032",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "karimi2022": {
+  "type": "journal",
+  "authors": [
+   [
+    "Karimi",
+    "Farnoush"
+   ],
+   [
+    "Akbari",
+    "Reza"
+   ],
+   [
+    "Maalek",
+    "Shahrokh"
+   ]
+  ],
+  "year": 2022,
+  "title": "A simple conceptual model for estimating the first bending natural frequency of bridge superstructures",
+  "container": "Shock and Vibration",
+  "volume": "2022",
+  "issue": "",
+  "pages": "Article 1202384",
+  "publisher": "Wiley",
+  "doi": "10.1155/2022/1202384",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "lynch2006": {
+  "type": "journal",
+  "authors": [
+   [
+    "Lynch",
+    "Jerome P."
+   ],
+   [
+    "Loh",
+    "Kenneth J."
+   ]
+  ],
+  "year": 2006,
+  "title": "A summary review of wireless sensors and sensor networks for structural health monitoring",
+  "container": "The Shock and Vibration Digest",
+  "volume": "38",
+  "issue": "2",
+  "pages": "91–128",
+  "publisher": "SAGE Publications",
+  "doi": "10.1177/0583102406061499",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "lynch2007": {
+  "type": "journal",
+  "authors": [
+   [
+    "Lynch",
+    "Jerome Peter"
+   ]
+  ],
+  "year": 2007,
+  "title": "An overview of wireless structural health monitoring for civil structures",
+  "container": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+  "volume": "365",
+  "issue": "1851",
+  "pages": "345–372",
+  "publisher": "The Royal Society",
+  "doi": "10.1098/rsta.2006.1932",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "celebi2006": {
+  "type": "journal",
+  "authors": [
+   [
+    "Çelebi",
+    "Mehmet"
+   ]
+  ],
+  "year": 2006,
+  "title": "Real-time seismic monitoring of the new Cape Girardeau Bridge and preliminary analyses of recorded data: An overview",
+  "container": "Earthquake Spectra",
+  "volume": "22",
+  "issue": "3",
+  "pages": "609–630",
+  "publisher": "Wiley",
+  "doi": "10.1193/1.2219107",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "kim2007": {
+  "type": "proceedings",
+  "authors": [
+   [
+    "Kim",
+    "Sukun"
+   ],
+   [
+    "Pakzad",
+    "Shamim"
+   ],
+   [
+    "Culler",
+    "David"
+   ],
+   [
+    "Demmel",
+    "James"
+   ],
+   [
+    "Fenves",
+    "Gregory"
+   ],
+   [
+    "Glaser",
+    "Steven"
+   ],
+   [
+    "Turon",
+    "Martin"
+   ]
+  ],
+  "year": 2007,
+  "title": "Health monitoring of civil infrastructures using wireless sensor networks",
+  "container": "2007 6th International Symposium on Information Processing in Sensor Networks",
+  "volume": "",
+  "issue": "",
+  "pages": "254–263",
+  "publisher": "IEEE",
+  "doi": "10.1109/ipsn.2007.4379685",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "jang2010": {
+  "type": "journal",
+  "authors": [
+   [
+    "Jang",
+    "Shinae"
+   ],
+   [
+    "Jo",
+    "Hongki"
+   ],
+   [
+    "Cho",
+    "Soojin"
+   ],
+   [
+    "Mechitov",
+    "Kirill"
+   ],
+   [
+    "Rice",
+    "Jennifer A."
+   ],
+   [
+    "Sim",
+    "Sung-Han"
+   ],
+   [
+    "Jung",
+    "Hyung-Jo"
+   ],
+   [
+    "Yun",
+    "Chung-Bangm"
+   ],
+   [
+    "Spencer",
+    "Billie F. Jr."
+   ],
+   [
+    "Agha",
+    "Gul"
+   ]
+  ],
+  "year": 2010,
+  "title": "Structural health monitoring of a cable-stayed bridge using smart sensor technology: Deployment and evaluation",
+  "container": "Smart Structures and Systems",
+  "volume": "6",
+  "issue": "5–6",
+  "pages": "439–459",
+  "publisher": "Techno-Press",
+  "doi": "10.12989/sss.2010.6.5_6.439",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "pakzad2008": {
+  "type": "journal",
+  "authors": [
+   [
+    "Pakzad",
+    "Shamim N."
+   ],
+   [
+    "Fenves",
+    "Gregory L."
+   ],
+   [
+    "Kim",
+    "Sukun"
+   ],
+   [
+    "Culler",
+    "David E."
+   ]
+  ],
+  "year": 2008,
+  "title": "Design and implementation of scalable wireless sensor network for structural monitoring",
+  "container": "Journal of Infrastructure Systems",
+  "volume": "14",
+  "issue": "1",
+  "pages": "89–101",
+  "publisher": "American Society of Civil Engineers (ASCE)",
+  "doi": "10.1061/(asce)1076-0342(2008)14:1(89)",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "rice2010": {
+  "type": "journal",
+  "authors": [
+   [
+    "Rice",
+    "Jennifer A."
+   ],
+   [
+    "Mechitov",
+    "Kirill"
+   ],
+   [
+    "Sim",
+    "Sung-Han"
+   ],
+   [
+    "Nagayama",
+    "Tomonori"
+   ],
+   [
+    "Jang",
+    "Shinae"
+   ],
+   [
+    "Kim",
+    "Robin"
+   ],
+   [
+    "Spencer",
+    "Billie F. Jr."
+   ],
+   [
+    "Agha",
+    "Gul"
+   ],
+   [
+    "Fujino",
+    "Yozo"
+   ]
+  ],
+  "year": 2010,
+  "title": "Flexible smart sensor framework for autonomous structural health monitoring",
+  "container": "Smart Structures and Systems",
+  "volume": "6",
+  "issue": "5–6",
+  "pages": "423–438",
+  "publisher": "Techno-Press",
+  "doi": "10.12989/sss.2010.6.5_6.423",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "spencer2004": {
+  "type": "journal",
+  "authors": [
+   [
+    "Spencer",
+    "B. F."
+   ],
+   [
+    "Ruiz-Sandoval",
+    "Manuel E."
+   ],
+   [
+    "Kurata",
+    "Narito"
+   ]
+  ],
+  "year": 2004,
+  "title": "Smart sensing technology: Opportunities and challenges",
+  "container": "Structural Control and Health Monitoring",
+  "volume": "11",
+  "issue": "4",
+  "pages": "349–368",
+  "publisher": "Wiley",
+  "doi": "10.1002/stc.48",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "noel2017": {
+  "type": "journal",
+  "authors": [
+   [
+    "Noel",
+    "Adam B."
+   ],
+   [
+    "Abdaoui",
+    "Abderrazak"
+   ],
+   [
+    "Elfouly",
+    "Tarek"
+   ],
+   [
+    "Ahmed",
+    "Mohamed Hossam"
+   ],
+   [
+    "Badawy",
+    "Ahmed"
+   ],
+   [
+    "Shehata",
+    "Mohamed S."
+   ]
+  ],
+  "year": 2017,
+  "title": "Structural health monitoring using wireless sensor networks: A comprehensive survey",
+  "container": "IEEE Communications Surveys & Tutorials",
+  "volume": "19",
+  "issue": "3",
+  "pages": "1403–1423",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "doi": "10.1109/comst.2017.2691551",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "abdulkarem2020": {
+  "type": "journal",
+  "authors": [
+   [
+    "Abdulkarem",
+    "Mohammed"
+   ],
+   [
+    "Samsudin",
+    "Khairulmizam"
+   ],
+   [
+    "Rokhani",
+    "Fakhrul Zaman"
+   ],
+   [
+    "A Rasid",
+    "Mohd Fadlee"
+   ]
+  ],
+  "year": 2020,
+  "title": "Wireless sensor network for structural health monitoring: A contemporary review of technologies, challenges, and future direction",
+  "container": "Structural Health Monitoring",
+  "volume": "19",
+  "issue": "3",
+  "pages": "693–735",
+  "publisher": "SAGE Publications",
+  "doi": "10.1177/1475921719854528",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "sofi2022": {
+  "type": "journal",
+  "authors": [
+   [
+    "Sofi",
+    "A."
+   ],
+   [
+    "Jane Regita",
+    "J."
+   ],
+   [
+    "Rane",
+    "Bhagyesh"
+   ],
+   [
+    "Lau",
+    "Hieng Ho"
+   ]
+  ],
+  "year": 2022,
+  "title": "Structural health monitoring using wireless smart sensor network – An overview",
+  "container": "Mechanical Systems and Signal Processing",
+  "volume": "163",
+  "issue": "",
+  "pages": "108113",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.ymssp.2021.108113",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "wong2004": {
+  "type": "journal",
+  "authors": [
+   [
+    "Wong",
+    "Kai-Yuen"
+   ]
+  ],
+  "year": 2004,
+  "title": "Instrumentation and health monitoring of cable-supported bridges",
+  "container": "Structural Control and Health Monitoring",
+  "volume": "11",
+  "issue": "2",
+  "pages": "91–124",
+  "publisher": "Wiley",
+  "doi": "10.1002/stc.33",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "komarizadehasl2022a": {
+  "type": "journal",
+  "authors": [
+   [
+    "Komarizadehasl",
+    "Seyedmilad"
+   ],
+   [
+    "Lozano",
+    "Fidel"
+   ],
+   [
+    "Lozano-Galant",
+    "Jose Antonio"
+   ],
+   [
+    "Ramos",
+    "Gonzalo"
+   ],
+   [
+    "Turmo",
+    "Jose"
+   ]
+  ],
+  "year": 2022,
+  "title": "Low-cost wireless structural health monitoring of bridges",
+  "container": "Sensors",
+  "volume": "22",
+  "issue": "15",
+  "pages": "5725",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s22155725",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "komarizadehasl2022b": {
+  "type": "journal",
+  "authors": [
+   [
+    "Komarizadehasl",
+    "Seyedmilad"
+   ],
+   [
+    "Huguenet",
+    "Pierre"
+   ],
+   [
+    "Lozano",
+    "Fidel"
+   ],
+   [
+    "Lozano-Galant",
+    "Jose Antonio"
+   ],
+   [
+    "Turmo",
+    "Jose"
+   ]
+  ],
+  "year": 2022,
+  "title": "Operational and analytical modal analysis of a bridge using low-cost wireless Arduino-based accelerometers",
+  "container": "Sensors",
+  "volume": "22",
+  "issue": "24",
+  "pages": "9808",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s22249808",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "komarizadehasl2024": {
+  "type": "journal",
+  "authors": [
+   [
+    "Komarizadehasl",
+    "Seyedmilad"
+   ],
+   [
+    "Xia",
+    "Ye"
+   ],
+   [
+    "Komary",
+    "Mahyad"
+   ],
+   [
+    "Lozano",
+    "Fidel"
+   ]
+  ],
+  "year": 2024,
+  "title": "Eigenfrequency analysis of bridges using a smartphone and a novel low-cost accelerometer prototype",
+  "container": "Frontiers of Structural and Civil Engineering",
+  "volume": "18",
+  "issue": "2",
+  "pages": "202–215",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/s11709-024-1055-5",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "komarizadehasl2021": {
+  "type": "journal",
+  "authors": [
+   [
+    "Komarizadehasl",
+    "Seyedmilad"
+   ],
+   [
+    "Mobaraki",
+    "Behnam"
+   ],
+   [
+    "Ma",
+    "Haiying"
+   ],
+   [
+    "Lozano-Galant",
+    "Jose-Antonio"
+   ],
+   [
+    "Turmo",
+    "Jose"
+   ]
+  ],
+  "year": 2021,
+  "title": "Development of a low-cost system for the accurate measurement of structural vibrations",
+  "container": "Sensors",
+  "volume": "21",
+  "issue": "18",
+  "pages": "6191",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s21186191",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "hasani2024": {
+  "type": "journal",
+  "authors": [
+   [
+    "Hasani",
+    "Hamed"
+   ],
+   [
+    "Freddi",
+    "Francesco"
+   ],
+   [
+    "Piazza",
+    "Riccardo"
+   ],
+   [
+    "Ceruffi",
+    "Fabio"
+   ]
+  ],
+  "year": 2024,
+  "title": "A wireless data acquisition system based on MEMS accelerometers for operational modal analysis of bridges",
+  "container": "Sensors",
+  "volume": "24",
+  "issue": "7",
+  "pages": "2121",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s24072121",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "hidalgo2024": {
+  "type": "journal",
+  "authors": [
+   [
+    "Hidalgo-Fort",
+    "Eduardo"
+   ],
+   [
+    "Blanco-Carmona",
+    "Pedro"
+   ],
+   [
+    "Muñoz-Chavero",
+    "Fernando"
+   ],
+   [
+    "Torralba",
+    "Antonio"
+   ],
+   [
+    "Castro-Triguero",
+    "Rafael"
+   ]
+  ],
+  "year": 2024,
+  "title": "Low-cost, low-power edge computing system for structural health monitoring in an IoT framework",
+  "container": "Sensors",
+  "volume": "24",
+  "issue": "15",
+  "pages": "5078",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s24155078",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "ribeiro2019": {
+  "type": "journal",
+  "authors": [
+   [
+    "Ribeiro",
+    "Renan Rocha"
+   ],
+   [
+    "Lameiras",
+    "Rodrigo de Melo"
+   ]
+  ],
+  "year": 2019,
+  "title": "Evaluation of low-cost MEMS accelerometers for SHM: Frequency and damping identification of civil structures",
+  "container": "Latin American Journal of Solids and Structures",
+  "volume": "16",
+  "issue": "7",
+  "pages": "e203",
+  "publisher": "FapUNIFESP (SciELO)",
+  "doi": "10.1590/1679-78255308",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "ali2019": {
+  "type": "journal",
+  "authors": [
+   [
+    "Ali",
+    "Azam"
+   ],
+   [
+    "Sandhu",
+    "Talha"
+   ],
+   [
+    "Usman",
+    "Muhammad"
+   ]
+  ],
+  "year": 2019,
+  "title": "Ambient vibration testing of a pedestrian bridge using low-cost accelerometers for SHM applications",
+  "container": "Smart Cities",
+  "volume": "2",
+  "issue": "1",
+  "pages": "20–30",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/smartcities2010002",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "giermann2025": {
+  "type": "journal",
+  "authors": [
+   [
+    "Giermann",
+    "Sven"
+   ],
+   [
+    "Willemsen",
+    "Thomas"
+   ],
+   [
+    "Blankenbach",
+    "Jörg"
+   ]
+  ],
+  "year": 2025,
+  "title": "Structural monitoring without a budget—Laboratory results and field report on the use of low-cost acceleration sensors",
+  "container": "Sensors",
+  "volume": "25",
+  "issue": "15",
+  "pages": "4543",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s25154543",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "eldahr2022": {
+  "type": "journal",
+  "authors": [
+   [
+    "El Dahr",
+    "Reina"
+   ],
+   [
+    "Lignos",
+    "Xenofon"
+   ],
+   [
+    "Papavieros",
+    "Spyridon"
+   ],
+   [
+    "Vayas",
+    "Ioannis"
+   ]
+  ],
+  "year": 2022,
+  "title": "Design and validation of an accurate low-cost data acquisition system for structural health monitoring of a pedestrian bridge",
+  "container": "Journal of Civil Engineering and Construction",
+  "volume": "11",
+  "issue": "3",
+  "pages": "113–126",
+  "publisher": "",
+  "doi": "10.32732/jcec.2022.11.3.113",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "villacorta2021": {
+  "type": "journal",
+  "authors": [
+   [
+    "Villacorta",
+    "Juan J."
+   ],
+   [
+    "del-Val",
+    "Lara"
+   ],
+   [
+    "Martínez",
+    "Roberto D."
+   ],
+   [
+    "Balmori",
+    "José-Antonio"
+   ],
+   [
+    "Magdaleno",
+    "Álvaro"
+   ],
+   [
+    "López",
+    "Gamaliel"
+   ],
+   [
+    "Izquierdo",
+    "Alberto"
+   ],
+   [
+    "Lorenzana",
+    "Antolín"
+   ],
+   [
+    "Basterra",
+    "Luis-Alfonso"
+   ]
+  ],
+  "year": 2021,
+  "title": "Design and validation of a scalable, reconfigurable and low-cost structural health monitoring system",
+  "container": "Sensors",
+  "volume": "21",
+  "issue": "2",
+  "pages": "648",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s21020648",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "zhu2018": {
+  "type": "journal",
+  "authors": [
+   [
+    "Zhu",
+    "Li"
+   ],
+   [
+    "Fu",
+    "Yuguang"
+   ],
+   [
+    "Chow",
+    "Raymond"
+   ],
+   [
+    "Spencer",
+    "Billie"
+   ],
+   [
+    "Park",
+    "Jong"
+   ],
+   [
+    "Mechitov",
+    "Kirill"
+   ]
+  ],
+  "year": 2018,
+  "title": "Development of a high-sensitivity wireless accelerometer for structural health monitoring",
+  "container": "Sensors",
+  "volume": "18",
+  "issue": "1",
+  "pages": "262",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s18010262",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "sabato2017": {
+  "type": "journal",
+  "authors": [
+   [
+    "Sabato",
+    "Alessandro"
+   ],
+   [
+    "Niezrecki",
+    "Christopher"
+   ],
+   [
+    "Fortino",
+    "Giancarlo"
+   ]
+  ],
+  "year": 2017,
+  "title": "Wireless MEMS-based accelerometer sensor boards for structural vibration monitoring: A review",
+  "container": "IEEE Sensors Journal",
+  "volume": "17",
+  "issue": "2",
+  "pages": "226–235",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "doi": "10.1109/jsen.2016.2630008",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "bedon2018": {
+  "type": "journal",
+  "authors": [
+   [
+    "Bedon",
+    "Chiara"
+   ],
+   [
+    "Bergamo",
+    "Enrico"
+   ],
+   [
+    "Izzi",
+    "Matteo"
+   ],
+   [
+    "Noè",
+    "Salvatore"
+   ]
+  ],
+  "year": 2018,
+  "title": "Prototyping and validation of MEMS accelerometers for structural health monitoring—The case study of the Pietratagliata cable-stayed bridge",
+  "container": "Journal of Sensor and Actuator Networks",
+  "volume": "7",
+  "issue": "3",
+  "pages": "30",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/jsan7030030",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "ozdagli2018": {
+  "type": "journal",
+  "authors": [
+   [
+    "Ozdagli",
+    "A.I."
+   ],
+   [
+    "Liu",
+    "B."
+   ],
+   [
+    "Moreu",
+    "F."
+   ]
+  ],
+  "year": 2018,
+  "title": "Low-cost, efficient wireless intelligent sensors (LEWIS) measuring real-time reference-free dynamic displacements",
+  "container": "Mechanical Systems and Signal Processing",
+  "volume": "107",
+  "issue": "",
+  "pages": "343–356",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.ymssp.2018.01.034",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "grimmelsman2020": {
+  "type": "chapter",
+  "authors": [
+   [
+    "Grimmelsman",
+    "Kirk A."
+   ],
+   [
+    "Zolghadri",
+    "Navid"
+   ]
+  ],
+  "year": 2020,
+  "title": "Experimental evaluation of low-cost accelerometers for dynamic characterization of bridges",
+  "container": "Dynamics of civil structures, Volume 2",
+  "volume": "",
+  "issue": "",
+  "pages": "145–152",
+  "publisher": "Springer",
+  "doi": "10.1007/978-3-030-12115-0_19",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree",
+  "editors": "S. Pakzad"
+ },
+ "girolami2018": {
+  "type": "proceedings",
+  "authors": [
+   [
+    "Girolami",
+    "Alberto"
+   ],
+   [
+    "Zonzini",
+    "Federica"
+   ],
+   [
+    "De Marchi",
+    "Luca"
+   ],
+   [
+    "Brunelli",
+    "Davide"
+   ],
+   [
+    "Benini",
+    "Luca"
+   ]
+  ],
+  "year": 2018,
+  "title": "Modal analysis of structures with low-cost embedded systems",
+  "container": "2018 IEEE International Symposium on Circuits and Systems (ISCAS)",
+  "volume": "",
+  "issue": "",
+  "pages": "1–4",
+  "publisher": "IEEE",
+  "doi": "10.1109/iscas.2018.8351705",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "varanis2018": {
+  "type": "journal",
+  "authors": [
+   [
+    "Varanis",
+    "Marcus"
+   ],
+   [
+    "Silva",
+    "Anderson"
+   ],
+   [
+    "Mereles",
+    "Arthur"
+   ],
+   [
+    "Pederiva",
+    "Robson"
+   ]
+  ],
+  "year": 2018,
+  "title": "MEMS accelerometers for mechanical vibrations analysis: A comprehensive review with applications",
+  "container": "Journal of the Brazilian Society of Mechanical Sciences and Engineering",
+  "volume": "40",
+  "issue": "11",
+  "pages": "527",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/s40430-018-1445-5",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "feng2015": {
+  "type": "journal",
+  "authors": [
+   [
+    "Feng",
+    "Maria"
+   ],
+   [
+    "Fukuda",
+    "Yoshio"
+   ],
+   [
+    "Mizuta",
+    "Masato"
+   ],
+   [
+    "Ozer",
+    "Ekin"
+   ]
+  ],
+  "year": 2015,
+  "title": "Citizen sensors for SHM: Use of accelerometer data from smartphones",
+  "container": "Sensors",
+  "volume": "15",
+  "issue": "2",
+  "pages": "2980–2998",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s150202980",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "ozer2015": {
+  "type": "journal",
+  "authors": [
+   [
+    "Ozer",
+    "Ekin"
+   ],
+   [
+    "Feng",
+    "Maria"
+   ],
+   [
+    "Feng",
+    "Dongming"
+   ]
+  ],
+  "year": 2015,
+  "title": "Citizen sensors for SHM: Towards a crowdsourcing platform",
+  "container": "Sensors",
+  "volume": "15",
+  "issue": "6",
+  "pages": "14591–14614",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s150614591",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "matarazzo2018": {
+  "type": "journal",
+  "authors": [
+   [
+    "Matarazzo",
+    "Thomas J."
+   ],
+   [
+    "Santi",
+    "Paolo"
+   ],
+   [
+    "Pakzad",
+    "Shamim N."
+   ],
+   [
+    "Carter",
+    "Kristopher"
+   ],
+   [
+    "Ratti",
+    "Carlo"
+   ],
+   [
+    "Moaveni",
+    "Babak"
+   ],
+   [
+    "Osgood",
+    "Chris"
+   ],
+   [
+    "Jacob",
+    "Nigel"
+   ]
+  ],
+  "year": 2018,
+  "title": "Crowdsensing framework for monitoring bridge vibrations using moving smartphones",
+  "container": "Proceedings of the IEEE",
+  "volume": "106",
+  "issue": "4",
+  "pages": "577–593",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "doi": "10.1109/jproc.2018.2808759",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "alavi2019": {
+  "type": "journal",
+  "authors": [
+   [
+    "Alavi",
+    "Amir H."
+   ],
+   [
+    "Buttlar",
+    "William G."
+   ]
+  ],
+  "year": 2019,
+  "title": "An overview of smartphone technology for citizen-centered, real-time and scalable civil infrastructure monitoring",
+  "container": "Future Generation Computer Systems",
+  "volume": "93",
+  "issue": "",
+  "pages": "651–672",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.future.2018.10.059",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "delgado2018": {
+  "type": "journal",
+  "authors": [
+   [
+    "Davila Delgado",
+    "Juan Manuel"
+   ],
+   [
+    "Butler",
+    "Liam J."
+   ],
+   [
+    "Brilakis",
+    "Ioannis"
+   ],
+   [
+    "Elshafie",
+    "Mohammed Z. E. B."
+   ],
+   [
+    "Middleton",
+    "Campbell R."
+   ]
+  ],
+  "year": 2018,
+  "title": "Structural performance monitoring using a dynamic data-driven BIM environment",
+  "container": "Journal of Computing in Civil Engineering",
+  "volume": "32",
+  "issue": "3",
+  "pages": "04018009",
+  "publisher": "American Society of Civil Engineers (ASCE)",
+  "doi": "10.1061/(asce)cp.1943-5487.0000749",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "boddupalli2019": {
+  "type": "journal",
+  "authors": [
+   [
+    "Boddupalli",
+    "Chanakya"
+   ],
+   [
+    "Sadhu",
+    "Ayan"
+   ],
+   [
+    "Rezazadeh Azar",
+    "Ehsan"
+   ],
+   [
+    "Pattyson",
+    "Scott"
+   ]
+  ],
+  "year": 2019,
+  "title": "Improved visualization of infrastructure monitoring data using building information modeling",
+  "container": "Structure and Infrastructure Engineering",
+  "volume": "15",
+  "issue": "9",
+  "pages": "1247–1263",
+  "publisher": "Informa UK Limited",
+  "doi": "10.1080/15732479.2019.1602150",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "opoku2021": {
+  "type": "journal",
+  "authors": [
+   [
+    "Opoku",
+    "De-Graft Joe"
+   ],
+   [
+    "Perera",
+    "Srinath"
+   ],
+   [
+    "Osei-Kyei",
+    "Robert"
+   ],
+   [
+    "Rashidi",
+    "Maria"
+   ]
+  ],
+  "year": 2021,
+  "title": "Digital twin application in the construction industry: A literature review",
+  "container": "Journal of Building Engineering",
+  "volume": "40",
+  "issue": "",
+  "pages": "102726",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.jobe.2021.102726",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "jiang2021": {
+  "type": "journal",
+  "authors": [
+   [
+    "Jiang",
+    "Feng"
+   ],
+   [
+    "Ma",
+    "Ling"
+   ],
+   [
+    "Broyd",
+    "Tim"
+   ],
+   [
+    "Chen",
+    "Ke"
+   ]
+  ],
+  "year": 2021,
+  "title": "Digital twin and its implementations in the civil engineering sector",
+  "container": "Automation in Construction",
+  "volume": "130",
+  "issue": "",
+  "pages": "103838",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.autcon.2021.103838",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "shim2019": {
+  "type": "journal",
+  "authors": [
+   [
+    "Shim",
+    "Chang-Su"
+   ],
+   [
+    "Dang",
+    "Ngoc-Son"
+   ],
+   [
+    "Lon",
+    "Sokanya"
+   ],
+   [
+    "Jeon",
+    "Chi-Ho"
+   ]
+  ],
+  "year": 2019,
+  "title": "Development of a bridge maintenance system for prestressed concrete bridges using 3D digital twin model",
+  "container": "Structure and Infrastructure Engineering",
+  "volume": "15",
+  "issue": "10",
+  "pages": "1319–1332",
+  "publisher": "Informa UK Limited",
+  "doi": "10.1080/15732479.2019.1620789",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "haklay2008": {
+  "type": "journal",
+  "authors": [
+   [
+    "Haklay",
+    "M."
+   ],
+   [
+    "Weber",
+    "P."
+   ]
+  ],
+  "year": 2008,
+  "title": "OpenStreetMap: User-generated street maps",
+  "container": "IEEE Pervasive Computing",
+  "volume": "7",
+  "issue": "4",
+  "pages": "12–18",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "doi": "10.1109/mprv.2008.80",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "glisic2014": {
+  "type": "journal",
+  "authors": [
+   [
+    "Glisic",
+    "Branko"
+   ],
+   [
+    "Yarnold",
+    "Matthew T."
+   ],
+   [
+    "Moon",
+    "Franklin L."
+   ],
+   [
+    "Aktan",
+    "A. Emin"
+   ]
+  ],
+  "year": 2014,
+  "title": "Advanced visualization and accessibility to heterogeneous monitoring data",
+  "container": "Computer-Aided Civil and Infrastructure Engineering",
+  "volume": "29",
+  "issue": "5",
+  "pages": "382–398",
+  "publisher": "Elsevier BV",
+  "doi": "10.1111/mice.12060",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "gou2021": {
+  "type": "journal",
+  "authors": [
+   [
+    "Gou",
+    "Jianping"
+   ],
+   [
+    "Yu",
+    "Baosheng"
+   ],
+   [
+    "Maybank",
+    "Stephen J."
+   ],
+   [
+    "Tao",
+    "Dacheng"
+   ]
+  ],
+  "year": 2021,
+  "title": "Knowledge distillation: A survey",
+  "container": "International Journal of Computer Vision",
+  "volume": "129",
+  "issue": "6",
+  "pages": "1789–1819",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/s11263-021-01453-z",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "hsieh2023": {
+  "type": "proceedings",
+  "authors": [
+   [
+    "Hsieh",
+    "Cheng-Yu"
+   ],
+   [
+    "Li",
+    "Chun-Liang"
+   ],
+   [
+    "Yeh",
+    "Chih-kuan"
+   ],
+   [
+    "Nakhost",
+    "Hootan"
+   ],
+   [
+    "Fujii",
+    "Yasuhisa"
+   ],
+   [
+    "Ratner",
+    "Alex"
+   ],
+   [
+    "Krishna",
+    "Ranjay"
+   ],
+   [
+    "Lee",
+    "Chen-Yu"
+   ],
+   [
+    "Pfister",
+    "Tomas"
+   ]
+  ],
+  "year": 2023,
+  "title": "Distilling step-by-step! Outperforming larger language models with less training data and smaller model sizes",
+  "container": "Findings of the Association for Computational Linguistics: ACL 2023",
+  "volume": "",
+  "issue": "",
+  "pages": "8003–8017",
+  "publisher": "Association for Computational Linguistics",
+  "doi": "10.18653/v1/2023.findings-acl.507",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "malekloo2022": {
+  "type": "journal",
+  "authors": [
+   [
+    "Malekloo",
+    "Arman"
+   ],
+   [
+    "Ozer",
+    "Ekin"
+   ],
+   [
+    "AlHamaydeh",
+    "Mohammad"
+   ],
+   [
+    "Girolami",
+    "Mark"
+   ]
+  ],
+  "year": 2022,
+  "title": "Machine learning and structural health monitoring overview with emerging technology and high-dimensional data source highlights",
+  "container": "Structural Health Monitoring",
+  "volume": "21",
+  "issue": "4",
+  "pages": "1906–1955",
+  "publisher": "SAGE Publications",
+  "doi": "10.1177/14759217211036880",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "emadi2025": {
+  "type": "journal",
+  "authors": [
+   [
+    "Emadi",
+    "Seyyedbehrad"
+   ],
+   [
+    "Komarizadehasl",
+    "Seyedmilad"
+   ],
+   [
+    "Xia",
+    "Ye"
+   ]
+  ],
+  "year": 2025,
+  "title": "Application of intelligent low-cost accelerometers for bridge monitoring with a deep learning approach",
+  "container": "Structural Control and Health Monitoring",
+  "volume": "2025",
+  "issue": "",
+  "pages": "Article 9835353",
+  "publisher": "Wiley",
+  "doi": "10.1155/stc/9835353",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "azimi2020": {
+  "type": "journal",
+  "authors": [
+   [
+    "Azimi",
+    "Mohsen"
+   ],
+   [
+    "Eslamlou",
+    "Armin"
+   ],
+   [
+    "Pekcan",
+    "Gokhan"
+   ]
+  ],
+  "year": 2020,
+  "title": "Data-driven structural health monitoring and damage detection through deep learning: State-of-the-art review",
+  "container": "Sensors",
+  "volume": "20",
+  "issue": "10",
+  "pages": "2778",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s20102778",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "flah2021": {
+  "type": "journal",
+  "authors": [
+   [
+    "Flah",
+    "Majdi"
+   ],
+   [
+    "Nunez",
+    "Itzel"
+   ],
+   [
+    "Ben Chaabene",
+    "Wassim"
+   ],
+   [
+    "Nehdi",
+    "Moncef L."
+   ]
+  ],
+  "year": 2021,
+  "title": "Machine learning algorithms in civil structural health monitoring: A systematic review",
+  "container": "Archives of Computational Methods in Engineering",
+  "volume": "28",
+  "issue": "4",
+  "pages": "2621–2643",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/s11831-020-09471-9",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "bao2021": {
+  "type": "journal",
+  "authors": [
+   [
+    "Bao",
+    "Yuequan"
+   ],
+   [
+    "Li",
+    "Hui"
+   ]
+  ],
+  "year": 2021,
+  "title": "Machine learning paradigm for structural health monitoring",
+  "container": "Structural Health Monitoring",
+  "volume": "20",
+  "issue": "4",
+  "pages": "1353–1372",
+  "publisher": "SAGE Publications",
+  "doi": "10.1177/1475921720972416",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "ray2022": {
+  "type": "journal",
+  "authors": [
+   [
+    "Ray",
+    "Partha Pratim"
+   ]
+  ],
+  "year": 2022,
+  "title": "A review on TinyML: State-of-the-art and prospects",
+  "container": "Journal of King Saud University - Computer and Information Sciences",
+  "volume": "34",
+  "issue": "4",
+  "pages": "1595–1623",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1016/j.jksuci.2021.11.019",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "west2022": {
+  "type": "proceedings",
+  "authors": [
+   [
+    "West",
+    "Peter"
+   ],
+   [
+    "Bhagavatula",
+    "Chandra"
+   ],
+   [
+    "Hessel",
+    "Jack"
+   ],
+   [
+    "Hwang",
+    "Jena"
+   ],
+   [
+    "Jiang",
+    "Liwei"
+   ],
+   [
+    "Le Bras",
+    "Ronan"
+   ],
+   [
+    "Lu",
+    "Ximing"
+   ],
+   [
+    "Welleck",
+    "Sean"
+   ],
+   [
+    "Choi",
+    "Yejin"
+   ]
+  ],
+  "year": 2022,
+  "title": "Symbolic knowledge distillation: From general language models to commonsense models",
+  "container": "Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies",
+  "volume": "",
+  "issue": "",
+  "pages": "4602–4625",
+  "publisher": "Association for Computational Linguistics",
+  "doi": "10.18653/v1/2022.naacl-main.341",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "gavina2017": {
+  "type": "journal",
+  "authors": [
+   [
+    "Gaviña",
+    "J R"
+   ],
+   [
+    "Uy",
+    "F A"
+   ],
+   [
+    "Carreon",
+    "J D"
+   ]
+  ],
+  "year": 2017,
+  "title": "Wireless smart sensor network system using SmartBridge sensor nodes for structural health monitoring of existing concrete bridges",
+  "container": "IOP Conference Series: Materials Science and Engineering",
+  "volume": "216",
+  "issue": "",
+  "pages": "012050",
+  "publisher": "IOP Publishing",
+  "doi": "10.1088/1757-899x/216/1/012050",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "zinno2022": {
+  "type": "journal",
+  "authors": [
+   [
+    "Zinno",
+    "Raffaele"
+   ],
+   [
+    "Haghshenas",
+    "Sina Shaffiee"
+   ],
+   [
+    "Guido",
+    "Giuseppe"
+   ],
+   [
+    "Vitale",
+    "Alessandro"
+   ]
+  ],
+  "year": 2022,
+  "title": "Artificial intelligence and structural health monitoring of bridges: A review of the state-of-the-art",
+  "container": "IEEE Access",
+  "volume": "10",
+  "issue": "",
+  "pages": "88058–88078",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "doi": "10.1109/access.2022.3199443",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "payawal2017": {
+  "type": "proceedings",
+  "authors": [
+   [
+    "Payawal",
+    "John Mark G."
+   ],
+   [
+    "Uy",
+    "Francis Aldrine A."
+   ],
+   [
+    "Carreon",
+    "John Paul D."
+   ]
+  ],
+  "year": 2017,
+  "title": "Data calibration of the actual versus the theoretical micro electro mechanical systems (MEMS) based accelerometer reading through remote monitoring of Padre Jacinto Zamora Flyover",
+  "container": "2017 IEEE Conference on Technologies for Sustainability (SusTech)",
+  "volume": "",
+  "issue": "",
+  "pages": "1–7",
+  "publisher": "IEEE",
+  "doi": "10.1109/sustech.2017.8333539",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "saka2023": {
+  "type": "journal",
+  "authors": [
+   [
+    "Saka",
+    "Abdullahi B."
+   ],
+   [
+    "Oyedele",
+    "Lukumon O."
+   ],
+   [
+    "Akanbi",
+    "Lukman A."
+   ],
+   [
+    "Ganiyu",
+    "Sikiru A."
+   ],
+   [
+    "Chan",
+    "Daniel W.M."
+   ],
+   [
+    "Bello",
+    "Sururah A."
+   ]
+  ],
+  "year": 2023,
+  "title": "Conversational artificial intelligence in the AEC industry: A review of present status, challenges and opportunities",
+  "container": "Advanced Engineering Informatics",
+  "volume": "55",
+  "issue": "",
+  "pages": "101869",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.aei.2022.101869",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "lau2018": {
+  "type": "journal",
+  "authors": [
+   [
+    "Lau",
+    "John Victor J."
+   ],
+   [
+    "Bassig",
+    "Charmaine Aila Mai L."
+   ],
+   [
+    "Celino",
+    "Earl Justin C."
+   ],
+   [
+    "Carreon",
+    "John Paul D."
+   ]
+  ],
+  "year": 2018,
+  "title": "Fuzzy based bridge structural health rating of existing bridges using accelerometer sensors: Case of Zamora Bridge",
+  "container": "MATEC Web of Conferences",
+  "volume": "206",
+  "issue": "",
+  "pages": "01013",
+  "publisher": "EDP Sciences",
+  "doi": "10.1051/matecconf/201820601013",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "oecd2024": {
+  "type": "book",
+  "authors": [
+   [
+    "OECD",
+    ""
+   ]
+  ],
+  "year": 2024,
+  "title": "Economic outlook for Southeast Asia, China and India 2024: Developing amid disaster risks",
+  "container": "Economic Outlook for Southeast Asia, China and India",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "OECD Publishing",
+  "doi": "10.1787/3bbe7dfe-en",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree",
+  "group": "Organisation for Economic Co-operation and Development",
+  "short": "OECD"
+ },
+ "richey2005": {
+  "type": "journal",
+  "authors": [
+   [
+    "Richey",
+    "Rita C."
+   ],
+   [
+    "Klein",
+    "James D."
+   ]
+  ],
+  "year": 2005,
+  "title": "Developmental research methods: Creating knowledge from instructional design and development practice",
+  "container": "Journal of Computing in Higher Education",
+  "volume": "16",
+  "issue": "2",
+  "pages": "23–38",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/bf02961473",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "perez2025": {
+  "type": "journal",
+  "authors": [
+   [
+    "Perez",
+    "Ivan Hardy D."
+   ]
+  ],
+  "year": 2025,
+  "title": "Load rating evaluation by finite element analysis: A basis for load posting structurally deficient bridges along national roads in the Ilocos Region",
+  "container": "WSEAS Transactions on Environment and Development",
+  "volume": "21",
+  "issue": "",
+  "pages": "478–502",
+  "publisher": "World Scientific and Engineering Academy and Society (WSEAS)",
+  "doi": "10.37394/232015.2025.21.40",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "adarne2024": {
+  "type": "chapter",
+  "authors": [
+   [
+    "Adarne",
+    "M.J."
+   ],
+   [
+    "Henry",
+    "M."
+   ]
+  ],
+  "year": 2024,
+  "title": "Regional impacts of natural disasters on road bridges in the Philippines",
+  "container": "Bridge maintenance, safety, management, digitalization and sustainability",
+  "volume": "",
+  "issue": "",
+  "pages": "3027–3034",
+  "publisher": "CRC Press",
+  "doi": "10.1201/9781003483755-359",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree",
+  "editors": "J. S. Jensen, D. M. Frangopol, & J. W. Schmidt"
+ },
+ "boothroyd2021": {
+  "type": "journal",
+  "authors": [
+   [
+    "Boothroyd",
+    "Richard J."
+   ],
+   [
+    "Williams",
+    "Richard D."
+   ],
+   [
+    "Hoey",
+    "Trevor B."
+   ],
+   [
+    "Tolentino",
+    "Pamela L.M."
+   ],
+   [
+    "Yang",
+    "Xiao"
+   ]
+  ],
+  "year": 2021,
+  "title": "National-scale assessment of decadal river migration at critical bridge infrastructure in the Philippines",
+  "container": "Science of The Total Environment",
+  "volume": "768",
+  "issue": "",
+  "pages": "144460",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.scitotenv.2020.144460",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "fawad2024": {
+  "type": "journal",
+  "authors": [
+   [
+    "Fawad",
+    "Muhammad"
+   ],
+   [
+    "Salamak",
+    "Marek"
+   ],
+   [
+    "Hanif",
+    "Muhammad Usman"
+   ],
+   [
+    "Koris",
+    "Kálmán"
+   ],
+   [
+    "Ahsan",
+    "Muhammad"
+   ],
+   [
+    "Rahman",
+    "Hadiya"
+   ],
+   [
+    "Gerges",
+    "Michael"
+   ],
+   [
+    "Salah",
+    "Mostafa Mohamed"
+   ]
+  ],
+  "year": 2024,
+  "title": "Integration of bridge health monitoring system with augmented reality application developed using 3D game engine–Case study",
+  "container": "IEEE Access",
+  "volume": "12",
+  "issue": "",
+  "pages": "16963–16974",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "doi": "10.1109/access.2024.3358843",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "napolitano2018": {
+  "type": "journal",
+  "authors": [
+   [
+    "Napolitano",
+    "Rebecca"
+   ],
+   [
+    "Blyth",
+    "Anna"
+   ],
+   [
+    "Glisic",
+    "Branko"
+   ]
+  ],
+  "year": 2018,
+  "title": "Virtual environments for visualizing structural health monitoring sensor networks, data, and metadata",
+  "container": "Sensors",
+  "volume": "18",
+  "issue": "1",
+  "pages": "243",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s18010243",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "panah2021": {
+  "type": "journal",
+  "authors": [
+   [
+    "Panah",
+    "Reihane Shafie"
+   ],
+   [
+    "Kioumarsi",
+    "Mahdi"
+   ]
+  ],
+  "year": 2021,
+  "title": "Application of building information modelling (BIM) in the health monitoring and maintenance process: A systematic review",
+  "container": "Sensors",
+  "volume": "21",
+  "issue": "3",
+  "pages": "837",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s21030837",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "elhattab2019": {
+  "type": "journal",
+  "authors": [
+   [
+    "Elhattab",
+    "Ahmed"
+   ],
+   [
+    "Uddin",
+    "Nasim"
+   ],
+   [
+    "OBrien",
+    "Eugene"
+   ]
+  ],
+  "year": 2019,
+  "title": "Extraction of bridge fundamental frequencies utilizing a smartphone MEMS accelerometer",
+  "container": "Sensors",
+  "volume": "19",
+  "issue": "14",
+  "pages": "3143",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s19143143",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "alali2024": {
+  "type": "journal",
+  "authors": [
+   [
+    "Al-Ali",
+    "A. R."
+   ],
+   [
+    "Beheiry",
+    "Salwa"
+   ],
+   [
+    "Alnabulsi",
+    "Ahmad"
+   ],
+   [
+    "Obaid",
+    "Shahed"
+   ],
+   [
+    "Mansoor",
+    "Noor"
+   ],
+   [
+    "Odeh",
+    "Nada"
+   ],
+   [
+    "Mostafa",
+    "Alaaeldin"
+   ]
+  ],
+  "year": 2024,
+  "title": "An IoT-based road bridge health monitoring and warning system",
+  "container": "Sensors",
+  "volume": "24",
+  "issue": "2",
+  "pages": "469",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s24020469",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "quthb2025": {
+  "type": "journal",
+  "authors": [
+   [
+    "Quthb",
+    "Muhadzdzib Sayyidul"
+   ],
+   [
+    "Wisaksono",
+    "Arief"
+   ]
+  ],
+  "year": 2025,
+  "title": "Bridge vibration monitoring using ESP32 and MPU6050",
+  "container": "Indonesian Journal of Innovation Studies",
+  "volume": "26",
+  "issue": "2",
+  "pages": "",
+  "publisher": "Universitas Muhammadiyah Sidoarjo",
+  "doi": "10.21070/ijins.v26i2.2172",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "armijo2024": {
+  "type": "journal",
+  "authors": [
+   [
+    "Armijo",
+    "Alberto"
+   ],
+   [
+    "Zamora-Sánchez",
+    "Diego"
+   ]
+  ],
+  "year": 2024,
+  "title": "Integration of railway bridge structural health monitoring into the Internet of Things with a digital twin: A case study",
+  "container": "Sensors",
+  "volume": "24",
+  "issue": "7",
+  "pages": "2115",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/s24072115",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "fang2025": {
+  "type": "journal",
+  "authors": [
+   [
+    "Fang",
+    "Luyang"
+   ],
+   [
+    "Yu",
+    "Xiaowei"
+   ],
+   [
+    "Cai",
+    "Jiazhang"
+   ],
+   [
+    "Chen",
+    "Yongkai"
+   ],
+   [
+    "Wu",
+    "Shushan"
+   ],
+   [
+    "Liu",
+    "Zhengliang"
+   ],
+   [
+    "Yang",
+    "Zhenyuan"
+   ],
+   [
+    "Lu",
+    "Haoran"
+   ],
+   [
+    "Gong",
+    "Xilin"
+   ],
+   [
+    "Liu",
+    "Yufang"
+   ],
+   [
+    "Ma",
+    "Terry"
+   ],
+   [
+    "Ruan",
+    "Wei"
+   ],
+   [
+    "Abbasi",
+    "Ali"
+   ],
+   [
+    "Zhang",
+    "Jing"
+   ],
+   [
+    "Wang",
+    "Tao"
+   ],
+   [
+    "Latif",
+    "Ehsan"
+   ],
+   [
+    "Liu",
+    "Wei"
+   ],
+   [
+    "Zhang",
+    "Wei"
+   ],
+   [
+    "Kolouri",
+    "Soheil"
+   ],
+   [
+    "Zhai",
+    "Xiaoming"
+   ],
+   [
+    "Zhu",
+    "Dajiang"
+   ],
+   [
+    "Zhong",
+    "Wenxuan"
+   ],
+   [
+    "Liu",
+    "Tianming"
+   ],
+   [
+    "Ma",
+    "Ping"
+   ]
+  ],
+  "year": 2025,
+  "title": "Knowledge distillation and dataset distillation of large language models: Emerging trends, challenges, and future directions",
+  "container": "Artificial Intelligence Review",
+  "volume": "59",
+  "issue": "1",
+  "pages": "17",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/s10462-025-11423-3",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "nadas2025": {
+  "type": "journal",
+  "authors": [
+   [
+    "Nadǎş",
+    "Mihai"
+   ],
+   [
+    "Dioşan",
+    "Laura"
+   ],
+   [
+    "Tomescu",
+    "Andreea"
+   ]
+  ],
+  "year": 2025,
+  "title": "Synthetic data generation using large language models: Advances in text and code",
+  "container": "IEEE Access",
+  "volume": "13",
+  "issue": "",
+  "pages": "134615–134633",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "doi": "10.1109/access.2025.3589503",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "kim2021dataset": {
+  "type": "journal",
+  "authors": [
+   [
+    "Kim",
+    "Chul-Woo"
+   ],
+   [
+    "Zhang",
+    "Feng-Liang"
+   ],
+   [
+    "Chang",
+    "Kai-Chun"
+   ],
+   [
+    "McGetrick",
+    "Patrick John"
+   ],
+   [
+    "Goi",
+    "Yoshinao"
+   ]
+  ],
+  "year": 2021,
+  "title": "Ambient and vehicle-induced vibration data of a steel truss bridge subject to artificial damage",
+  "container": "Journal of Bridge Engineering",
+  "volume": "26",
+  "issue": "7",
+  "pages": "04721002",
+  "publisher": "American Society of Civil Engineers (ASCE)",
+  "doi": "10.1061/(asce)be.1943-5592.0001730",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "gao2026": {
+  "type": "journal",
+  "authors": [
+   [
+    "Gao",
+    "Xifeng"
+   ],
+   [
+    "Qiu",
+    "Mengyuan"
+   ],
+   [
+    "Liu",
+    "Xuan"
+   ],
+   [
+    "Xu",
+    "Jie"
+   ]
+  ],
+  "year": 2026,
+  "title": "A lightweight data management and visualization platform for structural health monitoring based on BIM and augmented reality",
+  "container": "Structural Health Monitoring",
+  "volume": "25",
+  "issue": "4",
+  "pages": "2510–2528",
+  "publisher": "SAGE Publications",
+  "doi": "10.1177/14759217251326036",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "richey2007": {
+  "type": "book",
+  "authors": [
+   [
+    "Richey",
+    "Rita C."
+   ],
+   [
+    "Klein",
+    "James D."
+   ]
+  ],
+  "year": 2007,
+  "title": "Design and development research: Methods, strategies, and issues",
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "Routledge",
+  "doi": "10.4324/9780203826034",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "alfonso2020": {
+  "type": "journal",
+  "authors": [
+   [
+    "Alfonso",
+    "V. C. M."
+   ],
+   [
+    "Bagsit",
+    "M. B."
+   ],
+   [
+    "Reyes",
+    "J. D."
+   ],
+   [
+    "Baylon",
+    "M. B."
+   ],
+   [
+    "Uy",
+    "F. A. A."
+   ]
+  ],
+  "year": 2020,
+  "title": "Cost impact analysis on the DPWH guideline and implementing rules on earthquake recording instrumentation for private buildings using multi-criteria decision analysis-analytical hierarchy process (MCDA-AHP) in the City of Manila",
+  "container": "IOP Conference Series: Materials Science and Engineering",
+  "volume": "739",
+  "issue": "1",
+  "pages": "012005",
+  "publisher": "IOP Publishing",
+  "doi": "10.1088/1757-899x/739/1/012005",
+  "checked": "Crossref record fetched; title, authors, year, journal and DOI agree"
+ },
+ "hinton2015": {
+  "type": "preprint",
+  "authors": [
+   [
+    "Hinton",
+    "Geoffrey"
+   ],
+   [
+    "Vinyals",
+    "Oriol"
+   ],
+   [
+    "Dean",
+    "Jeff"
+   ]
+  ],
+  "year": 2015,
+  "title": "Distilling the knowledge in a neural network",
+  "site": "arXiv",
+  "doi": "10.48550/arXiv.1503.02531",
+  "checked": "arXiv record fetched; title, authors and date agree"
+ },
+ "sanh2019": {
+  "type": "preprint",
+  "authors": [
+   [
+    "Sanh",
+    "Victor"
+   ],
+   [
+    "Debut",
+    "Lysandre"
+   ],
+   [
+    "Chaumond",
+    "Julien"
+   ],
+   [
+    "Wolf",
+    "Thomas"
+   ]
+  ],
+  "year": 2019,
+  "title": "DistilBERT, a distilled version of BERT: Smaller, faster, cheaper and lighter",
+  "site": "arXiv",
+  "doi": "10.48550/arXiv.1910.01108",
+  "checked": "arXiv record fetched; title, authors and date agree"
+ },
+ "xu2024": {
+  "type": "preprint",
+  "authors": [
+   [
+    "Xu",
+    "Xiaohan"
+   ],
+   [
+    "Li",
+    "Ming"
+   ],
+   [
+    "Tao",
+    "Chongyang"
+   ],
+   [
+    "Shen",
+    "Tao"
+   ],
+   [
+    "Cheng",
+    "Reynold"
+   ],
+   [
+    "Li",
+    "Jinyang"
+   ],
+   [
+    "Xu",
+    "Can"
+   ],
+   [
+    "Tao",
+    "Dacheng"
+   ],
+   [
+    "Zhou",
+    "Tianyi"
+   ]
+  ],
+  "year": 2024,
+  "title": "A survey on knowledge distillation of large language models",
+  "site": "arXiv",
+  "doi": "10.48550/arXiv.2402.13116",
+  "checked": "arXiv record fetched; title, authors and date agree"
+ },
+ "cantieni1983": {
+  "type": "report",
+  "authors": [
+   [
+    "Cantieni",
+    "R."
+   ]
+  ],
+  "year": 1983,
+  "title": "Dynamic load tests on highway bridges in Switzerland: 60 years experience of EMPA",
+  "report_no": "EMPA Report No. 211",
+  "publisher": "Swiss Federal Laboratories for Materials Testing and Research",
+  "url": "https://www.dora.lib4ri.ch/empa/item/empa:16409",
+  "checked": "report downloaded from the EMPA repository and read (pages 25 to 30)"
+ },
+ "navarro2025": {
+  "type": "report",
+  "authors": [
+   [
+    "Navarro",
+    "Adoracion M."
+   ],
+   [
+    "Latigar",
+    "Jokkaz S."
+   ]
+  ],
+  "year": 2025,
+  "title": "Road and rail transport infrastructure in the Philippines: Current state, issues, and challenges",
+  "report_no": "Research Paper Series No. 2025-04",
+  "publisher": "Philippine Institute for Development Studies",
+  "url": "https://pidswebs.pids.gov.ph/CDN/document/pidsrp2504.pdf",
+  "checked": "PDF downloaded and read (pages 18 and 32 to 39)"
+ },
+ "jica2019": {
+  "type": "report",
+  "group": "Japan International Cooperation Agency",
+  "short": "JICA",
+  "year": 2019,
+  "title": "The project for improvement of quality management for highway and bridge construction and maintenance, phase III: Final report",
+  "report_no": "Report No. EI-JR-19-056",
+  "publisher": "",
+  "url": "https://openjicareport.jica.go.jp/pdf/12340055_01.pdf",
+  "checked": "PDF downloaded and read (cover and page II-117)"
+ },
+ "dswd2025": {
+  "type": "report",
+  "group": "Department of Social Welfare and Development",
+  "short": "DSWD",
+  "year": 2025,
+  "date": "2025, March 1",
+  "title": "DSWD DROMIC report #1 on the collapsed bridge in Brgy. Casibarag Norte, Cabagan, Isabela as of 01 March 2025, 6PM",
+  "report_no": "",
+  "publisher": "",
+  "url": "https://dromic.dswd.gov.ph/wp-content/uploads/2025/03/DSWD-DROMIC-Report-1-on-the-Collapsed-Bridge-in-Brgy.-Casibarag-Norte-Cabagan-Isabela-as-of-01-March-2025-6PM.pdf",
+  "checked": "PDF downloaded and read"
+ },
+ "untalan2025": {
+  "type": "news_site",
+  "authors": [
+   [
+    "Untalan",
+    "Sherylin"
+   ]
+  ],
+  "year": 2025,
+  "date": "2025, February 28",
+  "title": "DPWH investigating partial collapse of P1.2-billion bridge in Isabela",
+  "site": "GMA News Online",
+  "url": "https://www.gmanetwork.com/news/topstories/regions/937740/dpwh-investigating-partial-collapse-of-p1-2-billion-bridge-in-isabela/story/",
+  "checked": "page opened in a browser and read"
+ },
+ "gmaregional2025": {
+  "type": "news_site",
+  "group": "GMA Regional TV News",
+  "year": 2025,
+  "date": "2025, March 17",
+  "title": "Heavy trucks banned from Buntun Bridge due to structural damage",
+  "site": "GMA Regional TV",
+  "url": "https://www.gmanetwork.com/regionaltv/news/107132/heavy-trucks-banned-from-buntun-bridge-due-to-structural-damage/story/",
+  "checked": "page opened in a browser and read"
+ },
+ "baron2025": {
+  "type": "newspaper",
+  "authors": [
+   [
+    "Baron",
+    "Gabriela"
+   ]
+  ],
+  "year": 2025,
+  "date": "2025, March 13",
+  "title": "Trucks weighing over 15T prohibited from crossing Buntun Bridge",
+  "site": "Daily Tribune",
+  "url": "https://tribune.net.ph/2025/03/13/trucks-weighing-over-15t-prohibited-from-crossing-buntun-bridge",
+  "checked": "page opened in a browser and read"
+ },
+ "flores2025": {
+  "type": "news_site",
+  "authors": [
+   [
+    "Flores",
+    "Dominique Nicole"
+   ]
+  ],
+  "year": 2025,
+  "date": "2025, October 7",
+  "title": "Overloaded trucks may have caused Piggatan bridge collapse, 7 hurt",
+  "site": "Philstar.com",
+  "url": "https://www.philstar.com/nation/2025/10/07/2478187/overloaded-trucks-may-have-caused-piggatan-bridge-collapse-7-hurt",
+  "checked": "page opened in a browser and read"
+ },
+ "cruz2025": {
+  "type": "news_site",
+  "authors": [
+   [
+    "Cruz",
+    "James Patrick"
+   ]
+  ],
+  "year": 2025,
+  "date": "2025, October 6",
+  "title": "Piggatan Bridge in Cagayan collapses, possibly due to ‘overloaded’ trucks",
+  "site": "Rappler",
+  "url": "https://www.rappler.com/philippines/luzon/alcala-cagayan-piggatan-bridge-collapses-october-2025/",
+  "checked": "page opened in a browser and read"
+ },
+ "gma2026": {
+  "type": "news_site",
+  "group": "GMA Integrated News",
+  "year": 2026,
+  "date": "2026, January 8",
+  "title": "Marcos hails DPWH for completion of Camalaniugan Bridge in Cagayan",
+  "site": "GMA News Online",
+  "url": "https://www.gmanetwork.com/news/topstories/regions/972094/marcos-hails-dpwh-for-completion-of-camalaniugan-bridge-in-cagayan/story/",
+  "checked": "page opened in a browser and read"
+ },
+ "baccay2025": {
+  "type": "news_site",
+  "authors": [
+   [
+    "Baccay",
+    "Oliver T."
+   ]
+  ],
+  "year": 2025,
+  "date": "2025, November 13",
+  "title": "Buntun Bridge: The steel giant of Cagayan’s lifeline",
+  "site": "Philippine Information Agency",
+  "url": "https://pia.gov.ph/features/buntun-bridge-the-steel-giant-of-cagayans-lifeline/",
+  "checked": "the page refuses automated access; its author, date and statements were read through the search tool only"
+ },
+ "adxl335": {
+  "type": "datasheet",
+  "group": "Analog Devices",
+  "year": 2010,
+  "title": "ADXL335: Small, low power, 3-axis ±3 g accelerometer",
+  "report_no": "Rev. B",
+  "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL335.pdf",
+  "checked": "the PDF kept in PCB Files/Claude Build/docs/datasheets was read (pages 1, 3, 10, 11, 12: range, sensitivity and its tolerance, noise density, supply current, the 32 kilohm output resistor and the bandwidth formula, and the statement that the noise voltage does not change with the supply)"
+ },
+ "ads131m04": {
+  "type": "datasheet",
+  "group": "Texas Instruments",
+  "year": 2021,
+  "title": "ADS131M04 4-channel, simultaneously-sampling, 24-bit, delta-sigma ADC",
+  "report_no": "SBAS890D",
+  "url": "https://www.ti.com/lit/ds/symlink/ads131m04.pdf",
+  "checked": "the PDF kept in PCB Files/Claude Build/docs/datasheets was read (pages 1, 7, 19, 20, 30: 24 bits, four channels sampled together, full scale of 1.2 V, input impedance by equation 4, modulator clock equal to half the input clock, default oversampling ratio of 1024)"
+ },
+ "esp32s3": {
+  "type": "datasheet",
+  "group": "Espressif Systems",
+  "year": 2026,
+  "title": "ESP32-S3-WROOM-1 and ESP32-S3-WROOM-1U datasheet",
+  "report_no": "Version 1.8",
+  "url": "https://www.espressif.com/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+  "checked": "the PDF kept in PCB Files/Claude Build/docs/datasheets was read (pages 1, 53)"
+ },
+ "jcgm2012": {
+  "type": "report",
+  "group": "Joint Committee for Guides in Metrology",
+  "short": "JCGM",
+  "year": 2012,
+  "title": "International vocabulary of metrology—Basic and general concepts and associated terms (VIM)",
+  "report_no": "3rd ed.; JCGM 200:2012",
+  "publisher": "Bureau International des Poids et Mesures",
+  "url": "https://www.bipm.org/documents/20126/2071204/JCGM_200_2012.pdf",
+  "checked": "PDF downloaded and read (definitions 2.13, 2.15, 2.21)"
+ },
+ "anthropic2026effort": {
+  "type": "webpage",
+  "group": "Anthropic",
+  "year": 2026,
+  "title": "Effort",
+  "site": "Claude Platform Docs",
+  "retrieved": "November 28, 2026",
+  "url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+  "checked": "page opened in a browser and read"
+ },
+ "anthropic2026models": {
+  "type": "webpage",
+  "group": "Anthropic",
+  "year": 2026,
+  "title": "Models overview",
+  "site": "Claude Platform Docs",
+  "retrieved": "November 28, 2026",
+  "url": "https://platform.claude.com/docs/en/models/overview",
+  "checked": "page opened in a browser and read"
+ },
+ "deyro2016": {
+  "type": "newspaper",
+  "authors": [
+   [
+    "De Yro",
+    "Benjie"
+   ]
+  ],
+  "year": 2016,
+  "date": "2016, October 29",
+  "title": "Buntun, the bridge 3 presidents built",
+  "site": "The Northern Forum",
+  "url": "https://northernforum.net/buntun-the-bridge-3-presidents-built/",
+  "checked": "page opened in a browser and read (length, opening date, 14 spans of 240 feet)"
+ },
+ "osm2026": {
+  "type": "webpage",
+  "group": "OpenStreetMap contributors",
+  "year": 2026,
+  "title": "OpenStreetMap",
+  "description": "Map data",
+  "retrieved": "November 28, 2026",
+  "url": "https://www.openstreetmap.org",
+  "checked": "map data of the Buntun Bridge area fetched from the OpenStreetMap API on 2026-11-28 and used for the map and the 3D model"
+ },
+ "anthropic2026usage": {
+  "type": "webpage",
+  "group": "Anthropic",
+  "year": 2026,
+  "title": "Usage policy",
+  "site": "Anthropic",
+  "retrieved": "November 28, 2026",
+  "url": "https://www.anthropic.com/legal/aup",
+  "checked": "page opened in a browser and read (version effective November 12, 2026; the line on training a model with outputs)"
+ },
+ "iso5348": {
+  "type": "standard",
+  "group": "International Organization for Standardization",
+  "short": "ISO",
+  "year": 2021,
+  "title": "Mechanical vibration and shock—Mechanical mounting of accelerometers",
+  "report_no": "ISO 5348:2021",
+  "url": "https://www.iso.org/standard/78160.html",
+  "checked": "catalogue entry confirmed through the search tool; the standard itself was not read"
+ }
+}

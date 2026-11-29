@@ -1,0 +1,28 @@
+{
+ "title_lines": [
+  "DEVELOPMENT OF A LOCALIZED REAL-TIME",
+  "FREQUENCY MONITORING SYSTEM FOR STRUCTURAL",
+  "HEALTH MONITORING USING MEMS AND",
+  "MICROCONTROLLER SYSTEM"
+ ],
+ "degree_upper": "BACHELOR OF SCIENCE IN ELECTRONICS ENGINEERING",
+ "degree_text": "Bachelor of Science in Electronics Engineering",
+ "researcher": "JAN CLYDE T. TALOSIG",
+ "title_page_date": "October 2026",
+ "adviser": "ENGR. CRISTOPHER R. CAPILI",
+ "adviser_abstract": "ENGR. CRISTOPHER R. CAPILI, MSECE",
+ "panel_chair": "ENGR. GIVEN M. LAST NAME",
+ "panel_members": [
+  "ENGR. GIVEN M. LAST NAME",
+  "ENGR. GIVEN M. LAST NAME"
+ ],
+ "department_chair": "ENGR. EULOGIO NEIL A. MALLILLIN",
+ "dean": "ENGR. JOHN MICHAEL B. CASIBANG",
+ "approval_date": "September 02, 2026",
+ "year": "2026",
+ "institution": "CAGAYAN STATE UNIVERSITY CARIG CAMPUS",
+ "dedication": "[[Write the dedication here. It is a personal note to the persons or groups who gave inspiration, support or motivation.]]",
+ "acknowledgement": "[[Write the acknowledgement here. It thanks those who helped to complete the study: the adviser, the faculty, the DPWH office, classmates, family, friends and institutions.]]",
+ "abstract": "Bridges in the Cagayan Valley are assessed by visual inspection, and the instruments for monitoring a bridge by its vibration are too costly for routine use. No baseline frequency exists for Buntun Bridge, a steel truss bridge opened in 1969 that was placed under a 15-ton limit in 2025. This study develops a localized, low-cost, real-time frequency monitoring system and uses it to establish the baseline dominant frequencies of the bridge. The study follows the developmental research design. The device has three MEMS accelerometers, three 24-bit analog-to-digital converters and an ESP32-S3 microcontroller. It records the vibration at 100.16 readings per second, computes the spectrum of each 60-second window with the Fast Fourier Transform and reports the highest peak between 0.5 Hz and 20 Hz; the median of ten windows is the frequency of a 10-minute session. A mobile application shows the measurement on a three-dimensional model of the bridge built from open map data and assists the user through an assistant trained by knowledge distillation. The device will be tested on the bench with vibrations of known frequency and then used on Buntun Bridge in 15 sessions under light, moderate and heavy traffic. Accuracy will be expressed as percent error, repeatability as coefficient of variation, and the baseline as a band of two standard deviations about the mean. [[Results and conclusion: to be added after the tests and the field measurements, in two or three sentences that give the percent error, the coefficient of variation, the baseline frequencies of the bridge and the cost of the device.]]",
+ "keywords": "bridge monitoring; knowledge distillation; MEMS accelerometer; microcontroller; natural frequency; structural health monitoring"
+}

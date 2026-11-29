@@ -1,0 +1,143 @@
+@chapter CHAPTER I | THE PROBLEM AND ITS BACKGROUND
+
+@h2 1.1 Introduction
+
+Bridges keep towns, farms and markets connected. When a bridge is closed or fails, people take long detours and goods arrive late. In the Philippines, the Department of Public Works and Highways (DPWH) is responsible for 8,546 national bridges with a combined length of 388,057 m, as counted on November 4, 2021 {c:navarro2025}. These bridges stand in a country that is struck often by typhoons, floods and earthquakes, which damage bridges and cause losses to the government and the public {c:adarne2024;oecd2024}.
+
+The Cagayan Valley (Region II) shows why the condition of bridges needs close attention. The region has 500 national bridges: 411 of concrete, 86 of steel and 3 temporary Bailey bridges. In the DPWH record of 2021, 274 of them were rated good, 186 fair, 24 poor and 16 bad, and no other region had as many bridges rated bad {c:navarro2025}. Recent events in the region also drew public attention to bridge safety. On the night of February 27, 2025, a span of the newly built Cabagan-Santa Maria Bridge in Isabela fell after a dump truck said to weigh 102 tons had passed, and six persons were hurt {c:untalan2025;dswd2025}. On October 6, 2025, the Piggatan Bridge in Alcala, Cagayan collapsed while three loaded trucks of about 50 tons each were on it, although its limit was 18 tons {c:flores2025;cruz2025}. In March 2025, the DPWH stopped trucks heavier than 15 tons from crossing Buntun Bridge in Tuguegarao City because openings kept appearing on its deck slab {c:baron2025;gmaregional2025}.
+
+The reports linked the two collapses to overloaded trucks and not to a lack of monitoring. Even so, the events show how much the region depends on a few river crossings, and how useful it would be for a bridge owner to have measured information about a bridge in the time between inspections.
+
+At present, the condition of Philippine bridges is judged mainly by visual inspection {c:gavina2017}. The DPWH set up its Bridge Management System in 2003 to keep track of the number, structure, length and condition of the national bridges {c:navarro2025}. The inspection manuals that the DPWH prepared with the Japan International Cooperation Agency for its special bridges, a group that includes steel truss bridges, list seven types of inspection: routine, condition, engineering, emergency, inventory, geometrical and drone inspection. The routine inspection is a visual check from the deck and from the ground every three months, and the condition inspection is a detailed visual check once a year. None of the seven types measures the vibration of the bridge {c:jica2019@p. II-117}. Visual inspection is necessary, but it has known limits. In a large study in the United States, inspectors who looked at the same bridges gave condition ratings that differed noticeably from one another {c:graybeal2002;phares2004}. An inspector can also see only what is on the surface.
+
+Structural health monitoring (SHM) adds measurement to inspection. It uses sensors to observe how a structure behaves and to notice changes in it {c:farrar2007;brownjohn2007}. One of the simplest quantities to measure is the natural frequency of a bridge, which is the rate at which the bridge vibrates freely after something, such as a passing truck, has disturbed it. The natural frequencies of a structure depend on its stiffness and its mass, so a lasting change in them tells that something in the structure, or on it, has changed {c:doebling1998}. The traffic that already crosses a bridge is enough to make it vibrate, so its frequencies can be found without closing the bridge and without a shaking machine {c:brincker2001;rainieri2014}.
+
+The instruments normally used for this work are costly, and this has kept vibration monitoring to large or special structures that have a big budget for it {c:komarizadehasl2021;emadi2025}. In the Philippines, a study of the DPWH rule on earthquake recording instruments for buildings found that the price of the equipment was the factor that weighed most on building owners {c:alfonso2020}. In the last decade, low-cost sensors made by micro-electro-mechanical systems (MEMS) technology and low-cost microcontrollers have narrowed the gap. Systems built from such parts found the natural frequencies of test structures and of a bridge within about 1% to 8% of the values given by reference instruments {c:ribeiro2019;hidalgo2024}.
+
+In Region II, the researcher found no record that the vibration frequency of any bridge is being measured as part of its upkeep. Civil engineers in the region whom the researcher asked said that the bridges there are assessed by inspection and that no frequency-based monitoring is in use [[(name and office of the engineer asked, personal communication, month day, year)]]. No measured natural frequency of Buntun Bridge was found in the published literature either. This means that there is no baseline with which a later measurement of the bridge could be compared.
+
+This study therefore develops a small, low-cost system that measures the vibration of a bridge on site and reports its dominant frequencies while the measurement is still going on. The system has three parts: a device built around MEMS accelerometers and a microcontroller; a mobile application that shows the measurement on a three-dimensional (3D) model of the bridge; and an assistant inside the application that is trained locally by knowledge distillation, a method in which a large artificial intelligence (AI) model teaches a small one. The system will be used on Buntun Bridge to establish the baseline frequencies of the bridge under normal traffic. The system does not look for cracks and does not judge whether the bridge is safe. It gives the bridge owner one more measured quantity to watch.
+
+@h2 1.2 Statement of the Problem
+
+The condition of bridges in Region II is assessed by visual inspection, which depends on the judgment of the inspector and is done only at intervals. Monitoring by vibration frequency could add a measured quantity to this, but the commercial instruments for it are expensive, the method is not in use in the region, and no baseline frequency exists for Buntun Bridge. Published low-cost systems show that cheaper parts can do the measuring. The studies reviewed in Chapter II, however, do not combine in one system the three things that a field user in the region would need: processing on site, a picture of the bridge that shows the result, and guidance for a user who is not a vibration specialist.
+
+The study seeks to answer the following questions:
+
+@list
+- How can a low-cost device that uses MEMS accelerometers and a microcontroller, together with a mobile application that has a 3D view of the bridge and a locally trained AI assistant, be developed to measure the vibration of a bridge and extract its dominant frequencies in real time?
+- What are the baseline dominant frequencies of Buntun Bridge under normal traffic, as measured by the developed system?
+- How does the developed system perform in terms of accuracy, repeatability and cost?
+
+@h2 1.3 Objective of the Study
+
+The general objective of the study is to develop a localized, low-cost, real-time frequency monitoring system for structural health monitoring that uses MEMS accelerometers and a microcontroller, and to use it on Buntun Bridge. Specifically, the study aims:
+
+@list
+- To develop a device that measures the vibration of a bridge and extracts its dominant frequencies in real time, together with a mobile application that shows the measurement on a 3D model of the bridge and assists the user through a locally trained AI assistant;
+- To establish the baseline dominant frequencies of Buntun Bridge under normal traffic using the developed system; and
+- To evaluate the developed system in terms of accuracy, repeatability and cost.
+
+@h2 1.4 Conceptual Framework of the Study
+
+The study rests on a basic idea of structural dynamics: a structure that is disturbed vibrates at its own natural frequencies. In its simplest form, one span of a bridge can be pictured as a mass held by a spring. The natural frequency of such a system is given by Equation {e:natural}.
+
+@eq natural
+f_n = \frac{1}{2\pi}\sqrt{\frac{k}{m}}
+
+@where where $f_n$ is the natural frequency in hertz (Hz), $k$ is the stiffness of the structure in newtons per meter (N/m), and $m$ is the mass that vibrates in kilograms (kg).
+
+Equation {e:natural} says two things in plain words. A stiffer structure vibrates faster, and a heavier structure vibrates more slowly. If a bridge loses stiffness, for example because a member has weakened or a connection has loosened, its natural frequency goes down. Because the frequency follows the square root of the stiffness, the change is small: a loss of 10% of the stiffness lowers the frequency by only about 5%, since $\sqrt{0.90} = 0.949$.
+
+This is why the natural frequency is used in SHM as an overall sign of the state of a structure {c:doebling1998;carden2004;fan2011}. The same reasoning also sets the limits of the method. The frequency of a real bridge moves with temperature and with the weight of the vehicles on it {c:peeters2001;kim2003}, and these ordinary changes can hide the small change that damage would cause {c:sohn2007}. For these reasons the study treats a measured frequency as a quantity to be tracked against a baseline, and not as a detector of damage.
+
+{f:ipo} shows the framework of the study in the input-process-output form. The input is made up of the problem that was observed, the knowledge that the solution needs, and the resources that are at hand. The process is the series of seven steps by which the system is designed, built, tested and used. The output is the device, the mobile application with its 3D view and AI assistant, the baseline frequencies of Buntun Bridge, and the measured performance of the system. The results of the tests go back to the earlier steps, so that a part that fails a test is corrected and tested again.
+
+@figure ipo | fig_ipo.png | Conceptual framework of the study in the input-process-output form
+
+@h2 1.5 Significance of the Study
+
+The study will be of use to the following:
+
+**The DPWH and other bridge owners.** The district engineering offices and the local governments that look after bridges will have a low-cost tool that adds a measured quantity to visual inspection. For Buntun Bridge, the baseline frequencies from this study can be kept and compared with measurements in later years.
+
+**Civil engineers and bridge inspectors.** The system gives its results in forms that an engineer can read at once: the dominant frequency, its period, and how far a new reading lies from the baseline. The 3D view shows where on the bridge the reading was taken.
+
+**The community.** The people of Tuguegarao City, Solana and nearby towns depend on Buntun Bridge every day. Any tool that helps its owner watch the bridge more closely serves them indirectly.
+
+**Cagayan State University and its engineering students.** The study gives the College of Engineering and Architecture a working example that joins sensors, embedded programming, mobile software and AI in one project, with its design files and program code kept for teaching.
+
+**Future researchers.** The design, the method and the data of the study can be the starting point of work with more measuring points, longer periods of monitoring, other bridges, and the prediction of changes from long records.
+
+@h2 1.6 Scope and Delimitation
+
+The study covers the design, building and testing of one monitoring device with three MEMS accelerometers of three axes each, three analog-to-digital converters and one microcontroller; a mobile application for Android phones with a 3D view of the bridge and an AI assistant; a bench test of the device with a vibration source of known frequency; and field measurement on Buntun Bridge. The field measurement is made at one station at the middle of one span, in 15 sessions of 10 minutes each under light, moderate and heavy traffic. The quantity that is measured and reported is the dominant frequency of the vibration between 0.5 Hz and 20 Hz in the vertical, lengthwise and crosswise directions.
+
+The study has the following limits:
+
+@list
+- It does not detect, locate or measure cracks or any other damage, and it makes no statement about the safety or the load capacity of the bridge.
+- It reports dominant frequencies only. Mode shapes and damping, which need several measuring points at the same time, are outside the study.
+- One station on one span is measured. The results describe that span at that point and not the whole bridge, which has 14 spans.
+- The baseline describes the bridge during the period and the conditions of the data gathering. The effect of temperature and of the seasons over a year is not studied; the weather is only noted in each session.
+- The AI assistant helps the user to operate the application and explains the readings. It marks a reading that falls outside the baseline band so that an engineer can look at it. It does not diagnose the bridge. Predicting future problems from the data needs records of many months and is left as a recommendation.
+- A trial of the system on the Camalaniugan Bridge, a cable-stayed bridge in the north of Cagayan, is planned only to see whether the system also works on a bridge of another type. It is not part of the data gathering and its readings are not included in the results.
+- The mobile application is made for Android phones only. It needs the internet only once for each bridge, to download the map data from which the 3D model is built.
+- The comparison of cost uses the prices of the parts and the quoted prices of commercial instruments at the time of the study.
+
+@h2 1.7 Definition of Terms
+
+The terms below are defined as they are used in this study and are arranged alphabetically.
+
+@def Accelerometer | A sensor that measures acceleration, which is how quickly the speed of a point changes. In this study it measures the small back-and-forth motion of the bridge deck.
+@def Accuracy | The closeness of a measured value to the true value. In this study it is expressed as the percent error between the frequency reported by the device and the known frequency of the test vibration.
+@def Aliasing | An error in which a fast vibration appears in the record as a slower one because the readings were taken too far apart in time.
+@def Analog-to-digital converter (ADC) | An electronic part that changes a voltage into a number that a microcontroller can store and compute with.
+@def Baseline frequency | The dominant frequency of the bridge found from repeated measurements while the bridge is in its present condition. Later measurements are compared with it.
+@def Baseline band | The range from two standard deviations below to two standard deviations above the mean of the baseline frequencies. A later reading inside the band is treated as ordinary.
+@def Coefficient of variation (CV) | The standard deviation of a set of readings divided by their mean, in percent. It shows how closely repeated readings agree.
+@def Dominant frequency | The frequency at which the bridge vibrates most strongly during a measurement window, found as the highest peak of the spectrum between 0.5 Hz and 20 Hz.
+@def Fast Fourier Transform (FFT) | A method of computing that separates a recorded vibration into the frequencies that make it up and gives the strength of each.
+@def Firmware | The program stored in the microcontroller that makes the device take readings, compute and send the results.
+@def Frequency | The number of complete back-and-forth movements in one second, measured in hertz (Hz).
+@def Frequency resolution | The smallest difference in frequency that the analysis can tell apart. With a 60-second window it is 1/60 Hz, or about 0.017 Hz.
+@def Hann window | A smooth weighting applied to a block of readings before the FFT so that the two ends of the block fade to zero. It keeps a strong frequency from smearing over its neighbors.
+@def Knowledge distillation | A way of training in which a large AI model, called the teacher, produces examples or answers from which a small AI model, called the student, learns.
+@def Localized | Measured and processed at the site. In this study the device and the phone do all the work at the bridge and no internet connection or remote server is needed.
+@def Low-pass filter | A circuit or a computing step that lets slow vibrations pass and removes fast ones.
+@def Micro-electro-mechanical systems (MEMS) | A technology that builds very small mechanical parts and their electronics on one silicon chip. The accelerometers of the device are MEMS sensors.
+@def Microcontroller | A small computer on a single chip that reads sensors, computes and communicates. The device uses the ESP32-S3.
+@def Natural frequency | A frequency at which a structure vibrates by itself after it is disturbed. It depends on the stiffness and the mass of the structure.
+@def Nyquist frequency | Half of the sampling rate. Only vibrations slower than this frequency can be recorded correctly.
+@def Percent error | The difference between a measured value and the reference value, divided by the reference value and multiplied by 100.
+@def Real-time | Producing results while the measurement is going on. In this study the device reports a dominant frequency at the end of every 60-second window.
+@def Repeatability | The closeness of readings taken one after another with the same device, at the same place and in the same way. It is expressed as the coefficient of variation.
+@def Resonant frequency | A frequency at which a structure responds strongly because the disturbing force repeats at or near one of its natural frequencies.
+@def Sampling rate | The number of readings taken in one second. The records of the device have 100.16 readings per second.
+@def Session | One continuous measurement of 10 minutes, made up of ten 60-second windows.
+@def Span | The part of a bridge between two supports that follow each other.
+@def Structural health monitoring (SHM) | The use of sensors and data analysis to observe the behavior of a structure over time and to notice changes in it.
+@def Student model | The small AI model that learns from the teacher and runs inside the mobile application without the internet.
+@def Teacher model | The large AI model that writes the training examples for the student model.
+@def Three-dimensional (3D) visualization | A picture of the bridge and its surroundings on the phone that can be turned, moved and zoomed, on which the place and the state of the measurement are shown.
+@def Window | A block of readings 60 seconds long that is analyzed as one piece.
+@def Bench test | A test of the device in the laboratory with a vibration whose frequency is known, done before the device is used on the bridge.
+@def Clock signal | A steady train of electrical pulses that sets the pace at which a converter takes its readings.
+@def Count | One step of the number scale of the converter. In the stored record of the device, 8,134.7 counts stand for an acceleration of 1 g.
+@def Damping | The gradual dying away of a vibration after the disturbance has stopped.
+@def Digital twin | A digital copy of a real structure that is kept in step with the structure by data from it.
+@def g | The acceleration of gravity, about 9.81 meters per second squared, used as the unit of acceleration. One thousandth of g is written mg.
+@def Median | The middle value of a set of values that have been put in order. For ten values it is the average of the fifth and the sixth.
+@def Mode shape | The pattern in which the parts of a structure move when it vibrates at one of its natural frequencies.
+@def Operational modal analysis | The finding of the natural frequencies and other vibration properties of a structure from measurements made while it is in normal use.
+@def Peak picking | The reading of natural frequencies from the highest points of a spectrum.
+@def Pre-check | A 10-second trial run before a session in which the device confirms that its sensors and converters are working.
+@def Simulation | A trial of a design on a computer, with made-up signals in place of real ones, before the design is built.
+@def Spectrum | A graph or list that shows how strong each frequency is in a recorded vibration.
+@def Standard deviation | A measure of how widely a set of values is spread about its mean.
+@def Station | The point on the bridge where the device is placed for a measurement.
+@def Stiffness | The resistance of a structure to being bent or moved by a force.
+@def Traffic group | One of three classes of a session, light, moderate or heavy, set by the number of vehicles counted during the session.
+@def Valid window | A window that passes the checks of the device: the right number of readings, no reading at the limit of the sensor and no reading lost.
+
+@pagebreak

@@ -152,3 +152,12 @@ These dispositions cover four edits only. They do not supersede P01–P50 record
 
 V9 adds no external-source citation or scientific result; the figures are project design artifacts. The 101-entry bibliography remains unchanged from V8. V9 is a separate layout candidate; V2 remains approved. Machine record: `verification/v9_figure_insertion_verification_20261030.json`.
 
+
+
+## PI solo-staffing plan versus owner-approved V2 proposal procedure — 2026-11-04
+
+| Item | Evidence | Status / closure |
+|---|---|---|
+| PI's current staffing plan | Direct PI statement: they will do all tasks alone, including device operation and vehicle tallying. | Verified as PI intent for this application; not yet an approved protocol change. |
+| Approved V2 procedure | Chapter III site-inspection text identifies safe positions for a board operator and a separate traffic observer; the concurrent-observation procedure assigns vehicle counts to that separate observer during the same 10-minute session. Read in the approved source DOCX; see data-collection cross-reference in the application (printed pp. 35-38). | **Material mismatch.** V2 remains the approved source. Do not represent solo operation/tally as V2-compliant or silently alter V2. Adviser/CSU-IERB must determine whether the solo arrangement is acceptable and safe, whether additional personnel are required, or whether an owner-approved method revision is needed before collection. |
+| Application disposition | The current draft records PI's solo plan, no other investigators, and flags this mismatch for adviser/CSU-IERB resolution. | Open. No field collection until staffing/method and site-safety arrangements are reconciled and required approvals obtained. |

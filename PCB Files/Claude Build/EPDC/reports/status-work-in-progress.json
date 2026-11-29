@@ -1,0 +1,130 @@
+{
+ "variant": "EPDC",
+ "state": "work in progress - not finished, not for fabrication",
+ "date": "2026-11-28",
+ "boardSha256": "2aafd0776387fe7e2fc35fe41d5d9c4e4190599ea52869a12402e33b9875122f",
+ "schematicSha256": "6057bc04232806874a230cfef06d81dac7e36645c291f302537c0fe3f1d133e9",
+ "schematicErc": {
+  "errors": 0,
+  "warnings": 0
+ },
+ "footprints": 91,
+ "trackSegments": 1042,
+ "vias": {
+  "total": 159,
+  "routed": 96,
+  "usbCorner": 3,
+  "stitching": 60,
+  "drillMm": 0.4,
+  "diameterMm": 1.0
+ },
+ "trackLengthMm": {
+  "F.Cu": 855.4,
+  "B.Cu": 318.2
+ },
+ "zones": [
+  "GND pour F.Cu (thermal reliefs)",
+  "GND pour B.Cu (solid)"
+ ],
+ "routedNets": "every net except GND is complete (64 of 65 nets with two or more pads)",
+ "kicadDrc": {
+  "report": "reports/drc-after-stitch.json",
+  "unconnected": 9,
+  "errors": 10,
+  "byKind": {
+   "error:starved_thermal": 10,
+   "warning:silk_edge_clearance": 5,
+   "warning:silk_overlap": 79,
+   "warning:silk_over_copper": 90
+  }
+ },
+ "groundPadsNotJoined": [
+  {
+   "pads": [
+    "C34.2"
+   ],
+   "frontPourMm2": 10.7
+  },
+  {
+   "pads": [
+    "R41.2"
+   ],
+   "frontPourMm2": 6.8
+  },
+  {
+   "pads": [
+    "C3.2"
+   ],
+   "frontPourMm2": 6.7
+  },
+  {
+   "pads": [
+    "C2.2",
+    "U8.2"
+   ],
+   "frontPourMm2": 4.0
+  },
+  {
+   "pads": [
+    "U6.2"
+   ],
+   "frontPourMm2": 3.2
+  },
+  {
+   "pads": [
+    "C1.2"
+   ],
+   "frontPourMm2": 1.0
+  },
+  {
+   "pads": [
+    "R42.2"
+   ],
+   "frontPourMm2": 0
+  },
+  {
+   "pads": [
+    "R43.2"
+   ],
+   "frontPourMm2": 0
+  },
+  {
+   "pads": [
+    "C38.2"
+   ],
+   "frontPourMm2": 0
+  }
+ ],
+ "padsWithOneThermalSpoke": [
+  "1 [GND] of TP4",
+  "2 [GND] of C1",
+  "2 [GND] of C2",
+  "2 [GND] of C27",
+  "2 [GND] of R13",
+  "2 [GND] of R33",
+  "2 [GND] of U6",
+  "2 [GND] of U8",
+  "A1 [GND] of J1",
+  "B12 [GND] of J1"
+ ],
+ "smallest": {
+  "trackWidthMm": 0.26,
+  "clearanceMm": 0.23,
+  "drillMm": 0.4,
+  "ringMm": 0.3,
+  "holeToHoleMm": 0.63,
+  "copperToEdgeMm": 0.5
+ },
+ "belowEpdcLimits": [
+  "USB-C contact pads: 0.26 mm wide with 0.24 mm between them (limits 0.30 and 0.254 mm)",
+  "D+, D-, CC1, CC2 tracks: 0.26 mm wide beside the receptacle's pads (limit 0.30 mm)",
+  "one USB data track 0.23 mm from pad R4.2",
+  "3.2 mm mounting holes: not in Annex A's drill list (0.4 to 2.0 mm)"
+ ],
+ "notDone": [
+  "9 ground pads joined to nothing",
+  "10 pads with a single thermal spoke",
+  "silkscreen clean-up",
+  "manufacturing files"
+ ]
+}

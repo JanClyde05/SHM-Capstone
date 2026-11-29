@@ -1,0 +1,155 @@
+@chapter CHAPTER III | METHODOLOGY
+
+This chapter explains how the system is designed and built, how it will be tested, and how the data on Buntun Bridge will be gathered and analyzed. It is written so that another researcher can repeat the work.
+
+@h2 3.1 General Overview
+
+The study is developmental research. It designs and builds a product, a frequency monitoring system for bridges, and then evaluates the product against criteria that are set beforehand. The system has a monitoring device, a mobile application with a 3D view of the bridge, and an AI assistant inside the application. The evaluation has two parts: a bench test in the laboratory with a vibration of known frequency, and measurement sessions on Buntun Bridge under normal traffic.
+
+At the time of writing, the circuit, the circuit boards, the enclosure, the program of the device and the mobile application have been designed, and the design has been checked by computer simulation. The application runs on a phone with a simulated device. The boards have not yet been fabricated and no measurement has been made on a bridge. The sections that follow describe the design as it stands and the way in which the remaining work will be done.
+
+@h2 3.2 Study Area
+
+The field measurements will be made on Buntun Bridge, which carries the national road across the Cagayan River between Barangay Buntun in Tuguegarao City and the town of Solana in the province of Cagayan. The bridge was opened to traffic on June 1, 1969. It is 1,098 m long and has 14 steel through-truss spans of 240 feet each, or about 73 m, and a short approach span on the Solana side {c:deyro2016}. {f:map} shows the bridge and its surroundings, drawn from open map data {c:osm2026}. On this map the two ends of the bridge are 1,023 m apart, which agrees with 14 spans of 73 m.
+
+@figure map | fig_location_map.png | Location of Buntun Bridge between Tuguegarao City and Solana, Cagayan (map data from OpenStreetMap contributors)
+
+Buntun Bridge was chosen for four reasons. It is the main crossing between Tuguegarao City and the towns west of the river. It has served for more than five decades and was placed under a 15-ton limit in March 2025 {c:baron2025}. No measured frequency of the bridge was found in the published literature. And it is near the university, so that repeated visits are possible.
+
+The device will be placed at the middle of one span, on the sidewalk or the curb side of the deck, at a point that the DPWH office in charge of the bridge allows. {f:placement} shows the placement and the three directions in which the vibration is measured: X along the bridge, Y across the deck and Z up and down. The request for permission is addressed to the DPWH Cagayan Third District Engineering Office in Tuguegarao City. The bench test will be done in the electronics laboratory of the College of Engineering and Architecture of Cagayan State University, Carig Campus.
+
+@figure placement | fig_placement.png | Placement of the device at the middle of a span and the three directions of measurement
+
+@h2 3.3 Research Design
+
+The study uses the developmental research design, also called design and development research. {t:richey2007} describe two major types of such research: product and tool research, and model research. The present study belongs to the first type, because it develops a product and studies how well the product works. Like other research, a developmental study passes through the definition of the problem, the review of literature and the research procedures {c:richey2005}.
+
+The design suits the study because its questions are about a product: how the system can be built, what it measures on the bridge, and how well it performs. The evaluation is quantitative and descriptive. Measured values are summarized by descriptive statistics and are compared with criteria stated in advance. The study does not compare groups or treatments, so it has no hypothesis to test.
+
+{f:phases} shows the six phases of the work. In the analysis phase, the problem and the literature are studied and the requirements of the system are set. In the design phase, the circuit, the circuit board, the enclosure, the program of the device, the mobile application and the AI assistant are designed, and the design is checked by simulation. In the development phase, the prototype and the final board are built and programmed, the application is completed, and the assistant is trained. In the testing phase, the device is tested on the bench and the functions of the application and the assistant are tested. A part that fails a test goes back to the design phase. In the field phase, the system is used on Buntun Bridge. In the evaluation phase, the accuracy, repeatability and cost of the system are computed and the baseline frequencies of the bridge are reported.
+
+@figure phases | fig_phases.png | Phases of the development of the system
+
+@h2 3.4 Materials and Instruments
+
+This section describes the system that is developed: its parts, the computations behind its design, its program, its mobile application and its AI assistant.
+
+@h3 3.4.1 Overview of the System
+
+{f:block} is the block diagram of the system. It follows the signal from the bridge to the phone.
+
+@figure block | fig_block.png | Block diagram of the frequency monitoring system
+
+Traffic makes the bridge deck vibrate. Three MEMS accelerometers on one circuit board sense this motion in three directions each, which gives nine signals. Each signal passes through a low-pass filter and enters an analog-to-digital converter, which turns it into numbers. The microcontroller reads the three converters and then does six things in turn. It filters the numbers again, it keeps one reading out of every 39, it cuts the record into windows of 60 seconds, it computes the spectrum of each window with the Fast Fourier Transform, it finds the highest peak between 0.5 Hz and 20 Hz, and after ten windows it takes the median of the ten peaks as the frequency of the session. The record is saved in the memory of the device.
+
+The device also makes its own Wi-Fi network, and the phone of the user joins this network. Through it the mobile application starts a session and receives the result of every window. The application shows the result on a 3D model of the bridge, keeps the records, compares a new reading with the baseline, and assists the user through the AI assistant. A power bank supplies the device through its USB-C port. No internet connection is needed during a measurement.
+
+Three accelerometers are used instead of one for two reasons. If one sensor fails or is noisy, the two others still agree, and the middle value of the three is not affected. The agreement among the three is also a check, at every session, that the device is working properly.
+
+@h3 3.4.2 Main Components
+
+{tb:components} lists the main parts of the system and what each one does. The parts were chosen for low cost, for availability, and because their data sheets give the values that the design computations need.
+
+Each main part also has a property that the measurement needs. The ADXL335 gives an analog voltage for each direction, so its signal can be filtered before it is converted. The ADS131M04 reads its channels at the same instant and in steps fine enough to add almost nothing to the noise of the sensor. The ESP32-S3 joins two processor cores, Wi-Fi for the link to the phone and USB for loading the program in one module.
+
+@table components | Main components of the system
+@keep
+@cols 1.75,2.25,2.05
+@size 10.5
+@align l,l,l
+Component | Function in the system | Main data
+ADXL335 accelerometer, 3 pieces | Senses acceleration along X, Y and Z and gives one voltage for each direction | Range of at least 3 g each way; 300 mV per g at a 3 V supply; noise of 150 micro-g per root hertz on X and Y and 300 on Z {c:adxl335}
+ADS131M04 analog-to-digital converter, 3 pieces | Turns the three voltages of one accelerometer into numbers at the same instant | 24-bit; four channels sampled together; full scale of 1.2 V each way {c:ads131m04}
+ESP32-S3-WROOM-1-N16R8 microcontroller module | Runs the program: reads the converters, filters, computes the spectra, stores the records and serves the phone | Two processor cores at 240 MHz; 16 MB of flash memory; 8 MB of added memory; 2.4 GHz Wi-Fi {c:esp32s3}
+Two 3.3 V regulators | One for the microcontroller, one for the sensors and converters, to keep digital noise out of them | Fed by the 5 V of the USB-C port
+USB-C port with fuse and protection parts | Brings in the 5 V supply; also used to load the program into the microcontroller | No separate programming adapter is needed
+Three status lights and two push buttons | Show power, running converters and flowing readings; restart the device or set it to load a program | One light is lit by the supply; two are driven by the program
+Circuit board | Carries and connects all the parts | 79.5 mm by 50.5 mm; four copper layers
+Enclosure | Protects the board and shows the X and Y directions | Two 3D-printed parts, three M3 screws; 112.6 × 78.2 × 16.1 mm
+Android phone with the application | Controls the device, shows the 3D view, keeps the records | Android 8.0 or later
+Power bank | Supplies the device in the field | 5 V through a USB-C cable
+@endtable
+
+@h3 3.4.3 Design Computations
+
+Every design value of the device was derived from a requirement of the measurement. The derivations follow, in the order in which the signal passes through the device, and {tb:design} at the end of the section gathers the values.
+
+**Expected frequency of the span.** The relation of {t:cantieni1983} between the fundamental frequency of a highway bridge and its largest span gives a first estimate of what the device must measure:
+
+@eq expected
+f_1 \approx 95.4\,L^{-0.933}
+
+@where where $f_1$ is the estimated fundamental frequency in Hz and $L$ is the length of the largest span in meters. For a span of 73 m, $f_1 \approx 95.4 \times 73^{-0.933} = 1.74$ Hz. The relation came from slab-type and beam-type bridges and has a standard deviation of 0.81 Hz, so the value is only a guide: the first frequency of a span of Buntun Bridge is expected somewhere between about 1 Hz and 2.6 Hz, which is one standard deviation below and above the estimate.
+
+**Frequency band.** The highest frequency of interest is set at 20 Hz, the upper limit of the range in which the natural frequencies of highway bridges were found by {t:cantieni1983}. The lowest frequency that is searched is 0.5 Hz. This is below the lowest fundamental frequency in the same report, 1.23 Hz, and it keeps the slow drift of the sensor out of the search.
+
+**Sampling rate.** By the sampling theorem, a signal must be sampled at more than twice its highest frequency for that frequency to be recorded correctly {c:shannon1949}:
+
+@eq nyquist
+f_s > 2\,f_{\text{max}}
+
+@where where $f_s$ is the sampling rate in readings per second and $f_{\text{max}}$ is the highest frequency of interest. With $f_{\text{max}} = 20$ Hz, the least rate is 40 readings per second. A rate near 100 readings per second was chosen, which is 2.5 times this minimum. The margin leaves room between 20 Hz and half of the sampling rate for the filters to work.
+
+The exact rate follows from the way the converter makes its readings. The microcontroller gives each converter a clock signal, and the converter produces one reading for a fixed number of clock cycles. The program then keeps one reading out of every 39. The rate of the stored record is given by Equation {e:rate}.
+
+@eq rate
+f_s = \frac{f_{\text{clk}}}{2 \times R \times D}
+
+@where where $f_{\text{clk}}$ is the clock frequency given to the converter, 8,000,000 Hz; the factor 2 and the oversampling ratio $R = 1024$ are set by the design of the converter {c:ads131m04}; and $D = 39$ is the number of converter readings for every stored reading. The converter therefore gives $8{,}000{,}000 / (2 \times 1024) = 3{,}906.25$ readings per second, and the stored record has $3{,}906.25 / 39 = 100.16$ readings per second. The clock of 8,000,000 Hz was chosen because the microcontroller can make it exactly by dividing its own 80,000,000 Hz clock by 10. The value 1024 is the setting with which the converter starts. The number 39 was chosen because it brings the rate closest to 100. Half of the stored rate, 50.08 Hz, is the Nyquist frequency of the record.
+
+**Filter of the sensor.** Each output of the accelerometer has a resistor of 32,000 ohms inside the chip, and a capacitor is added outside to form a low-pass filter {c:adxl335}. Its cutoff frequency is given by Equation {e:cutoff}.
+
+@eq cutoff
+f_c = \frac{1}{2\pi R_f C_f}
+
+@where where $f_c$ is the cutoff frequency in Hz, $R_f$ is the resistance in ohms and $C_f$ is the capacitance in farads. A capacitor of 0.1 microfarad was chosen, so that $f_c = 1 / (2\pi \times 32{,}000 \times 0.0000001) = 49.7$ Hz. This lets the band of 0 Hz to 20 Hz pass and weakens faster vibrations and electrical noise before they reach the converter. In the circuit, the input of the converter is not an open end. At the clock frequency used here it behaves as a resistance of about 338,000 ohms {c:ads131m04@p. 19}, and it draws a small current through the 32,000 ohms of the sensor. The signal is shared between the two resistances, and the converter receives the part $338{,}000 / (338{,}000 + 32{,}000 + 500) = 0.9123$ of it, where the 500 ohms belong to the circuit that gives the converter its reference level. Seen from the capacitor, the two resistances act side by side as about 29,240 ohms, and Equation {e:cutoff} then gives a cutoff of 54.4 Hz instead of 49.7 Hz. The simulation of the circuit agreed with both values. The factor 0.9123 is included in the scale of the device.
+
+**Digital filter.** A vibration faster than the Nyquist frequency does not vanish from a sampled record; it appears at a false, lower frequency. In a record of 100.16 readings per second, a vibration of 80.16 Hz would appear at $100.16 - 80.16 = 20$ Hz, inside the band of interest. Before it keeps one reading in 39, the program therefore passes the readings through a digital low-pass filter of 352 coefficients. So many coefficients are needed because the readings arrive 3,906.25 times per second, while the filter must turn from passing to blocking between 20 Hz and 80.16 Hz. The number was checked in the filter design program. With 300 coefficients, the same design would reduce a vibration of 80.16 Hz only to about one part in 2,700. With 352 coefficients, it changes the band of 0 Hz to 20 Hz by no more than about 0.02% and reduces everything from 80.16 Hz upward to less than one ten-thousandth of its strength. A false frequency would have to be more than ten thousand times stronger than the vibration of the bridge to be seen in the band.
+
+**Length of the window and frequency resolution.** The spectrum of a record of $N$ readings has lines that are a fixed distance apart, given by Equation {e:resolution}.
+
+@eq resolution
+\Delta f = \frac{f_s}{N} = \frac{1}{T}
+
+@where where $\Delta f$ is the frequency resolution in Hz, $N$ is the number of readings in the window and $T$ is the length of the window in seconds. A window of 60 seconds was chosen, which holds about $60 \times 100.16 = 6{,}010$ readings and gives $\Delta f = 1/60 = 0.0167$ Hz. This is about 1% of the expected frequency of 1.74 Hz, fine enough to see a change of a few percent. One minute is also long enough for several vehicles to cross the span. A session is made of ten windows and lasts 10 minutes.
+
+**Scale of the readings.** The accelerometer gives 300 mV per g when its supply is 3 V, and its output rises in proportion to the supply {c:adxl335}. In the device the sensor is fed from the 3.3 V regulator through a resistor of 100 ohms, which is part of a filter that keeps electrical noise out of the sensor. The sensor draws about 0.00035 ampere {c:adxl335}, so the resistor takes $100 \times 0.00035 = 0.035$ V and the supply at the sensor is $3.3 - 0.035 = 3.265$ V. The sensitivity is therefore $300 \times 3.265 / 3 = 326.5$ mV per g, and after the factor 0.9123 of the sensor filter it is $326.5 \times 0.9123 = 297.9$ mV per g at the converter. The converter covers 1.2 V with 32,768 counts in the 16-bit record that is stored. The scale of the record is given by Equation {e:scale}.
+
+@eq scale
+S = \frac{V_g}{V_{\text{FS}}} \times 2^{15}
+
+@where where $S$ is the scale in counts per g, $V_g$ is the voltage at the converter for 1 g, 0.2979 V, and $V_{\text{FS}}$ is the full-scale voltage of the converter, 1.2 V. Thus $S = (0.2979 / 1.2) \times 32{,}768 = 8{,}134.7$ counts per g, and one count is $1 / 8{,}134.7 = 0.000123$ g, or 0.123 thousandth of g (mg). An acceleration is found from a reading by Equation {e:accel}.
+
+@eq accel
+a = \frac{c - c_0}{S}
+
+@where where $a$ is the acceleration in g, $c$ is the reading in counts and $c_0$ is the reading when the sensor is at rest. Because the sensitivity of the accelerometer varies from piece to piece, the scale of every axis will be checked against gravity before use, as described in Section 3.8.
+
+**Noise of the sensor.** The smallest vibration that the device can see is set by the noise of the accelerometer. The noise in a band is found from the noise density of the data sheet by Equation {e:noise}.
+
+@eq noise
+a_n = d_n \sqrt{B}
+
+@where where $a_n$ is the noise in g, $d_n$ is the noise density in g per root hertz and $B$ is the width of the band in Hz. The data sheet gives a noise density of 150 micro-g per root hertz on X and Y, and 300 on Z, at a supply of 3 V. It also states that the noise voltage does not change with the supply while the sensitivity rises with it, so the noise in g becomes smaller {c:adxl335}. At 3.265 V the noise density on X and Y is therefore $150 \times 3 / 3.265 = 138$ micro-g per root hertz, and in the band of 20 Hz the noise is $138 \times \sqrt{20} = 617$ micro-g, or about 0.62 mg. On Z it is twice this, about 1.23 mg. Vibration weaker than this is hard to see in the raw record, although a steady frequency still stands out in the spectrum because its strength is gathered into one line while the noise is spread over all the lines. Whether the vibration of the bridge under traffic is strong enough will be learned in the pilot visit.
+
+@table design | Design values of the device and how each was obtained
+@cols 2.05,1.55,2.45
+@size 10.5
+@align l,l,l
+Quantity | Value | How it was obtained
+Highest frequency of interest | 20 Hz | Range of the natural frequencies of highway bridges {c:cantieni1983}
+Lowest frequency searched | 0.5 Hz | Below the lowest fundamental frequency in the same report, 1.23 Hz
+Expected first frequency | About 1.7 Hz | Equation {e:expected} for a span of 73 m
+Rate of the converter | 3,906.25 per second | Equation {e:rate} without the factor *D*
+Rate of the stored record | 100.16 per second | Equation {e:rate}; 2.5 times the minimum
+Nyquist frequency | 50.08 Hz | Half of the stored rate
+Supply at the sensor | 3.265 V | 3.3 V less 0.035 V in a resistor
+Cutoff of the sensor filter | 49.7 Hz; 54.4 Hz in the circuit | Equation {e:cutoff}, without and with the resistance of the converter input
+Signal at the converter | 0.9123 of the signal | 338,000 / 370,500 ohms
+Digital filter | Removes 80.16 Hz and above | 100.16 − 20 = 80.16 Hz
+Window | 60 seconds | About 60 × 100.16 = 6,010 readings
+Frequency resolution | 0.0167 Hz | Equation {e:resolution}
+Session | Ten windows | Median of the ten window results
+Scale of the record | 8,134.7 counts per g | Equation {e:scale}
+Noise of the sensor in 0 Hz to 20 Hz | About 0.62 mg on X and Y; 1.23 mg on Z | Equation {e:noise}
+@endtable

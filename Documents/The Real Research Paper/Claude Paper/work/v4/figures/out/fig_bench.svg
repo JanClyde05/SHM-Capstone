@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="432pt" height="151.2pt" viewBox="0 0 432 151.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T03:43:41.909856</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 151.2 
+L 432 151.2 
+L 432 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.92 7.2 
+L 81.36 7.2 
+L 81.36 59.04 
+L 7.92 59.04 
+z
+" clip-path="url(#p0fbb338de1)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 93.6 7.2 
+L 167.04 7.2 
+L 167.04 59.04 
+L 93.6 59.04 
+z
+" clip-path="url(#p0fbb338de1)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 179.28 7.2 
+L 252.72 7.2 
+L 252.72 59.04 
+L 179.28 59.04 
+z
+" clip-path="url(#p0fbb338de1)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 264.96 7.2 
+L 338.4 7.2 
+L 338.4 59.04 
+L 264.96 59.04 
+z
+" clip-path="url(#p0fbb338de1)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 350.64 7.2 
+L 424.08 7.2 
+L 424.08 59.04 
+L 350.64 59.04 
+z
+" clip-path="url(#p0fbb338de1)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 7.92 93.6 
+L 81.36 93.6 
+L 81.36 138.24 
+L 7.92 138.24 
+z
+" clip-path="url(#p0fbb338de1)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 145.44 95.76 
+L 286.56 95.76 
+L 286.56 136.08 
+L 145.44 136.08 
+z
+" clip-path="url(#p0fbb338de1)" style="fill: #e6e6e6; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 387.36 59.04 
+L 387.36 115.92 
+" clip-path="url(#p0fbb338de1)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 81.36 33.12 
+Q 87.48 33.12 92.593769 33.12 
+" clip-path="url(#p0fbb338de1)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 88.993769 31.32 
+L 92.593769 33.12 
+L 88.993769 34.92 
+z
+" clip-path="url(#p0fbb338de1)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 167.04 33.12 
+Q 173.16 33.12 178.273769 33.12 
+" clip-path="url(#p0fbb338de1)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 174.673769 31.32 
+L 178.273769 33.12 
+L 174.673769 34.92 
+z
+" clip-path="url(#p0fbb338de1)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 252.72 33.12 
+Q 258.84 33.12 263.953769 33.12 
+" clip-path="url(#p0fbb338de1)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 260.353769 31.32 
+L 263.953769 33.12 
+L 260.353769 34.92 
+z
+" clip-path="url(#p0fbb338de1)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 338.4 33.12 
+Q 344.52 33.12 349.633769 33.12 
+" clip-path="url(#p0fbb338de1)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 346.033769 31.32 
+L 349.633769 33.12 
+L 346.033769 34.92 
+z
+" clip-path="url(#p0fbb338de1)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 44.64 59.04 
+Q 44.64 76.32 44.64 92.593769 
+" clip-path="url(#p0fbb338de1)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 46.44 88.993769 
+L 44.64 92.593769 
+L 42.84 88.993769 
+z
+" clip-path="url(#p0fbb338de1)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 81.36 115.92 
+Q 113.4 115.92 144.433769 115.92 
+" clip-path="url(#p0fbb338de1)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 140.833769 114.12 
+L 144.433769 115.92 
+L 140.833769 117.72 
+z
+" clip-path="url(#p0fbb338de1)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 387.36 115.92 
+Q 336.96 115.92 287.566231 115.92 
+" clip-path="url(#p0fbb338de1)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 291.166231 117.72 
+L 287.566231 115.92 
+L 291.166231 114.12 
+z
+" clip-path="url(#p0fbb338de1)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(29.299375 22.647422)">Function</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(27.51875 30.647266)">generator</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(21.743125 39.619609)">(sets the test</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(25.743125 48.478828)">frequency)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="130.32" y="35.236875" transform="rotate(-0 130.32 35.236875)">Amplifier</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(192.873125 26.328906)">Loudspeaker</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(198.655625 35.93625)">used as a</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(203.995 44.795469)">shaker</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(283.005625 26.282031)">Monitoring</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(279.22625 35.19)">device (fixed</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(276.111875 44.049219)">on the shaker)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(362.234375 27.077031)">Phone: shows</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(362.903125 35.93625)">the measured</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(369.795 44.049219)">frequency</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(21.965 109.180156)">Oscilloscope</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(21.524375 117.99)">(confirms the</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(18.185 126.849219)">test frequency)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(171.75875 113.607266)">Compare the two values:</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(193.10375 122.353359)">percent error</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.2px; font-family: 'Arial'" transform="translate(98.192813 100.831852)">reference</text>
+    <text style="font-size: 7.2px; font-family: 'Arial'" transform="translate(97.5915 108.089648)">frequency</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7.2px; font-family: 'Arial'" transform="translate(349.585875 80.627977)">measured</text>
+    <text style="font-size: 7.2px; font-family: 'Arial'" transform="translate(349.983 87.929648)">frequency</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0fbb338de1">
+   <rect x="0" y="0" width="432" height="151.2"/>
+  </clipPath>
+ </defs>
+</svg>

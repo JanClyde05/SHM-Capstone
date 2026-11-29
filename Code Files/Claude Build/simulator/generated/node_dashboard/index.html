@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <meta name="color-scheme" content="dark">
+  <title>Structural Frequency Monitor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#live" aria-label="Structural Frequency Monitor home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <path d="M5 29h30M8 29V14l12-7 12 7v15M13 29V18h14v11M17 18v11m6-11v11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4 21h7l3-5 4 10 4-8 3 3h11" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong>STRUCTURAL FREQUENCY</strong>
+          <small>BUNTUN BRIDGE · LOCAL NODE</small>
+        </span>
+      </a>
+
+      <div class="topbar-right">
+        <span id="nodeStatus" class="connection-pill is-offline" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="nodeStatusText">NODE DISCONNECTED</span>
+        </span>
+        <span class="header-divider" aria-hidden="true"></span>
+        <span class="revision-label">FIRMWARE <b id="firmwareVersion">—</b></span>
+      </div>
+    </header>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-button is-active" type="button" data-view="live" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2.2-6 4.6 12 2.2-6H21"/></svg>
+        <span>LIVE</span>
+      </button>
+      <button class="nav-button" type="button" data-view="sessions">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4m8-4v4M4 10h16M8 14h3m2 0h3"/></svg>
+        <span>SESSION</span>
+      </button>
+      <button class="nav-button" type="button" data-view="data">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V5m0 14h15M8 16l3-4 3 2 5-7"/></svg>
+        <span>RECORDS</span>
+      </button>
+      <button class="nav-button" type="button" data-view="baseline">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h16M6 15V9m4 6V5m4 10v-4m4 4V7"/></svg>
+        <span>BASELINE</span>
+      </button>
+    </nav>
+
+    <main class="main-content">
+      <p id="nodeMessage" class="inline-message node-message" role="status" aria-live="polite">Connect to the node to view readiness.</p>
+      <p id="countdownStatus" class="inline-message" role="timer" aria-live="polite"></p>
+      <section id="view-live" class="view is-visible" aria-labelledby="liveTitle">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">MONITORING NODE <span class="eyebrow-separator">/</span> LIVE VIEW</p>
+            <h1 id="liveTitle">Frequency overview</h1>
+            <p class="page-description">Independent X/Y/Z measurements from three sensors at one station.</p>
+          </div>
+          <div class="heading-meta">
+            <span class="meta-label">ACQUISITION</span>
+            <strong id="acquisitionState" class="mono">AWAITING DATA</strong>
+          </div>
+        </div>
+
+        <div class="live-grid">
+          <section class="panel frequency-panel" aria-labelledby="frequencyTitle">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">MEASURED RESPONSE</p>
+                <h2 id="frequencyTitle">Selected sensor frequency</h2>
+              </div>
+              <select id="sensorSelect" aria-label="Select sensor"><option value="0">SENSOR 01</option><option value="1">SENSOR 02</option><option value="2">SENSOR 03</option></select>
+            </div>
+            <div class="axis-readouts" aria-live="polite">
+              <div class="axis-readout">
+                <span class="axis-name">AXIS X</span>
+                <strong id="freqX" class="axis-value">—<small> Hz</small></strong>
+                <span id="snrX" class="axis-detail">SNR — dB</span>
+              </div>
+              <div class="axis-readout">
+                <span class="axis-name">AXIS Y</span>
+                <strong id="freqY" class="axis-value">—<small> Hz</small></strong>
+                <span id="snrY" class="axis-detail">SNR — dB</span>
+              </div>
+              <div class="axis-readout">
+                <span class="axis-name">AXIS Z</span>
+                <strong id="freqZ" class="axis-value">—<small> Hz</small></strong>
+                <span id="snrZ" class="axis-detail">SNR — dB</span>
+              </div>
+            </div>
+            <p class="panel-footnote"><span id="frequencyQuality">NO VALID PEAK</span> · Latest completed analysis window. Axis orientation follows the recorded mounting note.</p>
+          </section>
+
+          <section class="panel acquisition-panel" aria-labelledby="acquisitionTitle">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">SENSOR INPUT</p>
+                <h2 id="acquisitionTitle">Acquisition status</h2>
+              </div>
+              <span class="icon-frame" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M6.3 6.3l2.1 2.1m7.2 7.2 2.1 2.1m0-11.4-2.1 2.1m-7.2 7.2-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg>
+              </span>
+            </div>
+            <div class="sensor-list">
+              <div class="sensor-row"><span class="sensor-name"><i class="sensor-indicator" id="sensorDot1"></i>SENSOR 01</span><span class="sensor-value" id="sensorRate1">— Hz</span></div><div id="sensorXyz1" class="raw-values mono">X — · Y — · Z — g</div>
+              <div class="sensor-row"><span class="sensor-name"><i class="sensor-indicator" id="sensorDot2"></i>SENSOR 02</span><span class="sensor-value" id="sensorRate2">— Hz</span></div><div id="sensorXyz2" class="raw-values mono">X — · Y — · Z — g</div>
+              <div class="sensor-row"><span class="sensor-name"><i class="sensor-indicator" id="sensorDot3"></i>SENSOR 03</span><span class="sensor-value" id="sensorRate3">— Hz</span></div><div id="sensorXyz3" class="raw-values mono">X — · Y — · Z — g</div>
+            </div>
+            <div class="acquisition-summary">
+              <span class="meta-label">MEASURED SAMPLE RATE</span>
+              <strong id="sampleRateSummary" class="mono">— Hz</strong>
+            </div>
+          </section>
+
+          <section class="panel spectrum-panel" aria-labelledby="windowTitle">
+            <div class="panel-heading"><div><p class="eyebrow">INDEPENDENT CHANNELS</p><h2 id="windowTitle">Latest window results</h2></div><span id="windowProgress" class="micro-badge">WAITING</span></div>
+            <div class="baseline-table-wrap"><table><thead><tr><th>SENSOR</th><th>AXIS</th><th>FREQUENCY</th><th>PEAK CHECK</th></tr></thead><tbody id="channelResults"><tr><td colspan="4" class="empty-cell">WAITING FOR A COMPLETED WINDOW</td></tr></tbody></table></div>
+            <p class="panel-footnote">Windows use measured per-sensor sample timing. Detailed QC is retained in the exported records.</p>
+          </section>
+
+          <section class="panel live-baseline-panel" aria-labelledby="liveBaselineTitle">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">REFERENCE RANGE</p>
+                <h2 id="liveBaselineTitle">Baseline status</h2>
+              </div>
+            </div>
+            <div class="baseline-axis-list">
+              <div class="baseline-axis-row"><span>AXIS X</span><span id="baselineStateX" class="baseline-state">NO BASELINE YET</span></div>
+              <div class="baseline-axis-row"><span>AXIS Y</span><span id="baselineStateY" class="baseline-state">NO BASELINE YET</span></div>
+              <div class="baseline-axis-row"><span>AXIS Z</span><span id="baselineStateZ" class="baseline-state">NO BASELINE YET</span></div>
+            </div>
+            <p class="panel-footnote">The selected sensor reference is internal to this node and site.</p>
+            <button class="text-button" type="button" data-view-link="baseline">VIEW BASELINE DETAILS <span aria-hidden="true">→</span></button>
+          </section>
+
+          <section class="panel current-session-panel" aria-labelledby="currentSessionTitle">
+            <div class="session-summary-copy">
+              <p class="eyebrow">FIELD RECORD</p>
+              <h2 id="currentSessionTitle">Current session</h2>
+              <p id="currentSessionText" class="muted-copy">No session is active.</p>
+            </div>
+            <div class="session-summary-meta">
+              <span class="meta-label">TRAFFIC LEVEL</span>
+              <strong id="currentTrafficLevel" class="mono">—</strong>
+            </div>
+            <button class="button button-secondary" type="button" data-view-link="sessions">OPEN SESSION</button>
+          </section>
+        </div>
+      </section>
+
+      <section id="view-sessions" class="view" aria-labelledby="sessionPageTitle" hidden>
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">FIELD RECORD</p>
+            <h1 id="sessionPageTitle">Session setup</h1>
+            <p class="page-description">Each complete collection session lasts 600 seconds. Tally vehicles concurrently and submit the total after capture.</p>
+          </div>
+          <span id="sessionPageState" class="micro-badge">NODE DISCONNECTED</span>
+        </div>
+        <form id="sessionForm" class="panel session-form">
+          <div class="form-intro">
+            <p class="eyebrow">NEW MEASUREMENT</p>
+            <h2>Session details</h2>
+            <p class="muted-copy">Keep the sensor in the same position and orientation for the campaign.</p>
+          </div>
+          <div class="form-grid">
+            <label class="form-field"><span>COLLECTION MODE</span><select name="mode" required><option value="pilot">PILOT</option><option value="formal">FORMAL</option></select></label>
+            <label class="form-field"><span>STATION ID</span><input name="station_id" maxlength="64" placeholder="Enter the predeclared station ID" required></label>
+            <label class="form-field form-field-wide"><span>AXIS ORIENTATION / MOUNTING NOTE</span><input name="orientation" maxlength="128" placeholder="Document X, Y and Z orientation" required></label>
+            <label class="form-field">
+              <span>OPERATOR</span>
+              <input name="operator" maxlength="64" type="text" autocomplete="name" placeholder="Enter operator name" required>
+            </label>
+            <label class="form-field form-field-wide">
+              <span>WEATHER / EVENT NOTES</span>
+              <textarea name="notes" maxlength="256" rows="3" placeholder="Enter weather or notable events"></textarea>
+            </label>
+          </div>
+          <div class="form-actions">
+            <p class="form-note">Browser time is stored as an epoch mapping. A manually stopped session is incomplete and excluded from formal baselines.</p>
+            <div class="button-row">
+              <button id="precheckButton" class="button button-secondary" type="button" disabled>RUN PRECHECK</button>
+              <button id="startSessionButton" class="button button-primary" type="submit" disabled>START SESSION</button>
+              <button id="stopSessionButton" class="button button-outline" type="button" disabled>ABORT CAPTURE</button>
+            </div>
+          </div>
+          <p id="sessionMessage" class="inline-message" role="status" aria-live="polite"></p>
+        </form>
+        <form id="countForm" class="panel session-form secondary-panel">
+          <div class="form-intro"><p class="eyebrow">CONCURRENT TRAFFIC TALLY</p><h2>Complete the field record</h2><p class="muted-copy">Use the total vehicle count observed during this session's 600 seconds. The node classifies the count using frozen cutoffs. After a reboot, find a COUNT PENDING record in Records, enter its session ID here, and submit the tally from your field sheet.</p></div>
+          <div class="form-grid"><label class="form-field"><span>SESSION ID</span><input id="countSessionId" name="session_id" maxlength="64" placeholder="Session awaiting count" required></label><label class="form-field"><span>VEHICLES IN 600 SECONDS</span><input name="vehicle_count" type="number" min="0" max="1000000" step="1" placeholder="Enter observed vehicle count" required></label></div>
+          <div class="form-actions"><p class="form-note">A pending record is retained until its traffic count is submitted.</p><button id="countButton" class="button button-primary" type="submit" disabled>SAVE VEHICLE COUNT</button></div><p id="countMessage" class="inline-message" role="status"></p>
+        </form>
+        <form id="freezeForm" class="panel session-form secondary-panel">
+          <div class="form-intro"><p class="eyebrow">PILOT DECISIONS</p><h2>Freeze campaign settings</h2><p id="configStatus" class="muted-copy">Configuration unavailable.</p><p class="muted-copy">Set the station ID and axis orientation above, then freeze. Formal sessions must use the same station and orientation.</p></div>
+          <div class="form-grid">
+            <label class="form-field"><span>LOWER COUNT CUTOFF c1</span><input name="cutoff1" type="number" min="0" step="1" placeholder="Pilot lower tertile" required></label>
+            <label class="form-field"><span>UPPER COUNT CUTOFF c2</span><input name="cutoff2" type="number" min="1" step="1" placeholder="Pilot upper tertile" required></label>
+            <label class="form-field"><span>BAND LOWER BOUND / Hz</span><input name="band_lo" type="number" min="0.01" max="49" step="0.01" placeholder="Pilot-selected lower bound" required></label>
+            <label class="form-field"><span>BAND UPPER BOUND / Hz</span><input name="band_hi" type="number" min="0.02" max="49" step="0.01" placeholder="Pilot-selected upper bound" required></label>
+            <label class="form-field"><span>TIMING TOLERANCE / microseconds</span><input name="timing_tolerance_us" type="number" min="50" max="2000" step="1" placeholder="Pilot-selected timing tolerance" required></label>
+            <label class="form-field"><span>TYPE FREEZE TO CONFIRM</span><input name="confirm" pattern="FREEZE" maxlength="6" placeholder="FREEZE" required></label>
+          </div><div class="form-actions"><p class="form-note">Freeze only after the pilot supports the frequency band, timing QC and distinct traffic groups. Formal capture requires frozen settings.</p><button id="freezeButton" class="button button-secondary" type="submit" disabled>FREEZE SETTINGS</button></div><p id="freezeMessage" class="inline-message" role="status"></p>
+        </form>
+      </section>
+
+      <section id="view-data" class="view" aria-labelledby="recordsTitle" hidden>
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">RETAINED MEASUREMENTS</p>
+            <h1 id="recordsTitle">Session records</h1>
+            <p class="page-description">Download the raw record and summary for offline analysis.</p>
+          </div>
+          <span id="recordCount" class="micro-badge">0 RECORDS</span>
+        </div>
+        <section class="panel records-panel" aria-label="Saved session records">
+          <div class="records-header"><span>SESSION</span><span>MODE / LEVEL</span><span>STATE</span><span>DURATION</span><span>FILES</span></div>
+          <div id="recordsList" class="records-list">
+            <p class="empty-state">No saved sessions are available.</p>
+          </div>
+        </section>
+      </section>
+
+      <section id="view-baseline" class="view" aria-labelledby="baselineTitle" hidden>
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">INTERNAL REFERENCE</p>
+            <h1 id="baselineTitle">Baseline summary</h1>
+            <p class="page-description">Session-frequency statistics for the selected sensor, by axis and traffic level.</p>
+          </div>
+          <div class="heading-meta"><select id="baselineSensorSelect" aria-label="Select baseline sensor"><option value="0">SENSOR 01</option><option value="1">SENSOR 02</option><option value="2">SENSOR 03</option></select><span class="micro-badge">MINIMUM 5 ACCEPTED SESSIONS / LEVEL</span></div>
+        </div>
+        <section class="panel baseline-table-panel" aria-label="Baseline values">
+          <div class="baseline-table-wrap">
+            <table>
+              <thead><tr><th>AXIS</th><th>TRAFFIC LEVEL</th><th>SESSIONS</th><th>MEAN</th><th>SD</th><th>CV</th><th>STATE</th></tr></thead>
+              <tbody id="baselineRows"><tr><td colspan="7" class="empty-cell">NO BASELINE YET</td></tr></tbody>
+            </table>
+          </div>
+          <p class="panel-footnote">Mean ± standard deviation is descriptive. The configurable review band is shown after settings are frozen.</p>
+        </section>
+      </section>
+
+      <footer class="page-footer">
+        <span>FREQUENCY MONITORING ONLY</span>
+        <span>INTERNAL BASELINE · SINGLE SITE</span>
+        <span id="footerHardwareRevision">HARDWARE REVISION —</span>
+      </footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>
+  // Added by tools/build_simulator_assets.py. The page below is the node's own dashboard, unchanged.
+  // On the PC its requests go to the simulated node kept by the page that frames it.
+  (function () {
+    var node = null;
+    try { node = window.parent.shmSimulatedNode || null; } catch (error) { node = null; }
+    if (!node) { document.title = "Dashboard copy: open it through simulator/index.html"; return; }
+    window.fetch = function (url, options) { return node.fetch(String(url), options || {}); };
+    document.addEventListener("click", function (event) {
+      var link = event.target.closest && event.target.closest("a[href*='/api/sessions/']");
+      if (!link) return;
+      event.preventDefault();
+      node.download(link.getAttribute("href"));
+    }, true);
+  })();
+</script>
+  <script src="app.js" defer></script>
+</body>
+</html>

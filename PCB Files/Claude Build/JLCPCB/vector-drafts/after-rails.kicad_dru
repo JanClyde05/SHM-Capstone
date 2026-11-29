@@ -1,0 +1,10 @@
+(version 1)
+
+# JLCPCB limits are far below this board's own rules (0.15 mm clearance, 0.2 mm tracks, 0.6 / 0.3 mm vias):
+# reported for 4-layer boards on jlcpcb.com/capabilities/pcb-capabilities: 0.09 mm track and space,
+# 0.15 mm via hole. The net classes in the project file carry the working values. Only the exception is here.
+
+# The receptacle's two plastic locating posts sit 0.18 mm from the ground pads in every footprint for this part.
+(rule "USB-C locating holes"
+	(condition "A.memberOfFootprint('J1') || B.memberOfFootprint('J1')")
+	(constraint hole_clearance (min 0.15mm)))

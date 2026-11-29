@@ -1,0 +1,25 @@
+* S1/S2 one ADXL335 axis into one ADS131M04 channel (schematic rev C)
+* drive = supply
+VA va 0 DC 3.3 AC 1
+* sensor supply filter R11 + C11 || C12
+R11 va vs 100.0
+C11 vs 0 1.1u
+* the sensor: zero-g level = VS/2 (ratiometric), acceleration signal V1 on top of it
+E1 half 0 vs 0 0.5
+V1 src half DC 0 AC 0
+* internal output resistor and the external band-limit capacitor
+RFILT src p 32000.0
+CX p 0 1e-07
+* ADS131M04 differential input impedance between AINxP (p) and AINxN (n)
+RIN p n 337920.0
+* mid-supply reference R12 / R13 / C16
+R12 va n 1000.0
+R13 n 0 1000.0
+C16 n 0 4.7e-06
+
+* --- added so that ngspice runs this file by itself, from inside this folder:  ngspice -b s2_run.cir
+.control
+ac dec 100 0.01 1e5
+wrdata s2_data.txt mag(v(p)-v(n))
+.endc
+.end

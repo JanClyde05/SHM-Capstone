@@ -1,0 +1,158 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-27T21:20:38",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/c939c1eb-4fc4-422f-b1e9-cfc5cca27d78",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the footprint library 'SHM_Opus'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [USB_C_Receptacle_USB2.0_14P]",
+                            "pos": {
+                                "x": 0.3302,
+                                "y": 1.7018
+                            },
+                            "uuid": "2bb9746a-0780-4e4e-8e59-f688ccd55279"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'SHM_Opus'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [ADXL335]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 0.6858
+                            },
+                            "uuid": "c8bac416-efd4-4b98-bf89-e958b359aa99"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'SHM_Opus'",
+                    "items": [
+                        {
+                            "description": "Symbol U5 [ADS131M04xPW]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 0.7366
+                            },
+                            "uuid": "9db5f389-b186-495b-bbfe-f082fc659d16"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'SHM_Opus'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [ADXL335]",
+                            "pos": {
+                                "x": 1.778,
+                                "y": 0.6858
+                            },
+                            "uuid": "c13f19fe-480d-4126-ae39-824f6da9654b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'SHM_Opus'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [ESP32-S3-WROOM-1]",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 1.8796
+                            },
+                            "uuid": "279a6607-a61f-483e-b3bd-c89c2e76dbc1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'SHM_Opus'",
+                    "items": [
+                        {
+                            "description": "Symbol U6 [ADS131M04xPW]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 0.7366
+                            },
+                            "uuid": "3c7062e9-cedf-40d5-ba29-32dd05154aa4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'SHM_Opus'",
+                    "items": [
+                        {
+                            "description": "Symbol U4 [ADXL335]",
+                            "pos": {
+                                "x": 3.0734,
+                                "y": 0.6858
+                            },
+                            "uuid": "081a4fe0-e1c4-4a8b-b57f-a2d63d6ed61d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'SHM_Opus'",
+                    "items": [
+                        {
+                            "description": "Symbol U7 [ADS131M04xPW]",
+                            "pos": {
+                                "x": 3.683,
+                                "y": 0.7366
+                            },
+                            "uuid": "c3f0d7fe-8ce0-471f-868c-bc43ddf1c460"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                }
+            ]
+        }
+    ],
+    "source": "Claude Opus Build-6.kicad_sch"
+}

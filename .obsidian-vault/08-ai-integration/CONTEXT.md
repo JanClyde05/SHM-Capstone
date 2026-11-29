@@ -121,7 +121,13 @@ This vault follows Ponytail's minimalism rules to reduce token consumption:
 | 06 Documents | ~600 | File index |
 | 07 Graphs | ~2,000 | 6 Mermaid diagrams |
 | 08 AI Integration | ~1,200 | This file |
-| **Total vault** | **~10,200** | Full load (avoid) |
+| 09 Claude Build Overview | ~1,100 | State, decisions, load rules |
+| 10 Claude Build Hardware | ~1,400 | Boards, pins, axes, enclosure |
+| 11 Claude Build Firmware | ~1,400 | Pipeline, builds, commands, simulator |
+| 12 Claude Build App + AI | ~1,000 | App, AI ideas, data sets |
+| 13 Claude Build Documents | ~950 | Paper, letters, logs |
+| 14 Claude Build Graphs | ~1,550 | 6 Mermaid diagrams |
+| **Total vault** | **~17,600** | Full load (avoid) |
 
 ### Recommended Query Patterns
 
@@ -142,7 +148,7 @@ This vault follows Ponytail's minimalism rules to reduce token consumption:
 
 ```mermaid
 graph LR
-    VAULT["Obsidian Vault<br/>8 ICM Stages"] --> PLUGIN["AI Plugin<br/>(Copilot/Vault Assistant)"]
+    VAULT["Obsidian Vault<br/>14 ICM Stages"] --> PLUGIN["AI Plugin<br/>(Copilot/Vault Assistant)"]
     PLUGIN --> OR["OpenRouter<br/>Cloud Gateway"]
     PLUGIN --> OM["Omniroute<br/>Local Gateway"]
     OR --> CLAUDE["Claude"] & GPT["GPT"] & DS["DeepSeek"] & GEM["Gemini"]

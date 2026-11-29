@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Proto_Etch")(type "KiCad")(uri "${KIPRJMOD}/Proto_Etch.pretty")(options "")(descr "Pads and holes sized for a board etched and drilled by hand"))
+)

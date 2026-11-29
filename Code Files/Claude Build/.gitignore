@@ -1,0 +1,4 @@
+# Compiler output of the firmware builds: made again by tools/build_firmware.ps1 (about 210 MB)
+build/
+# Kotlin's working folder of the Android build
+android_app/.kotlin/

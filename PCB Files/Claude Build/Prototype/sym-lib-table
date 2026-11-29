@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Proto_Modules")(type "KiCad")(uri "${KIPRJMOD}/Proto_Modules.kicad_sym")(options "")(descr "Modules of the hand-etched prototype: ESP32-S3 SuperMini and GY-61"))
+)

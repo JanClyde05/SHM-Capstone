@@ -1,0 +1,4 @@
+[8752:28376:1129/082347.354:ERROR:chrome\browser\task_manager\providers\fallback_task_provider.cc:126] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/40528867.
+[8752:28376:1129/082348.290:ERROR:components\edge_auth\edge_auth_errors.cc:561] EDGE_IDENTITY: Image Fetch FAILED: Error: Primary Error: kAccountImageFetchFailure, Secondary Error: kUnspecified, Platform error: 0, Error string: [empty]
+
+137894 bytes written to file D:\Antigravity\Projects\SHM-Capstone\work\prototype-p3\laser_copper_top_view_40ppmm.png

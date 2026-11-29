@@ -1,0 +1,158 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T00:05:29",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/c939c1eb-4fc4-422f-b1e9-cfc5cca27d78",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the footprint library 'SHM_Claude'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [USB_C_Receptacle_USB2.0_14P]",
+                            "pos": {
+                                "x": 0.3302,
+                                "y": 1.7018
+                            },
+                            "uuid": "3296fc4a-04b7-491d-b60c-17401b403f95"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'SHM_Claude'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [ADXL335]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 0.6858
+                            },
+                            "uuid": "394f5413-a752-4030-bdb0-660378a51597"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'SHM_Claude'",
+                    "items": [
+                        {
+                            "description": "Symbol U5 [ADS131M04xPW]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 0.7366
+                            },
+                            "uuid": "e2daef8c-9b68-4e8b-a17d-074ea462784e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'SHM_Claude'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [ADXL335]",
+                            "pos": {
+                                "x": 1.778,
+                                "y": 0.6858
+                            },
+                            "uuid": "964c774b-bb00-4a58-ae5e-0dd3102721d1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'SHM_Claude'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [ESP32-S3-WROOM-1]",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 1.8796
+                            },
+                            "uuid": "d6cb3caf-7f0f-430d-a340-274f7e666cfd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'SHM_Claude'",
+                    "items": [
+                        {
+                            "description": "Symbol U6 [ADS131M04xPW]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 0.7366
+                            },
+                            "uuid": "1e01a972-4470-4369-b95e-ca705154d3ec"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'SHM_Claude'",
+                    "items": [
+                        {
+                            "description": "Symbol U4 [ADXL335]",
+                            "pos": {
+                                "x": 3.0734,
+                                "y": 0.6858
+                            },
+                            "uuid": "450b90b9-8a75-4266-a078-8a4547c0819e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'SHM_Claude'",
+                    "items": [
+                        {
+                            "description": "Symbol U7 [ADS131M04xPW]",
+                            "pos": {
+                                "x": 3.683,
+                                "y": 0.7366
+                            },
+                            "uuid": "aa403ead-71f2-4559-9fc7-a3bee7ae09b9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                }
+            ]
+        }
+    ],
+    "source": "Claude Build JLCPCB-1.kicad_sch"
+}

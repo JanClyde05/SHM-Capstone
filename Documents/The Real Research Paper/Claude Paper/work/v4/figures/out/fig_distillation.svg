@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="432pt" height="201.6pt" viewBox="0 0 432 201.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T03:47:43.470832</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 201.6 
+L 432 201.6 
+L 432 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 3.6 4.32 
+L 94.32 4.32 
+L 94.32 47.52 
+L 3.6 47.52 
+z
+" clip-path="url(#p5b3f193b5f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 114.48 4.32 
+L 205.2 4.32 
+L 205.2 47.52 
+L 114.48 47.52 
+z
+" clip-path="url(#p5b3f193b5f)" style="fill: #e6e6e6; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 225.36 4.32 
+L 316.08 4.32 
+L 316.08 47.52 
+L 225.36 47.52 
+z
+" clip-path="url(#p5b3f193b5f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 336.24 4.32 
+L 426.96 4.32 
+L 426.96 47.52 
+L 336.24 47.52 
+z
+" clip-path="url(#p5b3f193b5f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 336.24 69.12 
+L 426.96 69.12 
+L 426.96 112.32 
+L 336.24 112.32 
+z
+" clip-path="url(#p5b3f193b5f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 225.36 69.12 
+L 316.08 69.12 
+L 316.08 112.32 
+L 225.36 112.32 
+z
+" clip-path="url(#p5b3f193b5f)" style="fill: #e6e6e6; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 114.48 69.12 
+L 205.2 69.12 
+L 205.2 112.32 
+L 114.48 112.32 
+z
+" clip-path="url(#p5b3f193b5f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 159.84 131.04 
+L 208.8 163.44 
+L 159.84 195.84 
+L 110.88 163.44 
+z
+" clip-path="url(#p5b3f193b5f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 225.36 141.84 
+L 316.08 141.84 
+L 316.08 185.04 
+L 225.36 185.04 
+z
+" clip-path="url(#p5b3f193b5f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 3.6 135.36 
+L 94.32 135.36 
+L 94.32 191.52 
+L 3.6 191.52 
+z
+" clip-path="url(#p5b3f193b5f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 94.32 25.92 
+Q 104.4 25.92 113.473769 25.92 
+" clip-path="url(#p5b3f193b5f)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 109.873769 24.12 
+L 113.473769 25.92 
+L 109.873769 27.72 
+z
+" clip-path="url(#p5b3f193b5f)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 205.2 25.92 
+Q 215.28 25.92 224.353769 25.92 
+" clip-path="url(#p5b3f193b5f)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 220.753769 24.12 
+L 224.353769 25.92 
+L 220.753769 27.72 
+z
+" clip-path="url(#p5b3f193b5f)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 316.08 25.92 
+Q 326.16 25.92 335.233769 25.92 
+" clip-path="url(#p5b3f193b5f)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 331.633769 24.12 
+L 335.233769 25.92 
+L 331.633769 27.72 
+z
+" clip-path="url(#p5b3f193b5f)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 381.6 47.52 
+Q 381.6 58.32 381.6 68.113769 
+" clip-path="url(#p5b3f193b5f)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 383.4 64.513769 
+L 381.6 68.113769 
+L 379.8 64.513769 
+z
+" clip-path="url(#p5b3f193b5f)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 336.24 90.72 
+Q 326.16 90.72 317.086231 90.72 
+" clip-path="url(#p5b3f193b5f)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 320.686231 92.52 
+L 317.086231 90.72 
+L 320.686231 88.92 
+z
+" clip-path="url(#p5b3f193b5f)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 225.36 90.72 
+Q 215.28 90.72 206.206231 90.72 
+" clip-path="url(#p5b3f193b5f)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 209.806231 92.52 
+L 206.206231 90.72 
+L 209.806231 88.92 
+z
+" clip-path="url(#p5b3f193b5f)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 159.84 112.32 
+Q 159.84 121.68 159.84 130.033769 
+" clip-path="url(#p5b3f193b5f)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 161.64 126.433769 
+L 159.84 130.033769 
+L 158.04 126.433769 
+z
+" clip-path="url(#p5b3f193b5f)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 208.8 163.44 
+Q 217.08 163.44 224.353769 163.44 
+" clip-path="url(#p5b3f193b5f)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 220.753769 161.64 
+L 224.353769 163.44 
+L 220.753769 165.24 
+z
+" clip-path="url(#p5b3f193b5f)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 270.72 141.84 
+Q 270.72 127.08 270.72 113.326231 
+" clip-path="url(#p5b3f193b5f)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 268.92 116.926231 
+L 270.72 113.326231 
+L 272.52 116.926231 
+z
+" clip-path="url(#p5b3f193b5f)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 110.88 163.44 
+Q 102.6 163.44 95.326231 163.44 
+" clip-path="url(#p5b3f193b5f)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 98.926231 165.24 
+L 95.326231 163.44 
+L 98.926231 161.64 
+z
+" clip-path="url(#p5b3f193b5f)" style="stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(30.504375 19.177656)">List of app</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(21.614375 28.73625)">commands and</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(26.059375 36.800469)">project notes</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(140.72625 19.923906)">TEACHER</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(122.715 27.94125)">large AI model writes</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(125.3775 36.847344)">example sentences</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(238.255625 19.128906)">Labeled examples</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(245.370625 27.99)">(sentence and</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(246.715625 36.849219)">its command)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(360.925625 19.877031)">Researcher</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(351.810625 27.988125)">checks a sample</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(367.366875 36.800469)">by hand</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(348.25 83.930781)">Split: 80% training,</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(354.4725 93.065625)">10% validation,</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(366.03625 102.385469)">10% test</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(251.83125 84.723906)">STUDENT</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(237.37625 93.53625)">small model learns</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(237.82 101.696094)">from the examples</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(131.60375 88.358516)">Test on phrases</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(129.601875 97.170859)">written by people</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(133.601875 157.397031)">Better than the</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(140.94125 166.25625)">rule-based</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(141.83125 175.164219)">assistant?</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(245.600625 157.397031)">Add or correct</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(252.490625 165.508125)">examples;</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(252.041875 174.320469)">train again</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.6px; font-family: 'Arial'; text-anchor: middle" x="217.08" y="157.475437" transform="rotate(-0 217.08 157.475437)">No</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(22.05375 152.967422)">Put the student</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(18.503125 161.080391)">in the app (works</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(19.464375 169.939609)">offline); the rules</text>
+    <text style="font-size: 8px; font-family: 'Arial'" transform="translate(14.944375 178.798828)">stay as the fallback</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.6px; font-family: 'Arial'; text-anchor: middle" x="102.6" y="157.475437" transform="rotate(-0 102.6 157.475437)">Yes</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5b3f193b5f">
+   <rect x="0" y="0" width="432" height="201.6"/>
+  </clipPath>
+ </defs>
+</svg>

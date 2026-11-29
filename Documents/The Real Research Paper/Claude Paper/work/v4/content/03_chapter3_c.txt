@@ -1,0 +1,143 @@
+@h2 3.5 Population and Sample
+
+The study has no human respondents as its subjects. Its units of measurement are sessions of 10 minutes, each made of ten windows. {tb:sessions} gives the number of tests and sessions.
+
+@table sessions | Number of tests and measurement sessions
+@cols 1.75,2.45,1.85
+@size 10.5
+@align l,l,l
+Activity | Number | Basis
+Static check of the sensors | Six rest positions, so that each of the nine axes points once up and once down | Gravity, 1 g, is the reference
+Bench test | Five test frequencies (2, 5, 10, 15 and 18 Hz), three sessions each: 15 sessions, 150 windows | The frequencies cover the band; three sessions show whether a result repeats
+Pilot visit to the bridge | At least nine counts of vehicles of 10 minutes each and at least three trial sessions | Not counted as data; used to choose the station, to see the strength of the vibration and to set the traffic limits
+Field measurement | Three traffic groups (light, moderate, heavy), five valid sessions each: 15 sessions, 150 windows, on at least three days | Five sessions is the least number for which the program of the device forms a baseline
+Test of the assistant | At least 150 sentences from at least ten volunteers, five sentences for each command | Written by people, not by the teacher model
+@endtable
+
+The bridge and the station are chosen on purpose, for the reasons given in Section 3.2. The sessions are spread so that the three traffic conditions are covered equally. The limits of the traffic groups will be set from the pilot visit and not guessed beforehand. The vehicles that cross the span in both directions will be counted for at least nine periods of 10 minutes in the morning, at midday and in the late afternoon. The counts will be put in order. The lowest third defines light traffic, the middle third moderate traffic and the highest third heavy traffic, and the two counts that separate the thirds become the fixed limits for all later sessions. Every session is placed in a group by its own count of vehicles. Sessions continue until each group has five valid sessions. Trucks and buses are tallied separately from light vehicles, because heavy vehicles are the ones that can shift the frequency of a span {c:kim2003}.
+
+Fifteen sessions are a small sample, and this is a limit of the study. The number was set by what one researcher can gather with a permit of about six visits. It is enough to describe the scatter of the frequency in each traffic group, but not to follow the effects of temperature and season, which need months of records {c:peeters2001;zhou2019}.
+
+@h2 3.6 Research Instrument
+
+The main instrument of the study is the developed system itself: the monitoring device and the mobile application described in Section 3.4. The following are used with it:
+
+@list
+- A function generator, an amplifier and a loudspeaker used as a small shaker, to produce a vibration of known frequency for the bench test, and an oscilloscope to confirm the frequency of the generator.
+- A field data sheet (Appendix A), on which the date, the time, the station, the direction of the device, the weather, the count of vehicles and any unusual event of each session are written.
+- A bench test data sheet (Appendix B), for the frequency that was set, the frequency that was measured and the computed error of each bench session.
+- The vehicle counter of the application, with a hand tally as a second count.
+- A laptop computer with a spreadsheet program, for the statistics.
+- A list of the prices of the parts (Appendix C), filled in from the receipts, and a written quotation for a commercial vibration measuring instrument, for the comparison of cost.
+
+@h2 3.7 Data Gathering Procedure
+
+The field measurements will follow the steps below.
+
+@list
+- **Permission.** A letter of request, endorsed by the college, is sent to the DPWH office in charge of the bridge (Appendix D). Field work begins only after a written reply is received, and it follows the conditions that the office sets.
+- **Preparation.** The device passes the static check and the bench test of Section 3.8 before it is brought to the bridge. The power bank and the phone are charged, and the data sheets are printed.
+- **Pilot visit.** With the staff of the DPWH, the span and the station are chosen and their position is written down as the number of the span and the distance from the Tuguegarao end. The way of fixing the device is tried. Trial sessions show whether the vibration is strong enough to give a clear peak. The vehicles are counted to set the limits of the traffic groups.
+- **Mounting.** At each visit the device is fixed at the same station, as in {f:placement}: flat on the deck at the middle of the span, with its X arrow along the bridge, its Y arrow across the deck and its Z direction vertical. It is fixed firmly by a removable method that the DPWH approves, because a device that can rock adds a vibration of its own to the record. The directions of the arrows are written on the data sheet.
+- **Pre-check.** The 10-second pre-check of the device is run. If it fails, the cable, the power and the mounting are checked and the pre-check is repeated.
+- **Session.** A session of 10 minutes is recorded. One person watches the device and the phone. A companion counts the vehicles that cross the span. The weather, the time and any unusual event, such as a very heavy truck or traffic that stops on the span, are noted.
+- **Check of the session.** If the device reports ten valid windows, the session is saved and the data sheet is completed. If not, the reason is written down and the session is repeated.
+- **Repetition.** Sessions are repeated at different hours and on at least three days until each traffic group has five valid sessions.
+- **Safekeeping of the data.** After each visit the device is removed from the bridge. On the same day the records are copied from the phone and from the device to the laptop, and a second copy is kept.
+
+The planned trial on the Camalaniugan Bridge will follow the same steps for a few sessions, with its own permit. Its purpose is only to see whether the system also gives a clear peak on a bridge of a different type. Its readings will be kept apart and are not part of the data of this study.
+
+{f:gathering} sums up the whole procedure as a flowchart, in which the circle marked A joins the two columns.
+
+@figure gathering | fig_gathering.png | Flowchart of the data gathering procedure on the bridge
+
+@h2 3.8 Reliability Test
+
+The reliability of the system is established in four ways before and during the field work.
+
+**Static check against gravity.** The device is laid at rest in six positions, so that each axis points once straight up and once straight down. In these two positions an axis feels +1 g and -1 g. Half of the difference between the two readings is therefore the number of counts for 1 g, and their average is the reading at zero. This gives the true scale and zero of each of the nine axes, in place of the nominal 8,134.7 counts per g. An axis whose scale is more than 10% away from the nominal value, which is the tolerance in the data sheet of the accelerometer {c:adxl335}, is treated as faulty.
+
+**Bench test of accuracy.** {f:bench} shows the set-up. The device is fixed on a loudspeaker that serves as a small shaker. A function generator drives the loudspeaker through an amplifier at a set frequency, which is confirmed with an oscilloscope and is the reference value. The strength of the vibration is set so that the peak stands clearly above the noise in the spectrum and stays far below the 3 g range of the sensor. At each of the five test frequencies, three sessions are recorded. The accuracy of a session is its percent error, given by Equation {e:error} in Section 3.9.
+
+@figure bench | fig_bench.png | Set-up of the bench test with a vibration of known frequency
+
+**Repeatability.** In the bench test the vibration is steady, so the ten windows of a session should give nearly the same frequency. The repeatability of a session is the coefficient of variation of its ten window frequencies, given by Equation {e:cv}. In the field, the repeatability is described by the coefficient of variation of the five session frequencies of each traffic group. The agreement of the three accelerometers is checked in every session by the largest difference among their three session frequencies in the same direction.
+
+**Checks in every session.** The pre-check and the rules for a valid window in Section 3.4.5 are applied to every session by the program and cannot be skipped. The station, the direction of the device, the way of fixing it and the settings of the program are kept the same in all sessions.
+
+{tb:criteria} lists what is evaluated, the measure and the criterion for each.
+
+@table criteria | What is evaluated in the system, the measure and the criterion
+@keep
+@cols 1.60,2.50,1.95
+@size 10.5
+@align l,l,l
+What is evaluated | Measure | Criterion
+Accuracy of the frequency (bench) | Percent error of the session frequency against the reference frequency | Not more than 2%
+Repeatability (bench) | Coefficient of variation of the ten window frequencies of a session | Not more than 1%
+Agreement of the three sensors | Largest difference among the three session frequencies in one direction, in percent of their middle value | Not more than 2% on the bench; reported for the field
+Real-time operation | Time from the end of a window to the display of its result on the phone | Within 60 seconds, before the next window ends
+Completeness of the sessions | Number of valid windows out of the windows recorded | Reported; a session needs ten valid windows
+Repeatability (field) | Coefficient of variation of the five sessions of each traffic group | Reported and compared with the literature
+Functions of the application | Checklist: pinning a bridge, building the 3D model, marking the station, running a session, color change, saving, export | Every function works on the test phone
+AI assistant | Percent of the test sentences for which the correct command is named | Adopted only if its score is higher than that of the hand-written rules
+Cost | Total price of the parts of one device, and its ratio to the quoted price of a commercial instrument | Reported
+@endtable
+
+The limit of 2% for accuracy in {tb:criteria} was chosen for two reasons. It is larger than the resolution of the analysis, since 0.0167 Hz is 0.8% of the lowest test frequency of 2 Hz. It is also in line with published low-cost systems, whose errors in natural frequency were 1.02% to 7.76% {c:ribeiro2019} and less than 1.72% {c:hidalgo2024}. The limit of 1% for repeatability on the bench allows the ten results to differ by one line of the spectrum at 2 Hz. For the field, no limit is set, because the frequency of a bridge under traffic varies by itself; the measured scatter will be compared with the 1.7% to 5.5% reported for a steel highway bridge under daily traffic {c:gorski2020}.
+
+@h2 3.9 Statistical Tools
+
+The data are treated with descriptive statistics only. The mean, the median, the standard deviation, the lowest and the highest value are computed in the usual way and their formulas are not shown. Four quantities that are central to the study are defined below. The definitions of accuracy and repeatability follow the international vocabulary of metrology {c:jcgm2012}.
+
+The accuracy of a measured frequency is expressed by its percent error:
+
+@eq error
+E = \frac{\left| f_m - f_r \right|}{f_r} \times 100
+
+@where where $E$ is the percent error, $f_m$ is the frequency measured by the device and $f_r$ is the reference frequency set on the function generator, both in Hz.
+
+The repeatability of a set of frequencies is expressed by the coefficient of variation:
+
+@eq cv
+\text{CV} = \frac{s}{\bar{f}} \times 100
+
+@where where $\text{CV}$ is the coefficient of variation in percent, $s$ is the standard deviation of the frequencies in the set and $\bar{f}$ is their mean.
+
+The baseline of the bridge in one direction is described by the mean and the standard deviation of the session frequencies in that direction. The baseline band is given by Equation {e:band}.
+
+@eq band
+f_L = \bar{f} - 2s \text{ and } f_U = \bar{f} + 2s
+
+@where where $f_L$ and $f_U$ are the lower and the upper limit of the band, $\bar{f}$ is the mean of the baseline session frequencies and $s$ is their standard deviation. When readings scatter in the usual bell-shaped way, about 95 of every 100 fall within two standard deviations of the mean. A later reading outside the band is therefore unusual enough to be looked at by an engineer. It is not proof of damage, because temperature or an unusual load can also move the frequency {c:sohn2007}. Watching for a value that leaves the range of the healthy record is the same idea that {t:peeters2001} applied to the Z24 Bridge with a more detailed model. The comparison of a later state with a baseline of the same structure is the basis of most vibration-based monitoring, and a method that needs no baseline is still a subject of research {c:moravvej2024}.
+
+A later reading is compared with the baseline by its percent change:
+
+@eq change
+P = \frac{f_{\text{new}} - \bar{f}}{\bar{f}} \times 100
+
+@where where $P$ is the percent change, $f_{\text{new}}$ is the later session frequency and $\bar{f}$ is the baseline mean. A negative value means that the frequency has gone down.
+
+{tb:tools} matches the statistical tools with the objectives of the study. The baseline is computed for each direction from all 15 sessions and again for each traffic group of five sessions, so that the effect of traffic on the frequency can be seen. The cost of the device is the sum of the prices of the parts and materials of one unit, taken from the receipts. It is compared with the quoted price of a commercial instrument by dividing the second by the first.
+
+@table tools | Statistical tools used for each objective
+@cols 2.30,1.80,1.95
+@size 10.5
+@align l,l,l
+Objective | Data | Statistical tool
+1. Develop the device and the mobile application with the 3D view and the AI assistant | Checklists of functions; time from the end of a window to its display; number of valid windows; number of test sentences understood by the rules and by the trained assistant | Frequency count and percentage; mean
+2. Establish the baseline frequencies of Buntun Bridge | Session frequencies in three directions under three traffic groups | Mean, standard deviation, lowest and highest value, coefficient of variation, baseline band
+3. Evaluate accuracy, repeatability and cost | Bench frequencies against reference frequencies; window frequencies of each session; prices of the parts | Percent error, coefficient of variation, sum and ratio
+@endtable
+
+@h2 3.10 Ethical Consideration
+
+**Permission and safety.** No measurement will be made on the bridge without the written permission of the DPWH office in charge of it. The measurement is passive. The device applies no load to the bridge, and nothing is drilled, welded, cut or left on the structure. The researcher and the companion will stay on the sidewalk, wear reflective vests, work only in daylight and dry weather, and follow the DPWH personnel. No lane will be closed and no traffic stopped.
+
+**Honest reporting.** The study reports frequencies and their scatter. It is not a structural inspection, and its results will not be presented as a judgment of the condition or the safety of Buntun Bridge. A copy of the data and of the finished paper will be given to the DPWH office. Results from simulation are always marked as simulated and are never presented as measurements. Sessions that are not valid are reported with their reasons.
+
+**Privacy.** The device records only the vibration of the bridge. No plate number, picture or other detail of any person or vehicle is recorded; only the number of vehicles is counted. The assistant listens only while the application is open and after the user has agreed. The speech service of the phone turns the voice into text, and the application keeps no sound recording. The volunteers who write test sentences will be told their purpose, will take part freely and will not be named.
+
+**Use of AI and of the work of others.** The large AI model serves only as the teacher of the assistant, under the terms of its provider (Section 3.4.8), and takes no part in any measurement or computation. The map data are credited to the contributors of OpenStreetMap, and all sources are cited and listed in the references.
+
+@pagebreak

@@ -1,0 +1,83 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-27T16:22:29",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/c939c1eb-4fc4-422f-b1e9-cfc5cca27d78",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'SHM_Opus'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [ADXL335]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 0.6858
+                            },
+                            "uuid": "a5d768df-5687-4fc9-9afe-09668e62203a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'SHM_Opus'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [ADXL335]",
+                            "pos": {
+                                "x": 1.778,
+                                "y": 0.6858
+                            },
+                            "uuid": "0beb4af3-5421-4479-b596-9f92a5ed527c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'SHM_Opus'",
+                    "items": [
+                        {
+                            "description": "Symbol U4 [ADXL335]",
+                            "pos": {
+                                "x": 3.0734,
+                                "y": 0.6858
+                            },
+                            "uuid": "848948c0-ab1e-4755-a2b3-b0a641f0f3d4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "Claude Opus Build-3.kicad_sch"
+}

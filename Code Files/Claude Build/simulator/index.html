@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>SHM node simulator</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/lab.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"></span>
+      <div>
+        <strong>SHM NODE SIMULATOR</strong>
+        <small>Claude Build · firmware <span id="fw"></span> · runs in this browser tab</small>
+      </div>
+    </div>
+    <div class="warn" role="status">SIMULATED · MADE-UP SIGNAL · NOT A MEASUREMENT</div>
+    <div class="clock">
+      <span>node time <b id="clock">0.0 s</b></span>
+      <label>speed
+        <select id="speed">
+          <option value="0">paused</option>
+          <option value="1" selected>1× (real time)</option>
+          <option value="10">10×</option>
+          <option value="60">60× (a session in 10 s)</option>
+          <option value="200">200×</option>
+        </select>
+      </label>
+      <span id="rate" class="dim"></span>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Views">
+    <button type="button" data-tab="lab" class="on">Signal lab</button>
+    <button type="button" data-tab="dashboard">Node dashboard</button>
+    <button type="button" data-tab="span">SPAN app</button>
+    <button type="button" data-tab="filter">Filter test</button>
+    <button type="button" data-tab="circuits">Circuit simulations</button>
+    <button type="button" data-tab="about">About</button>
+  </nav>
+
+  <main>
+    <section id="tab-lab" class="tab on">
+      <div class="lab">
+        <aside class="controls">
+          <h2>The made-up bridge</h2>
+          <p class="note">Three assumed vibration modes, each random vibration through a resonator. They are example numbers, not Buntun Bridge.</p>
+          <table class="modes" id="modes">
+            <thead><tr><th>mode</th><th>Hz</th><th>mg rms</th><th>damping %</th><th>along</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <label class="row">vibration level ×<input id="level" type="number" min="0" max="50" step="0.1" value="1"></label>
+          <h2>Disturbance</h2>
+          <label class="row">steady tone, Hz<input id="toneHz" type="number" min="0" max="1900" step="1" value="110"></label>
+          <label class="row">tone size, mg<input id="toneMg" type="number" min="0" max="200" step="0.5" value="5"></label>
+          <label class="check"><input id="noise" type="checkbox" checked> sensor noise (ADXL335 data sheet)</label>
+          <label class="check"><input id="filterOn" type="checkbox" checked> firmware's anti-alias filter (352 taps)</label>
+          <label class="row">node axis pointing up
+            <select id="up"><option>+Z</option><option>-Z</option><option>+X</option><option>-X</option><option>+Y</option><option>-Y</option></select>
+          </label>
+          <div class="buttons">
+            <button type="button" id="apply" class="primary">Apply</button>
+            <button type="button" id="defaults">Firmware defaults</button>
+          </div>
+
+          <h2>Session</h2>
+          <p class="state"><b id="state">IDLE</b> <span id="elapsed"></span></p>
+          <p class="message" id="message"></p>
+          <div class="buttons">
+            <button type="button" id="precheck">1 · Precheck</button>
+            <button type="button" id="start">2 · Start (pilot)</button>
+            <button type="button" id="stop">Stop</button>
+          </div>
+          <label class="row">vehicle tally<input id="vehicles" type="number" min="0" step="1" value="0"></label>
+          <div class="buttons">
+            <button type="button" id="finalize">3 · Finalize</button>
+            <button type="button" id="whole" class="primary">Run a whole session at 60×</button>
+          </div>
+          <div class="buttons">
+            <button type="button" id="saveSummary">summary.json</button>
+            <button type="button" id="saveWindows">windows.csv</button>
+            <button type="button" id="saveRaw">raw.shmb</button>
+          </div>
+          <button type="button" id="erase" class="quiet">Erase the simulated node's storage</button>
+        </aside>
+
+        <div class="plots">
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Stored samples, last 10 s</h2>
+              <label>sensor <select id="sensor"><option value="0">A (lower lobe)</option><option value="1">B (right wing)</option><option value="2">C (left wing)</option></select></label>
+              <span class="dim">100.16 samples per second, node frame, mean removed</span>
+            </div>
+            <canvas id="scope"></canvas>
+          </div>
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Spectrum of the last minute</h2>
+              <span class="dim">dashed: the modes put in · amber: where the tone would fold to without the filter</span>
+            </div>
+            <canvas id="spectrum"></canvas>
+            <p class="readout" id="rule"></p>
+          </div>
+          <div class="panel two">
+            <div>
+              <h2>Readings</h2>
+              <table class="grid" id="readings"><thead><tr><th>sensor</th><th>X, g</th><th>Y, g</th><th>Z, g</th><th>rate, Hz</th></tr></thead><tbody></tbody></table>
+              <p class="note">In g at the nominal scale with no offset removed, as the node shows them before calibration. The offsets are part of the made-up sensors.</p>
+            </div>
+            <div>
+              <h2>Windows of this session <span class="dim" id="windowsDone"></span></h2>
+              <div class="scroll"><table class="grid small" id="windows"><thead></thead><tbody></tbody></table></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-dashboard" class="tab">
+      <p class="lead">This is the dashboard the node itself serves (copied from the firmware's <code>ui_assets.h</code>). Here its requests go to the simulated node, so every button works. Needs the simulator opened through <code>Start_Simulator.bat</code>.</p>
+      <iframe id="dashboardFrame" title="Node dashboard" data-src="generated/node_dashboard/index.html"></iframe>
+    </section>
+
+    <section id="tab-span" class="tab">
+      <p class="lead">The Android app's pages at a phone's size, talking to the same simulated node. The bridge search uses the app's built-in preview data. Needs the simulator opened through <code>Start_Simulator.bat</code>.</p>
+      <div class="phone"><iframe id="spanFrame" title="SPAN app" data-src="../android_app/app/src/main/assets/www/index.html"></iframe></div>
+    </section>
+
+    <section id="tab-filter" class="tab">
+      <p class="lead">The converters give 3906.25 samples per second and the node keeps one in 39. Anything above 50 Hz that is still there when samples are thrown away comes back as a false low frequency. This test makes the same two minutes of signal twice, once through the firmware's filter and once without it.</p>
+      <div class="buttons"><button type="button" id="runFilter" class="primary">Run the test</button><span id="filterBusy" class="dim"></span></div>
+      <div class="panel"><canvas id="filterChart" class="tall"></canvas></div>
+      <table class="grid" id="filterTable"><thead><tr><th>axis of sensor A</th><th>largest bin, with the filter</th><th>largest bin, without it</th><th>mode put in</th></tr></thead><tbody></tbody></table>
+      <p class="note" id="filterNote"></p>
+    </section>
+
+    <section id="tab-circuits" class="tab">
+      <p class="lead">Results of the circuit simulations of the PCB folder (ngspice, schematic revision C). They were run once in KiCad's simulator; this page only draws the stored numbers. How to run them again: <code>PCB Files/Claude Build/docs/08_HOW_TO_RUN_THE_SIMULATIONS.md</code>.</p>
+      <div class="buttons" id="circuitButtons"></div>
+      <div class="panel"><canvas id="circuitChart" class="tall"></canvas></div>
+      <p class="note" id="circuitNote"></p>
+    </section>
+
+    <section id="tab-about" class="tab prose">
+      <h2>What this is</h2>
+      <p>A PC stand-in for the sensor node, so that the method can be watched before any board exists. A made-up vibration signal is produced at the converters' rate, passed through the firmware's own decimation filter and frequency rule, and served through the same web routes as the real node.</p>
+      <h2>What is the same as the firmware</h2>
+      <ul>
+        <li>The 352 filter taps, the rates, the scale and the axis map are read from the firmware's source files (<code>generated/firmware.js</code>).</li>
+        <li>The session: ten-second precheck, five-second countdown, 600 s in ten windows of 60 s, symmetric Hann window, the largest bin from 0.5 to 20 Hz, the median of ten valid windows, the baseline statistics, the summary and window files and their field names.</li>
+        <li>The made-up signal: the same three assumed modes, tone, sensor noise, offsets and scale errors as the firmware's simulated build (<code>sim_frontend.cpp</code>).</li>
+      </ul>
+      <h2>What is different</h2>
+      <ul>
+        <li>It is JavaScript in double precision, not the C++ on the ESP32 in single precision. Agreement here does not test the compiled firmware.</li>
+        <li>No hardware is involved: no converter driver, no interrupt timing, no Wi-Fi, no flash storage. Time is exact by construction.</li>
+        <li>Sessions are kept in this browser's storage; raw files only until the page is reloaded.</li>
+      </ul>
+      <h2>The same thing on a real ESP32-S3</h2>
+      <p>The firmware has a simulated build: in <code>config.h</code> remove the <code>//</code> before <code>#define SHM_SIMULATED_FRONTEND</code> and upload to a bare ESP32-S3-WROOM-1-N16R8 module. It then serves this dashboard from the module's own Wi-Fi, with the same made-up signal. See <code>firmware/README.md</code>.</p>
+      <p class="note" id="facts"></p>
+    </section>
+  </main>
+  <pre id="selftest" hidden></pre>
+
+  <script src="generated/firmware.js"></script>
+  <script src="generated/circuits.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/node.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/lab.js"></script>
+</body>
+</html>

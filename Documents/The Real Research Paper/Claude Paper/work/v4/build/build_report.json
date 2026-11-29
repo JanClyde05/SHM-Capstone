@@ -1,0 +1,258 @@
+{
+ "citations": {
+  "navarro2025": 5,
+  "adarne2024": 2,
+  "oecd2024": 1,
+  "untalan2025": 2,
+  "dswd2025": 2,
+  "flores2025": 2,
+  "cruz2025": 2,
+  "baron2025": 4,
+  "gmaregional2025": 2,
+  "gavina2017": 4,
+  "jica2019": 2,
+  "graybeal2002": 2,
+  "phares2004": 2,
+  "farrar2007": 2,
+  "brownjohn2007": 2,
+  "doebling1998": 3,
+  "brincker2001": 2,
+  "rainieri2014": 2,
+  "komarizadehasl2021": 3,
+  "emadi2025": 3,
+  "alfonso2020": 2,
+  "ribeiro2019": 4,
+  "hidalgo2024": 4,
+  "carden2004": 2,
+  "fan2011": 2,
+  "peeters2001": 4,
+  "kim2003": 3,
+  "sohn2007": 3,
+  "worden2007": 1,
+  "agdas2016": 1,
+  "cawley2018": 1,
+  "seo2016": 1,
+  "rizzo2021": 1,
+  "sofi2022": 1,
+  "deng2023": 1,
+  "azhar2024": 1,
+  "chaudhari2026": 1,
+  "das2016": 1,
+  "an2019": 1,
+  "avci2021": 1,
+  "brownjohn2011": 1,
+  "siriwardane2015": 1,
+  "kim2016truss": 1,
+  "kim2021dataset": 1,
+  "cantieni1983": 5,
+  "karimi2022": 1,
+  "paultre1992": 1,
+  "xia2012": 1,
+  "cross2013": 1,
+  "zhou2019": 2,
+  "wang2022": 1,
+  "chang2014": 1,
+  "cantero2017": 1,
+  "gorski2020": 2,
+  "soyoz2009": 1,
+  "reynders2012": 2,
+  "brincker2015": 1,
+  "ren2004": 1,
+  "chen2017": 1,
+  "hasani2023": 1,
+  "shannon1949": 2,
+  "cooley1965": 1,
+  "harris1978": 2,
+  "welch1967": 1,
+  "wong2004": 1,
+  "celebi2006": 1,
+  "spencer2004": 1,
+  "lynch2006": 1,
+  "lynch2007": 1,
+  "kim2007": 1,
+  "pakzad2008": 1,
+  "rice2010": 1,
+  "jang2010": 1,
+  "noel2017": 1,
+  "abdulkarem2020": 1,
+  "giermann2025": 1,
+  "varanis2018": 1,
+  "sabato2017": 1,
+  "villacorta2021": 1,
+  "eldahr2022": 1,
+  "girolami2018": 1,
+  "bedon2018": 1,
+  "ali2019": 1,
+  "grimmelsman2020": 1,
+  "komarizadehasl2022a": 2,
+  "komarizadehasl2022b": 1,
+  "ozdagli2018": 1,
+  "zhu2018": 1,
+  "hasani2024": 1,
+  "quthb2025": 2,
+  "feng2015": 1,
+  "ozer2015": 1,
+  "matarazzo2018": 1,
+  "elhattab2019": 1,
+  "komarizadehasl2024": 1,
+  "alavi2019": 1,
+  "alali2024": 1,
+  "armijo2024": 1,
+  "glisic2014": 1,
+  "napolitano2018": 1,
+  "delgado2018": 1,
+  "boddupalli2019": 1,
+  "panah2021": 1,
+  "jiang2021": 1,
+  "opoku2021": 1,
+  "shim2019": 1,
+  "fawad2024": 1,
+  "gao2026": 2,
+  "haklay2008": 1,
+  "sun2020": 1,
+  "azimi2020": 1,
+  "flah2021": 1,
+  "malekloo2022": 1,
+  "zinno2022": 1,
+  "bao2021": 1,
+  "saka2023": 1,
+  "ray2022": 1,
+  "hinton2015": 2,
+  "gou2021": 2,
+  "sanh2019": 1,
+  "west2022": 2,
+  "hsieh2023": 1,
+  "xu2024": 2,
+  "fang2025": 1,
+  "nadas2025": 2,
+  "payawal2017": 2,
+  "perez2025": 1,
+  "lau2018": 1,
+  "boothroyd2021": 1,
+  "deyro2016": 2,
+  "gma2026": 1,
+  "osm2026": 1,
+  "richey2007": 1,
+  "richey2005": 1,
+  "adxl335": 6,
+  "ads131m04": 3,
+  "esp32s3": 1,
+  "anthropic2026models": 1,
+  "anthropic2026effort": 1,
+  "anthropic2026usage": 1,
+  "jcgm2012": 1,
+  "moravvej2024": 1
+ },
+ "placeholders": 14,
+ "words": 17673,
+ "target": "D:\\Antigravity\\Projects\\SHM-Capstone\\Documents\\The Real Research Paper\\Claude Paper\\SHM_Research_Claude_Revision_v4_Rewrite.docx",
+ "references_cited": 142,
+ "figures": [
+  [
+   1,
+   "Conceptual framework of the study in the input-process-output form"
+  ],
+  [
+   2,
+   "Location of Buntun Bridge between Tuguegarao City and Solana, Cagayan (map data from OpenStreetMap contributors)"
+  ],
+  [
+   3,
+   "Placement of the device at the middle of a span and the three directions of measurement"
+  ],
+  [
+   4,
+   "Phases of the development of the system"
+  ],
+  [
+   5,
+   "Block diagram of the frequency monitoring system"
+  ],
+  [
+   6,
+   "Schematic diagram of the monitoring device"
+  ],
+  [
+   7,
+   "Layout of the circuit board and its three-dimensional view"
+  ],
+  [
+   8,
+   "Enclosure of the device: closed, with the direction marks on the lid, and open, with the board in place"
+  ],
+  [
+   9,
+   "Flowchart of the program of the device"
+  ],
+  [
+   10,
+   "Illustration of the frequency extraction method on a simulated signal: (a) the record, (b) the spectrum of one window, (c) the results of the ten windows"
+  ],
+  [
+   11,
+   "Use of the mobile application: setting up a bridge and running a measurement session"
+  ],
+  [
+   12,
+   "Screens of the mobile application running with the simulated device: (a) the bridge model, (b) a session in progress, (c) the session screen, (d) a saved record, (e) the assistant"
+  ],
+  [
+   13,
+   "Training of the AI assistant by knowledge distillation"
+  ],
+  [
+   14,
+   "Flowchart of the data gathering procedure on the bridge"
+  ],
+  [
+   15,
+   "Set-up of the bench test with a vibration of known frequency"
+  ]
+ ],
+ "tables": [
+  [
+   "1",
+   "Comparison of the present study with the related studies closest to it"
+  ],
+  [
+   "2",
+   "Main components of the system"
+  ],
+  [
+   "3",
+   "Design values of the device and how each was obtained"
+  ],
+  [
+   "4",
+   "Number of tests and measurement sessions"
+  ],
+  [
+   "5",
+   "What is evaluated in the system, the measure and the criterion"
+  ],
+  [
+   "6",
+   "Statistical tools used for each objective"
+  ]
+ ],
+ "equations": {
+  "natural": 1,
+  "expected": 2,
+  "nyquist": 3,
+  "rate": 4,
+  "cutoff": 5,
+  "resolution": 6,
+  "scale": 7,
+  "accel": 8,
+  "noise": 9,
+  "hann": 10,
+  "dft": 11,
+  "bin": 12,
+  "error": 13,
+  "cv": 14,
+  "band": 15,
+  "change": 16
+ },
+ "numbered_lists": 6,
+ "pages_file_used": true
+}

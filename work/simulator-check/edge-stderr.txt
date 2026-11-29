@@ -1,0 +1,1 @@
+[19544:14000:1128/205619.183:ERROR:components\headless\command_handler\headless_command_handler.cc:193] Unsupported screenshot image file type: 

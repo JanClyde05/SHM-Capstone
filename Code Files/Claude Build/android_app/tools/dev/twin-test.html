@@ -1,0 +1,45 @@
+<!doctype html>
+<!-- Development only: draws the twin from the bundled Buntun extract in a desktop browser.
+     Serve the android_app folder (python -m http.server 8770) and open /tools/dev/twin-test.html?view=home -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>twin test</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #05090d; color: #cde; font: 12px monospace; overflow: hidden; }
+    canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+    #labels { position: fixed; inset: 0; pointer-events: none; }
+    .label3d { position: absolute; left: 0; top: 0; white-space: nowrap; color: #9fe; font: 11px monospace; text-shadow: 0 0 4px #000; }
+    .label3d.bridge { color: #7dffa0; font-size: 14px; }
+    #log { position: fixed; left: 8px; bottom: 8px; white-space: pre-wrap; max-width: 80vw; }
+  </style>
+  <script type="importmap">{ "imports": { "three": "/app/src/main/assets/www/vendor/three.module.js" } }</script>
+</head>
+<body>
+  <canvas id="twin"></canvas>
+  <div id="labels"></div>
+  <pre id="log"></pre>
+  <script type="module">
+    import { Twin } from "/app/src/main/assets/www/js/twin.js";
+    import { unpackFeatures, describeBridges, buildWorld } from "/app/src/main/assets/www/js/osm.js";
+    const log = (text) => { document.getElementById("log").textContent += text + "\n"; };
+    window.addEventListener("error", (event) => log("ERROR " + event.message + " " + event.filename + ":" + event.lineno));
+    window.addEventListener("unhandledrejection", (event) => log("REJECTED " + (event.reason && event.reason.stack || event.reason)));
+    const query = new URLSearchParams(location.search);
+    const packed = await (await fetch("/app/src/main/assets/www/data/buntun.json")).json();
+    const features = unpackFeatures(packed);
+    const bridge = describeBridges(features).find((item) => item.id === packed.about.bridgeId);
+    const world = buildWorld(features, { lat: bridge.lat, lon: bridge.lon, radiusM: Number(query.get("radius") || 1400) });
+    const twin = new Twin(document.getElementById("twin"), { labels: document.getElementById("labels"), onPlace: (u, v) => { twin.setStation(u, v); log("placed " + u.toFixed(3) + " " + v); } });
+    twin.station = { u: Number(query.get("u") || 0.46), v: 0 };
+    const info = twin.setScene(bridge, query.has("nomap") ? null : world, {});
+    twin.setActivity(Number(query.get("activity") || 0), Number(query.get("hz") || 2.4));
+    twin.view(query.get("view") || "home", false);
+    twin.start();
+    window.twin = twin;
+    window.info = info;
+    if (!query.has("quiet")) log(JSON.stringify(info, null, 1));
+  </script>
+</body>
+</html>

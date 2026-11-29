@@ -1,0 +1,12 @@
+* S4 ESP32-S3 EN delay (schematic rev C: R6 = 4.3 k, C5 = 1 uF)
+* ASSUMED: the +3.3V rail rises linearly in 0.2 ms
+V33 v33 0 PWL(0 0 0.2m 3.3)
+R6 v33 en 4300.0
+C5 en 0 1u
+
+* --- added so that ngspice runs this file by itself, from inside this folder:  ngspice -b s4_run.cir
+.control
+tran 20u 40m
+wrdata s4_data.txt v(v33) v(en)
+.endc
+.end

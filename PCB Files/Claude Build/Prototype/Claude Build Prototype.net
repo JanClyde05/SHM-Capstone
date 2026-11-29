@@ -1,0 +1,1914 @@
+(export
+	(version "E")
+	(design
+		(source "D:\\Antigravity\\Projects\\SHM-Capstone\\PCB Files\\Claude Build\\Prototype\\Claude Build Prototype.kicad_sch")
+		(date "2026-11-29T05:12:06")
+		(tool "Eeschema 10.0.6")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Claude Build Prototype - hand-etched module board")
+				(company "SHM capstone - J. C. T. Talosig")
+				(rev "P3")
+				(date "2026-11-29")
+				(source "Claude Build Prototype.kicad_sch")
+				(comment
+					(number "1")
+					(value "ESP32-S3 SuperMini + 3 x GY-61 (ADXL335). Concept test only. P3: pins follow the routed board.")
+				)
+				(comment
+					(number "2")
+					(value "The boards meant for fabrication are in JLCPCB/ and EPDC/.")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "10uF 25V")
+			(footprint "Proto_Etch:CP_Radial_D5.0mm_P2.54mm_Etch")
+			(description "Polarized capacitor")
+			(fields
+				(field
+					(name "MPN") "10 uF 25 V radial electrolytic, 5 mm can")
+				(field
+					(name "Manufacturer") "generic")
+				(field
+					(name "Footprint") "Proto_Etch:CP_Radial_D5.0mm_P2.54mm_Etch")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "10 uF 25 V radial electrolytic, 5 mm can")
+			)
+			(property
+				(name "Manufacturer")
+				(value "generic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "06fff8de-f4df-4653-b136-b613da9ada92")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "STATUS 3 mm")
+			(footprint "Proto_Etch:LED_D3.0mm_P5.08mm_Etch")
+			(description "Light emitting diode")
+			(fields
+				(field
+					(name "MPN") "3 mm LED, any colour, legs spread to 5.08 mm")
+				(field
+					(name "Manufacturer") "generic")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "Footprint") "Proto_Etch:LED_D3.0mm_P5.08mm_Etch")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "3 mm LED, any colour, legs spread to 5.08 mm")
+			)
+			(property
+				(name "Manufacturer")
+				(value "generic")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "1=K 2=A")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "853fa048-93b3-4c17-8d0c-190f38127d3a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "ACT 3 mm")
+			(footprint "Proto_Etch:LED_D3.0mm_P5.08mm_Etch")
+			(description "Light emitting diode")
+			(fields
+				(field
+					(name "MPN") "3 mm LED, any colour, legs spread to 5.08 mm")
+				(field
+					(name "Manufacturer") "generic")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "Footprint") "Proto_Etch:LED_D3.0mm_P5.08mm_Etch")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "3 mm LED, any colour, legs spread to 5.08 mm")
+			)
+			(property
+				(name "Manufacturer")
+				(value "generic")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "1=K 2=A")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e77192a9-812f-4504-a4e6-61a04b8bf8de")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "H1")
+			(value "M3")
+			(footprint "MountingHole:MountingHole_3.2mm_M3")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2619fd47-82e5-4568-b045-6c9852d3815e")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H2")
+			(value "M3")
+			(footprint "MountingHole:MountingHole_3.2mm_M3")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "386248ed-97c3-476b-9e44-276b4eb90ff0")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H3")
+			(value "M3")
+			(footprint "MountingHole:MountingHole_3.2mm_M3")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "aefdb5b6-2065-4059-841e-988905c724b3")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H4")
+			(value "M3")
+			(footprint "MountingHole:MountingHole_3.2mm_M3")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d11509cb-f324-4c41-92d3-f60d3c4eb16a")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "JP1")
+			(value "VS select (solder bridge)")
+			(footprint "Proto_Etch:SolderJumper_3_P2.54mm_HandEtch")
+			(description "Solder Jumper, 3-pole, open")
+			(fields
+				(field
+					(name "Manufacturer") "none")
+				(field
+					(name "MPN") "no part: three copper pads bridged with solder")
+				(field
+					(name "Footprint") "Proto_Etch:SolderJumper_3_P2.54mm_HandEtch")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Solder Jumper, 3-pole, open")
+			)
+			(libsource
+				(lib "Jumper")
+				(part "SolderJumper_3_Open")
+				(description "Solder Jumper, 3-pole, open")
+			)
+			(property
+				(name "Manufacturer")
+				(value "none")
+			)
+			(property
+				(name "MPN")
+				(value "no part: three copper pads bridged with solder")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Solder Jumper SPDT")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SolderJumper*Open*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "20c5cf8d-6ad7-476f-b1c1-61eb4b2d05c9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "M1")
+			(value "GY-61 sensor A")
+			(footprint "Proto_Etch:GY-61_ADXL335_Soldered_Etch")
+			(datasheet "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL335.pdf")
+			(description "GY-61 breakout of the ADXL335 three-axis analogue accelerometer (+/-3 g), 3.3 V regulator and 0.1 uF output capacitors on the module. Pin numbers are the labels printed on the module.")
+			(fields
+				(field
+					(name "MPN") "GY-61 ADXL335 module")
+				(field
+					(name "Manufacturer") "generic (GY-61)")
+				(field
+					(name "Footprint") "Proto_Etch:GY-61_ADXL335_Soldered_Etch")
+				(field
+					(name "Datasheet") "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL335.pdf")
+				(field
+					(name "Description") "GY-61 breakout of the ADXL335 three-axis analogue accelerometer (+/-3 g), 3.3 V regulator and 0.1 uF output capacitors on the module. Pin numbers are the labels printed on the module.")
+			)
+			(libsource
+				(lib "Proto_Modules")
+				(part "GY-61_ADXL335")
+				(description "GY-61 breakout of the ADXL335 three-axis analogue accelerometer (+/-3 g), 3.3 V regulator and 0.1 uF output capacitors on the module. Pin numbers are the labels printed on the module.")
+			)
+			(property
+				(name "MPN")
+				(value "GY-61 ADXL335 module")
+			)
+			(property
+				(name "Manufacturer")
+				(value "generic (GY-61)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "GY-61 ADXL335 accelerometer module analogue")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "GY-61_ADXL335*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a1640b34-b1d2-4d75-902c-236822cba05b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "VCC")
+						)
+						(pin
+							(num "GND")
+						)
+						(pin
+							(num "X")
+						)
+						(pin
+							(num "Y")
+						)
+						(pin
+							(num "Z")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "M2")
+			(value "GY-61 sensor B")
+			(footprint "Proto_Etch:GY-61_ADXL335_Soldered_Etch")
+			(datasheet "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL335.pdf")
+			(description "GY-61 breakout of the ADXL335 three-axis analogue accelerometer (+/-3 g), 3.3 V regulator and 0.1 uF output capacitors on the module. Pin numbers are the labels printed on the module.")
+			(fields
+				(field
+					(name "MPN") "GY-61 ADXL335 module")
+				(field
+					(name "Manufacturer") "generic (GY-61)")
+				(field
+					(name "Footprint") "Proto_Etch:GY-61_ADXL335_Soldered_Etch")
+				(field
+					(name "Datasheet") "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL335.pdf")
+				(field
+					(name "Description") "GY-61 breakout of the ADXL335 three-axis analogue accelerometer (+/-3 g), 3.3 V regulator and 0.1 uF output capacitors on the module. Pin numbers are the labels printed on the module.")
+			)
+			(libsource
+				(lib "Proto_Modules")
+				(part "GY-61_ADXL335")
+				(description "GY-61 breakout of the ADXL335 three-axis analogue accelerometer (+/-3 g), 3.3 V regulator and 0.1 uF output capacitors on the module. Pin numbers are the labels printed on the module.")
+			)
+			(property
+				(name "MPN")
+				(value "GY-61 ADXL335 module")
+			)
+			(property
+				(name "Manufacturer")
+				(value "generic (GY-61)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "GY-61 ADXL335 accelerometer module analogue")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "GY-61_ADXL335*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ecf87d6c-04f7-4837-b6fb-a868092dc28c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "VCC")
+						)
+						(pin
+							(num "GND")
+						)
+						(pin
+							(num "X")
+						)
+						(pin
+							(num "Y")
+						)
+						(pin
+							(num "Z")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "M3")
+			(value "GY-61 sensor C")
+			(footprint "Proto_Etch:GY-61_ADXL335_Soldered_Etch")
+			(datasheet "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL335.pdf")
+			(description "GY-61 breakout of the ADXL335 three-axis analogue accelerometer (+/-3 g), 3.3 V regulator and 0.1 uF output capacitors on the module. Pin numbers are the labels printed on the module.")
+			(fields
+				(field
+					(name "MPN") "GY-61 ADXL335 module")
+				(field
+					(name "Manufacturer") "generic (GY-61)")
+				(field
+					(name "Footprint") "Proto_Etch:GY-61_ADXL335_Soldered_Etch")
+				(field
+					(name "Datasheet") "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL335.pdf")
+				(field
+					(name "Description") "GY-61 breakout of the ADXL335 three-axis analogue accelerometer (+/-3 g), 3.3 V regulator and 0.1 uF output capacitors on the module. Pin numbers are the labels printed on the module.")
+			)
+			(libsource
+				(lib "Proto_Modules")
+				(part "GY-61_ADXL335")
+				(description "GY-61 breakout of the ADXL335 three-axis analogue accelerometer (+/-3 g), 3.3 V regulator and 0.1 uF output capacitors on the module. Pin numbers are the labels printed on the module.")
+			)
+			(property
+				(name "MPN")
+				(value "GY-61 ADXL335 module")
+			)
+			(property
+				(name "Manufacturer")
+				(value "generic (GY-61)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "GY-61 ADXL335 accelerometer module analogue")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "GY-61_ADXL335*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "22a89f89-96b3-4a1d-8e12-4b2170a08fe5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "VCC")
+						)
+						(pin
+							(num "GND")
+						)
+						(pin
+							(num "X")
+						)
+						(pin
+							(num "Y")
+						)
+						(pin
+							(num "Z")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "1k")
+			(footprint "Proto_Etch:R_0805_HandEtch")
+			(description "Resistor")
+			(fields
+				(field
+					(name "MPN") "RC0805FR-071KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "Proto_Etch:R_0805_HandEtch")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0805FR-071KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "21664324-3c12-476f-a0f1-9b9698f9be3e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "1k")
+			(footprint "Proto_Etch:R_0805_HandEtch")
+			(description "Resistor")
+			(fields
+				(field
+					(name "MPN") "RC0805FR-071KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "Proto_Etch:R_0805_HandEtch")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0805FR-071KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b7bc1fd3-a70d-41d2-9069-275a8ffa081c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP1")
+			(value "VS test pin")
+			(footprint "Proto_Etch:TestPin_1x01_D2.8mm_Etch")
+			(description "test point")
+			(fields
+				(field
+					(name "MPN") "one pin of a 2.54 mm header strip")
+				(field
+					(name "Manufacturer") "generic")
+				(field
+					(name "Footprint") "Proto_Etch:TestPin_1x01_D2.8mm_Etch")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "MPN")
+				(value "one pin of a 2.54 mm header strip")
+			)
+			(property
+				(name "Manufacturer")
+				(value "generic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1d3e02f7-b286-41d5-90c3-0dedd04eaa71")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP2")
+			(value "GND test pin")
+			(footprint "Proto_Etch:TestPin_1x01_D2.8mm_Etch")
+			(description "test point")
+			(fields
+				(field
+					(name "MPN") "one pin of a 2.54 mm header strip")
+				(field
+					(name "Manufacturer") "generic")
+				(field
+					(name "Footprint") "Proto_Etch:TestPin_1x01_D2.8mm_Etch")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "MPN")
+				(value "one pin of a 2.54 mm header strip")
+			)
+			(property
+				(name "Manufacturer")
+				(value "generic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6de52d2d-59a5-4d19-9661-7b15b60c98fe")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "ESP32-S3 SuperMini")
+			(footprint "Proto_Etch:ESP32-S3_SuperMini_Socket_Etch")
+			(datasheet "https://www.espboards.dev/esp32/esp32-s3-super-mini/")
+			(description "ESP32-S3 SuperMini module (ESP32-S3FH4R2: 4 MB flash, 2 MB PSRAM), USB-C, 2 x 9 pins. Pin numbers are the labels printed on the board.")
+			(fields
+				(field
+					(name "MPN") "ESP32-S3 SuperMini, ESP32-S3FH4R2, 2x9 pins")
+				(field
+					(name "Manufacturer") "generic (sold as ESP32-S3 SuperMini)")
+				(field
+					(name "Footprint") "Proto_Etch:ESP32-S3_SuperMini_Socket_Etch")
+				(field
+					(name "Datasheet") "https://www.espboards.dev/esp32/esp32-s3-super-mini/")
+				(field
+					(name "Description") "ESP32-S3 SuperMini module (ESP32-S3FH4R2: 4 MB flash, 2 MB PSRAM), USB-C, 2 x 9 pins. Pin numbers are the labels printed on the board.")
+			)
+			(libsource
+				(lib "Proto_Modules")
+				(part "ESP32-S3_SuperMini")
+				(description "ESP32-S3 SuperMini module (ESP32-S3FH4R2: 4 MB flash, 2 MB PSRAM), USB-C, 2 x 9 pins. Pin numbers are the labels printed on the board.")
+			)
+			(property
+				(name "MPN")
+				(value "ESP32-S3 SuperMini, ESP32-S3FH4R2, 2x9 pins")
+			)
+			(property
+				(name "Manufacturer")
+				(value "generic (sold as ESP32-S3 SuperMini)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Claude Build Prototype")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Claude Build Prototype.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "ESP32-S3 SuperMini module WiFi BLE")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "ESP32-S3_SuperMini*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "dcb83f81-4a2b-4ccf-8f80-8286dcbcd6a6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "TX")
+						)
+						(pin
+							(num "RX")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "5V")
+						)
+						(pin
+							(num "GND")
+						)
+						(pin
+							(num "3V3")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector")
+			(part "TestPoint")
+			(description "test point")
+			(footprints
+				(fp "Pin*")
+				(fp "Test*")
+			)
+			(fields
+				(field
+					(name "Reference") "TP")
+				(field
+					(name "Value") "TestPoint")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C_Polarized")
+			(description "Polarized capacitor")
+			(footprints
+				(fp "CP_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C_Polarized")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Jumper")
+			(part "SolderJumper_3_Open")
+			(description "Solder Jumper, 3-pole, open")
+			(footprints
+				(fp "SolderJumper*Open*")
+			)
+			(fields
+				(field
+					(name "Reference") "JP")
+				(field
+					(name "Value") "SolderJumper_3_Open")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Solder Jumper, 3-pole, open")
+				(field
+					(name "KLC_S5.1") "This is a generic symbol, it has fp-filter, but no default footprint")
+				(field
+					(name "KLC_S3.3") "Graphical-Symbol: thickness is 6mm, fill is background")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "C")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "B")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mechanical")
+			(part "MountingHole")
+			(description "Mounting Hole without connection")
+			(footprints
+				(fp "MountingHole*")
+			)
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+		)
+		(libpart
+			(lib "Proto_Modules")
+			(part "ESP32-S3_SuperMini")
+			(description "ESP32-S3 SuperMini module (ESP32-S3FH4R2: 4 MB flash, 2 MB PSRAM), USB-C, 2 x 9 pins. Pin numbers are the labels printed on the board.")
+			(docs "https://www.espboards.dev/esp32/esp32-s3-super-mini/")
+			(footprints
+				(fp "ESP32-S3_SuperMini*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ESP32-S3_SuperMini")
+				(field
+					(name "Footprint") "Proto_Etch:ESP32-S3_SuperMini_Socket_Etch")
+				(field
+					(name "Datasheet") "https://www.espboards.dev/esp32/esp32-s3-super-mini/")
+				(field
+					(name "Description") "ESP32-S3 SuperMini module (ESP32-S3FH4R2: 4 MB flash, 2 MB PSRAM), USB-C, 2 x 9 pins. Pin numbers are the labels printed on the board.")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "IO1/ADC1_0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "2")
+					(name "IO2/ADC1_1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "IO3/ADC1_2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3V3")
+					(name "3V3")
+					(type "power_out")
+				)
+				(pin
+					(num "4")
+					(name "IO4/ADC1_3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "IO5/ADC1_4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5V")
+					(name "5V")
+					(type "power_out")
+				)
+				(pin
+					(num "6")
+					(name "IO6/ADC1_5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "IO7/ADC1_6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "IO8/ADC1_7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "IO9/ADC1_8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "IO10/ADC1_9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "IO11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "IO12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "IO13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "GND")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "RX")
+					(name "RX/IO44")
+					(type "bidirectional")
+				)
+				(pin
+					(num "TX")
+					(name "TX/IO43")
+					(type "bidirectional")
+				)
+			)
+		)
+		(libpart
+			(lib "Proto_Modules")
+			(part "GY-61_ADXL335")
+			(description "GY-61 breakout of the ADXL335 three-axis analogue accelerometer (+/-3 g), 3.3 V regulator and 0.1 uF output capacitors on the module. Pin numbers are the labels printed on the module.")
+			(docs "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL335.pdf")
+			(footprints
+				(fp "GY-61_ADXL335*")
+			)
+			(fields
+				(field
+					(name "Reference") "M")
+				(field
+					(name "Value") "GY-61_ADXL335")
+				(field
+					(name "Footprint") "Proto_Etch:GY-61_ADXL335_Soldered_Etch")
+				(field
+					(name "Datasheet") "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL335.pdf")
+				(field
+					(name "Description") "GY-61 breakout of the ADXL335 three-axis analogue accelerometer (+/-3 g), 3.3 V regulator and 0.1 uF output capacitors on the module. Pin numbers are the labels printed on the module.")
+			)
+			(pins
+				(pin
+					(num "GND")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "VCC")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "X")
+					(name "X_OUT")
+					(type "output")
+				)
+				(pin
+					(num "Y")
+					(name "Y_OUT")
+					(type "output")
+				)
+				(pin
+					(num "Z")
+					(name "Z_OUT")
+					(type "output")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Jumper")
+			(uri "${KICAD10_SYMBOL_DIR}/Jumper.kicad_sym")
+		)
+		(library
+			(logical "Mechanical")
+			(uri "${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym")
+		)
+		(library
+			(logical "Proto_Modules")
+			(uri "${KIPRJMOD}/Proto_Modules.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3V3")
+			(class "Power,Default")
+			(node
+				(ref "JP1")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3V3")
+				(pinfunction "3V3_3V3")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "2")
+			(name "+5V")
+			(class "Power,Default")
+			(node
+				(ref "JP1")
+				(pin "3")
+				(pinfunction "B_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5V")
+				(pinfunction "5V_5V")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "3")
+			(name "/AX")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "X")
+				(pinfunction "X_OUT_X")
+				(pintype "output")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "IO5/ADC1_4_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "4")
+			(name "/AY")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "Y")
+				(pinfunction "Y_OUT_Y")
+				(pintype "output")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "IO6/ADC1_5_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "5")
+			(name "/AZ")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "Z")
+				(pinfunction "Z_OUT_Z")
+				(pintype "output")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "IO7/ADC1_6_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "6")
+			(name "/BX")
+			(class "Default")
+			(node
+				(ref "M2")
+				(pin "X")
+				(pinfunction "X_OUT_X")
+				(pintype "output")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "IO8/ADC1_7_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "7")
+			(name "/BY")
+			(class "Default")
+			(node
+				(ref "M2")
+				(pin "Y")
+				(pinfunction "Y_OUT_Y")
+				(pintype "output")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "IO9/ADC1_8_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "/BZ")
+			(class "Default")
+			(node
+				(ref "M2")
+				(pin "Z")
+				(pinfunction "Z_OUT_Z")
+				(pintype "output")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "IO10/ADC1_9_10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "/CX")
+			(class "Default")
+			(node
+				(ref "M3")
+				(pin "X")
+				(pinfunction "X_OUT_X")
+				(pintype "output")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "IO1/ADC1_0_1")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "/CY")
+			(class "Default")
+			(node
+				(ref "M3")
+				(pin "Y")
+				(pinfunction "Y_OUT_Y")
+				(pintype "output")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "IO2/ADC1_1_2")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "11")
+			(name "/CZ")
+			(class "Default")
+			(node
+				(ref "M3")
+				(pin "Z")
+				(pinfunction "Z_OUT_Z")
+				(pintype "output")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "IO4/ADC1_3_4")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "12")
+			(name "/LED_ACT")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "IO12_12")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "/LED_STATUS")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "IO3/ADC1_2_3")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "14")
+			(name "GND")
+			(class "Power,Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "M1")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "power_in")
+			)
+			(node
+				(ref "M2")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "power_in")
+			)
+			(node
+				(ref "M3")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "power_in")
+			)
+			(node
+				(ref "TP2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "15")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "Net-(D2-A)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "VS")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "JP1")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "M1")
+				(pin "VCC")
+				(pinfunction "VCC_VCC")
+				(pintype "power_in")
+			)
+			(node
+				(ref "M2")
+				(pin "VCC")
+				(pinfunction "VCC_VCC")
+				(pintype "power_in")
+			)
+			(node
+				(ref "M3")
+				(pin "VCC")
+				(pinfunction "VCC_VCC")
+				(pintype "power_in")
+			)
+			(node
+				(ref "TP1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "unconnected-(U1-IO11-Pad11)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "IO11_11")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "19")
+			(name "unconnected-(U1-IO13-Pad13)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "IO13_13")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "20")
+			(name "unconnected-(U1-RX{slash}IO44-PadRX)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "RX")
+				(pinfunction "RX/IO44_RX")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "21")
+			(name "unconnected-(U1-TX{slash}IO43-PadTX)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "TX")
+				(pinfunction "TX/IO43_TX")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+	)
+)

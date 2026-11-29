@@ -1,0 +1,2062 @@
+Compiled from "She_bei.java"
+public class examples.She_bei {
+  com.fazecast.jSerialComm.SerialPort com;
+
+  java.lang.Boolean kai_shi_jei_shou;
+
+  public java.lang.Boolean kai_shi_du_qu;
+
+  public java.lang.Boolean yi_lian_jie;
+
+  int[] shu_ju;
+
+  int ge_shu;
+
+  int chang_du;
+
+  private java.lang.Object Lock;
+
+  private java.lang.Object Lock_fa_song;
+
+  java.lang.String osName;
+
+  java.io.OutputStream out;
+
+  public examples.She_bei();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: invokestatic  #2                  // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+       9: putfield      #3                  // Field kai_shi_jei_shou:Ljava/lang/Boolean;
+      12: aload_0
+      13: iconst_1
+      14: invokestatic  #2                  // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      17: putfield      #4                  // Field kai_shi_du_qu:Ljava/lang/Boolean;
+      20: aload_0
+      21: iconst_0
+      22: invokestatic  #2                  // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      25: putfield      #5                  // Field yi_lian_jie:Ljava/lang/Boolean;
+      28: aload_0
+      29: bipush        28
+      31: newarray       int
+      33: putfield      #6                  // Field shu_ju:[I
+      36: aload_0
+      37: iconst_0
+      38: putfield      #7                  // Field ge_shu:I
+      41: aload_0
+      42: iconst_0
+      43: putfield      #8                  // Field chang_du:I
+      46: aload_0
+      47: new           #9                  // class java/lang/Object
+      50: dup
+      51: invokespecial #1                  // Method java/lang/Object."<init>":()V
+      54: putfield      #10                 // Field Lock:Ljava/lang/Object;
+      57: aload_0
+      58: new           #9                  // class java/lang/Object
+      61: dup
+      62: invokespecial #1                  // Method java/lang/Object."<init>":()V
+      65: putfield      #11                 // Field Lock_fa_song:Ljava/lang/Object;
+      68: aload_0
+      69: ldc           #12                 // String
+      71: putfield      #13                 // Field osName:Ljava/lang/String;
+      74: aload_0
+      75: aconst_null
+      76: putfield      #14                 // Field out:Ljava/io/OutputStream;
+      79: return
+
+  public void guan_bi();
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: invokestatic  #2                  // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+       5: putfield      #3                  // Field kai_shi_jei_shou:Ljava/lang/Boolean;
+       8: aload_0
+       9: iconst_0
+      10: invokestatic  #2                  // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      13: putfield      #5                  // Field yi_lian_jie:Ljava/lang/Boolean;
+      16: aload_0
+      17: getfield      #15                 // Field com:Lcom/fazecast/jSerialComm/SerialPort;
+      20: ifnull        31
+      23: aload_0
+      24: getfield      #15                 // Field com:Lcom/fazecast/jSerialComm/SerialPort;
+      27: invokevirtual #16                 // Method com/fazecast/jSerialComm/SerialPort.closePort:()Z
+      30: pop
+      31: return
+
+  void jie_shou();
+    Code:
+       0: aload_0
+       1: getfield      #3                  // Field kai_shi_jei_shou:Ljava/lang/Boolean;
+       4: invokevirtual #17                 // Method java/lang/Boolean.booleanValue:()Z
+       7: ifeq          335
+      10: aload_0
+      11: getfield      #15                 // Field com:Lcom/fazecast/jSerialComm/SerialPort;
+      14: invokevirtual #18                 // Method com/fazecast/jSerialComm/SerialPort.isOpen:()Z
+      17: ifeq          0
+      20: aload_0
+      21: getfield      #15                 // Field com:Lcom/fazecast/jSerialComm/SerialPort;
+      24: invokevirtual #19                 // Method com/fazecast/jSerialComm/SerialPort.bytesAvailable:()I
+      27: istore_1
+      28: iload_1
+      29: ifle          332
+      32: iconst_1
+      33: newarray       byte
+      35: astore_2
+      36: aload_0
+      37: getfield      #15                 // Field com:Lcom/fazecast/jSerialComm/SerialPort;
+      40: aload_2
+      41: lconst_1
+      42: invokevirtual #20                 // Method com/fazecast/jSerialComm/SerialPort.readBytes:([BJ)I
+      45: pop
+      46: aload_2
+      47: iconst_0
+      48: baload
+      49: istore_3
+      50: iload_3
+      51: ifge          60
+      54: iload_3
+      55: sipush        256
+      58: iadd
+      59: istore_3
+      60: aload_0
+      61: getfield      #7                  // Field ge_shu:I
+      64: ifne          120
+      67: iload_3
+      68: sipush        186
+      71: if_icmpne     87
+      74: aload_0
+      75: dup
+      76: getfield      #7                  // Field ge_shu:I
+      79: iconst_1
+      80: iadd
+      81: putfield      #7                  // Field ge_shu:I
+      84: goto          332
+      87: getstatic     #21                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      90: new           #22                 // class java/lang/StringBuilder
+      93: dup
+      94: invokespecial #23                 // Method java/lang/StringBuilder."<init>":()V
+      97: ldc           #24                 // String ???????0xba!
+      99: invokevirtual #25                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     102: iload_3
+     103: invokevirtual #26                 // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     106: ldc           #27                 // String \r\n
+     108: invokevirtual #25                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     111: invokevirtual #28                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     114: invokevirtual #29                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+     117: goto          332
+     120: aload_0
+     121: getfield      #7                  // Field ge_shu:I
+     124: iconst_1
+     125: if_icmpne     212
+     128: iload_3
+     129: iconst_1
+     130: if_icmpne     170
+     133: aload_0
+     134: bipush        28
+     136: newarray       int
+     138: putfield      #6                  // Field shu_ju:[I
+     141: aload_0
+     142: getfield      #6                  // Field shu_ju:[I
+     145: iconst_0
+     146: sipush        186
+     149: iastore
+     150: aload_0
+     151: getfield      #6                  // Field shu_ju:[I
+     154: iconst_1
+     155: iconst_1
+     156: iastore
+     157: aload_0
+     158: dup
+     159: getfield      #7                  // Field ge_shu:I
+     162: iconst_1
+     163: iadd
+     164: putfield      #7                  // Field ge_shu:I
+     167: goto          332
+     170: iload_3
+     171: iconst_2
+     172: if_icmpne     332
+     175: aload_0
+     176: bipush        29
+     178: newarray       int
+     180: putfield      #6                  // Field shu_ju:[I
+     183: aload_0
+     184: getfield      #6                  // Field shu_ju:[I
+     187: iconst_0
+     188: sipush        186
+     191: iastore
+     192: aload_0
+     193: getfield      #6                  // Field shu_ju:[I
+     196: iconst_1
+     197: iconst_2
+     198: iastore
+     199: aload_0
+     200: dup
+     201: getfield      #7                  // Field ge_shu:I
+     204: iconst_1
+     205: iadd
+     206: putfield      #7                  // Field ge_shu:I
+     209: goto          332
+     212: aload_0
+     213: getfield      #7                  // Field ge_shu:I
+     216: iconst_2
+     217: if_icmpne     248
+     220: aload_0
+     221: iload_3
+     222: bipush        8
+     224: ishl
+     225: putfield      #8                  // Field chang_du:I
+     228: aload_0
+     229: getfield      #6                  // Field shu_ju:[I
+     232: iconst_2
+     233: iload_3
+     234: iastore
+     235: aload_0
+     236: dup
+     237: getfield      #7                  // Field ge_shu:I
+     240: iconst_1
+     241: iadd
+     242: putfield      #7                  // Field ge_shu:I
+     245: goto          332
+     248: aload_0
+     249: getfield      #7                  // Field ge_shu:I
+     252: iconst_3
+     253: if_icmpne     286
+     256: aload_0
+     257: aload_0
+     258: getfield      #8                  // Field chang_du:I
+     261: iload_3
+     262: ior
+     263: putfield      #8                  // Field chang_du:I
+     266: aload_0
+     267: getfield      #6                  // Field shu_ju:[I
+     270: iconst_3
+     271: iload_3
+     272: iastore
+     273: aload_0
+     274: dup
+     275: getfield      #7                  // Field ge_shu:I
+     278: iconst_1
+     279: iadd
+     280: putfield      #7                  // Field ge_shu:I
+     283: goto          332
+     286: aload_0
+     287: getfield      #7                  // Field ge_shu:I
+     290: iconst_3
+     291: if_icmple     332
+     294: aload_0
+     295: getfield      #6                  // Field shu_ju:[I
+     298: aload_0
+     299: dup
+     300: getfield      #7                  // Field ge_shu:I
+     303: dup_x1
+     304: iconst_1
+     305: iadd
+     306: putfield      #7                  // Field ge_shu:I
+     309: iload_3
+     310: iastore
+     311: aload_0
+     312: getfield      #7                  // Field ge_shu:I
+     315: aload_0
+     316: getfield      #6                  // Field shu_ju:[I
+     319: arraylength
+     320: if_icmpne     332
+     323: aload_0
+     324: invokevirtual #30                 // Method jie_xi_shu_ju:()V
+     327: aload_0
+     328: iconst_0
+     329: putfield      #7                  // Field ge_shu:I
+     332: goto          0
+     335: return
+
+  void jie_shou2();
+    Code:
+       0: aload_0
+       1: getfield      #3                  // Field kai_shi_jei_shou:Ljava/lang/Boolean;
+       4: invokevirtual #17                 // Method java/lang/Boolean.booleanValue:()Z
+       7: ifeq          197
+      10: aload_0
+      11: getfield      #15                 // Field com:Lcom/fazecast/jSerialComm/SerialPort;
+      14: invokevirtual #18                 // Method com/fazecast/jSerialComm/SerialPort.isOpen:()Z
+      17: ifeq          0
+      20: aload_0
+      21: getfield      #15                 // Field com:Lcom/fazecast/jSerialComm/SerialPort;
+      24: invokevirtual #19                 // Method com/fazecast/jSerialComm/SerialPort.bytesAvailable:()I
+      27: istore_1
+      28: iload_1
+      29: aload_0
+      30: getfield      #6                  // Field shu_ju:[I
+      33: arraylength
+      34: if_icmplt     194
+      37: iconst_0
+      38: istore_2
+      39: iload_2
+      40: iload_1
+      41: if_icmpge     194
+      44: iconst_1
+      45: newarray       byte
+      47: astore_3
+      48: aload_0
+      49: getfield      #15                 // Field com:Lcom/fazecast/jSerialComm/SerialPort;
+      52: aload_3
+      53: lconst_1
+      54: invokevirtual #20                 // Method com/fazecast/jSerialComm/SerialPort.readBytes:([BJ)I
+      57: pop
+      58: aload_3
+      59: iconst_0
+      60: baload
+      61: istore        4
+      63: iload         4
+      65: ifge          76
+      68: iload         4
+      70: sipush        256
+      73: iadd
+      74: istore        4
+      76: aload_0
+      77: getfield      #7                  // Field ge_shu:I
+      80: ifne          146
+      83: iload         4
+      85: sipush        186
+      88: if_icmpne     112
+      91: aload_0
+      92: getfield      #6                  // Field shu_ju:[I
+      95: aload_0
+      96: dup
+      97: getfield      #7                  // Field ge_shu:I
+     100: dup_x1
+     101: iconst_1
+     102: iadd
+     103: putfield      #7                  // Field ge_shu:I
+     106: iload         4
+     108: iastore
+     109: goto          188
+     112: getstatic     #21                 // Field java/lang/System.out:Ljava/io/PrintStream;
+     115: new           #22                 // class java/lang/StringBuilder
+     118: dup
+     119: invokespecial #23                 // Method java/lang/StringBuilder."<init>":()V
+     122: ldc           #24                 // String ???????0xba!
+     124: invokevirtual #25                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     127: iload         4
+     129: invokevirtual #26                 // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     132: ldc           #27                 // String \r\n
+     134: invokevirtual #25                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     137: invokevirtual #28                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     140: invokevirtual #29                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+     143: goto          188
+     146: aload_0
+     147: getfield      #6                  // Field shu_ju:[I
+     150: aload_0
+     151: dup
+     152: getfield      #7                  // Field ge_shu:I
+     155: dup_x1
+     156: iconst_1
+     157: iadd
+     158: putfield      #7                  // Field ge_shu:I
+     161: iload         4
+     163: iastore
+     164: aload_0
+     165: getfield      #7                  // Field ge_shu:I
+     168: aload_0
+     169: getfield      #6                  // Field shu_ju:[I
+     172: arraylength
+     173: if_icmpne     188
+     176: aload_0
+     177: invokevirtual #30                 // Method jie_xi_shu_ju:()V
+     180: aload_0
+     181: iconst_0
+     182: putfield      #7                  // Field ge_shu:I
+     185: goto          194
+     188: iinc          2, 1
+     191: goto          39
+     194: goto          0
+     197: return
+
+  public void chu_shi_hua(com.fazecast.jSerialComm.SerialPort);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #15                 // Field com:Lcom/fazecast/jSerialComm/SerialPort;
+       5: aload_0
+       6: getfield      #15                 // Field com:Lcom/fazecast/jSerialComm/SerialPort;
+       9: invokevirtual #18                 // Method com/fazecast/jSerialComm/SerialPort.isOpen:()Z
+      12: ifeq          45
+      15: aload_0
+      16: iconst_1
+      17: invokestatic  #2                  // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      20: putfield      #3                  // Field kai_shi_jei_shou:Ljava/lang/Boolean;
+      23: new           #31                 // class examples/She_bei$1
+      26: dup
+      27: aload_0
+      28: invokespecial #32                 // Method examples/She_bei$1."<init>":(Lexamples/She_bei;)V
+      31: astore_2
+      32: new           #33                 // class java/lang/Thread
+      35: dup
+      36: aload_2
+      37: invokespecial #34                 // Method java/lang/Thread."<init>":(Ljava/lang/Runnable;)V
+      40: astore_3
+      41: aload_3
+      42: invokevirtual #35                 // Method java/lang/Thread.start:()V
+      45: return
+
+  public void ming_ling_gun_zhou();
+    Code:
+       0: bipush        6
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: iconst_2
+      12: bastore
+      13: dup
+      14: iconst_2
+      15: iconst_0
+      16: bastore
+      17: dup
+      18: iconst_3
+      19: bipush        6
+      21: bastore
+      22: dup
+      23: iconst_4
+      24: iconst_0
+      25: bastore
+      26: dup
+      27: iconst_5
+      28: iconst_0
+      29: bastore
+      30: astore_1
+      31: aload_1
+      32: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      35: astore_1
+      36: aload_0
+      37: aload_1
+      38: invokevirtual #37                 // Method fa_song:([B)V
+      41: return
+
+  public void ming_ling_guan_gun_zhou();
+    Code:
+       0: bipush        6
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: iconst_3
+      12: bastore
+      13: dup
+      14: iconst_2
+      15: iconst_0
+      16: bastore
+      17: dup
+      18: iconst_3
+      19: bipush        6
+      21: bastore
+      22: dup
+      23: iconst_4
+      24: iconst_0
+      25: bastore
+      26: dup
+      27: iconst_5
+      28: iconst_0
+      29: bastore
+      30: astore_1
+      31: aload_1
+      32: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      35: astore_1
+      36: aload_0
+      37: aload_1
+      38: invokevirtual #37                 // Method fa_song:([B)V
+      41: return
+
+  public void ming_ling_1064();
+    Code:
+       0: bipush        6
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: bipush        22
+      13: bastore
+      14: dup
+      15: iconst_2
+      16: iconst_0
+      17: bastore
+      18: dup
+      19: iconst_3
+      20: bipush        6
+      22: bastore
+      23: dup
+      24: iconst_4
+      25: iconst_0
+      26: bastore
+      27: dup
+      28: iconst_5
+      29: iconst_0
+      30: bastore
+      31: astore_1
+      32: aload_1
+      33: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      36: astore_1
+      37: aload_0
+      38: aload_1
+      39: invokevirtual #37                 // Method fa_song:([B)V
+      42: return
+
+  public void ming_ling_guan_1064();
+    Code:
+       0: bipush        6
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: bipush        23
+      13: bastore
+      14: dup
+      15: iconst_2
+      16: iconst_0
+      17: bastore
+      18: dup
+      19: iconst_3
+      20: bipush        6
+      22: bastore
+      23: dup
+      24: iconst_4
+      25: iconst_0
+      26: bastore
+      27: dup
+      28: iconst_5
+      29: iconst_0
+      30: bastore
+      31: astore_1
+      32: aload_1
+      33: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      36: astore_1
+      37: aload_0
+      38: aload_1
+      39: invokevirtual #37                 // Method fa_song:([B)V
+      42: return
+
+  public void ming_ling_zan_ting();
+    Code:
+       0: bipush        6
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: bipush        8
+      13: bastore
+      14: dup
+      15: iconst_2
+      16: iconst_0
+      17: bastore
+      18: dup
+      19: iconst_3
+      20: bipush        6
+      22: bastore
+      23: dup
+      24: iconst_4
+      25: iconst_0
+      26: bastore
+      27: dup
+      28: iconst_5
+      29: iconst_0
+      30: bastore
+      31: astore_1
+      32: aload_1
+      33: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      36: astore_1
+      37: aload_0
+      38: aload_1
+      39: invokevirtual #37                 // Method fa_song:([B)V
+      42: return
+
+  public void ming_ling_ji_xu();
+    Code:
+       0: bipush        6
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: bipush        9
+      13: bastore
+      14: dup
+      15: iconst_2
+      16: iconst_0
+      17: bastore
+      18: dup
+      19: iconst_3
+      20: bipush        6
+      22: bastore
+      23: dup
+      24: iconst_4
+      25: iconst_0
+      26: bastore
+      27: dup
+      28: iconst_5
+      29: iconst_0
+      30: bastore
+      31: astore_1
+      32: aload_1
+      33: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      36: astore_1
+      37: aload_0
+      38: aload_1
+      39: invokevirtual #37                 // Method fa_song:([B)V
+      42: return
+
+  public void ming_ling_cha_xun();
+    Code:
+       0: bipush        6
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: iconst_1
+      12: bastore
+      13: dup
+      14: iconst_2
+      15: iconst_0
+      16: bastore
+      17: dup
+      18: iconst_3
+      19: bipush        6
+      21: bastore
+      22: dup
+      23: iconst_4
+      24: iconst_0
+      25: bastore
+      26: dup
+      27: iconst_5
+      28: iconst_0
+      29: bastore
+      30: astore_1
+      31: aload_1
+      32: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      35: astore_1
+      36: aload_0
+      37: aload_1
+      38: invokevirtual #37                 // Method fa_song:([B)V
+      41: return
+
+  public void ming_ling_chu_shi_hua();
+    Code:
+       0: bipush        6
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: bipush        13
+      13: bastore
+      14: dup
+      15: iconst_2
+      16: iconst_0
+      17: bastore
+      18: dup
+      19: iconst_3
+      20: bipush        6
+      22: bastore
+      23: dup
+      24: iconst_4
+      25: iconst_0
+      26: bastore
+      27: dup
+      28: iconst_5
+      29: iconst_0
+      30: bastore
+      31: astore_1
+      32: aload_1
+      33: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      36: astore_1
+      37: aload_0
+      38: aload_1
+      39: invokevirtual #37                 // Method fa_song:([B)V
+      42: return
+
+  public void ming_ling_qing_flash();
+    Code:
+       0: bipush        8
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: bipush        103
+      13: bastore
+      14: dup
+      15: iconst_2
+      16: iconst_0
+      17: bastore
+      18: dup
+      19: iconst_3
+      20: bipush        8
+      22: bastore
+      23: dup
+      24: iconst_4
+      25: iconst_0
+      26: bastore
+      27: dup
+      28: iconst_5
+      29: bipush        115
+      31: bastore
+      32: dup
+      33: bipush        6
+      35: iconst_0
+      36: bastore
+      37: dup
+      38: bipush        7
+      40: iconst_0
+      41: bastore
+      42: astore_1
+      43: aload_1
+      44: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      47: astore_1
+      48: aload_0
+      49: aload_1
+      50: invokevirtual #37                 // Method fa_song:([B)V
+      53: return
+
+  public void ming_ling_ting_zhi();
+    Code:
+       0: bipush        6
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: bipush        7
+      13: bastore
+      14: dup
+      15: iconst_2
+      16: iconst_0
+      17: bastore
+      18: dup
+      19: iconst_3
+      20: bipush        6
+      22: bastore
+      23: dup
+      24: iconst_4
+      25: iconst_0
+      26: bastore
+      27: dup
+      28: iconst_5
+      29: iconst_0
+      30: bastore
+      31: astore_1
+      32: aload_1
+      33: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      36: astore_1
+      37: aload_0
+      38: aload_1
+      39: invokevirtual #37                 // Method fa_song:([B)V
+      42: return
+
+  public void ming_ling_IAP();
+    Code:
+       0: bipush        6
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: bipush        10
+      13: bastore
+      14: dup
+      15: iconst_2
+      16: iconst_0
+      17: bastore
+      18: dup
+      19: iconst_3
+      20: bipush        6
+      22: bastore
+      23: dup
+      24: iconst_4
+      25: iconst_0
+      26: bastore
+      27: dup
+      28: iconst_5
+      29: iconst_0
+      30: bastore
+      31: astore_1
+      32: aload_1
+      33: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      36: astore_1
+      37: aload_0
+      38: aload_1
+      39: invokevirtual #37                 // Method fa_song:([B)V
+      42: return
+
+  public void ming_ling_she_zhi(int, int);
+    Code:
+       0: bipush        8
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: bipush        12
+      13: bastore
+      14: dup
+      15: iconst_2
+      16: iconst_0
+      17: bastore
+      18: dup
+      19: iconst_3
+      20: bipush        8
+      22: bastore
+      23: dup
+      24: iconst_4
+      25: iload_1
+      26: i2b
+      27: bastore
+      28: dup
+      29: iconst_5
+      30: iload_2
+      31: i2b
+      32: bastore
+      33: dup
+      34: bipush        6
+      36: iconst_0
+      37: bastore
+      38: dup
+      39: bipush        7
+      41: iconst_0
+      42: bastore
+      43: astore_3
+      44: aload_3
+      45: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      48: astore_3
+      49: aload_0
+      50: aload_3
+      51: invokevirtual #37                 // Method fa_song:([B)V
+      54: return
+
+  public void ming_ling_fu_wei();
+    Code:
+       0: bipush        6
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: bipush        105
+      13: bastore
+      14: dup
+      15: iconst_2
+      16: iconst_0
+      17: bastore
+      18: dup
+      19: iconst_3
+      20: bipush        6
+      22: bastore
+      23: dup
+      24: iconst_4
+      25: iconst_0
+      26: bastore
+      27: dup
+      28: iconst_5
+      29: iconst_0
+      30: bastore
+      31: astore_1
+      32: aload_1
+      33: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      36: astore_1
+      37: aload_0
+      38: aload_1
+      39: invokevirtual #37                 // Method fa_song:([B)V
+      42: return
+
+  public void ming_ling_yu_lan(int, int, int, int);
+    Code:
+       0: bipush        14
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: iconst_4
+      12: bastore
+      13: dup
+      14: iconst_2
+      15: iconst_0
+      16: bastore
+      17: dup
+      18: iconst_3
+      19: bipush        14
+      21: bastore
+      22: dup
+      23: iconst_4
+      24: iload_1
+      25: bipush        8
+      27: ishr
+      28: i2b
+      29: bastore
+      30: dup
+      31: iconst_5
+      32: iload_1
+      33: i2b
+      34: bastore
+      35: dup
+      36: bipush        6
+      38: iload_2
+      39: bipush        8
+      41: ishr
+      42: i2b
+      43: bastore
+      44: dup
+      45: bipush        7
+      47: iload_2
+      48: i2b
+      49: bastore
+      50: dup
+      51: bipush        8
+      53: iload_3
+      54: bipush        8
+      56: ishr
+      57: i2b
+      58: bastore
+      59: dup
+      60: bipush        9
+      62: iload_3
+      63: i2b
+      64: bastore
+      65: dup
+      66: bipush        10
+      68: iload         4
+      70: bipush        8
+      72: ishr
+      73: i2b
+      74: bastore
+      75: dup
+      76: bipush        11
+      78: iload         4
+      80: i2b
+      81: bastore
+      82: dup
+      83: bipush        12
+      85: iconst_0
+      86: bastore
+      87: dup
+      88: bipush        13
+      90: iconst_0
+      91: bastore
+      92: astore        5
+      94: aload         5
+      96: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      99: astore        5
+     101: aload_0
+     102: aload         5
+     104: invokevirtual #37                 // Method fa_song:([B)V
+     107: return
+
+  public void ming_ling_ting_zhi_yu_lan();
+    Code:
+       0: bipush        6
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: bipush        6
+      13: bastore
+      14: dup
+      15: iconst_2
+      16: iconst_0
+      17: bastore
+      18: dup
+      19: iconst_3
+      20: bipush        6
+      22: bastore
+      23: dup
+      24: iconst_4
+      25: iconst_0
+      26: bastore
+      27: dup
+      28: iconst_5
+      29: iconst_0
+      30: bastore
+      31: astore_1
+      32: aload_1
+      33: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      36: astore_1
+      37: aload_0
+      38: aload_1
+      39: invokevirtual #37                 // Method fa_song:([B)V
+      42: return
+
+  public void ming_ling_gl_sd(int, int);
+    Code:
+       0: bipush        8
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: bipush        11
+      13: bastore
+      14: dup
+      15: iconst_2
+      16: iconst_0
+      17: bastore
+      18: dup
+      19: iconst_3
+      20: bipush        8
+      22: bastore
+      23: dup
+      24: iconst_4
+      25: iload_1
+      26: i2b
+      27: bastore
+      28: dup
+      29: iconst_5
+      30: iload_2
+      31: i2b
+      32: bastore
+      33: dup
+      34: bipush        6
+      36: iconst_0
+      37: bastore
+      38: dup
+      39: bipush        7
+      41: iconst_0
+      42: bastore
+      43: astore_3
+      44: aload_3
+      45: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      48: astore_3
+      49: aload_0
+      50: aload_3
+      51: invokevirtual #37                 // Method fa_song:([B)V
+      54: return
+
+  public void ming_ling_qing_flash(int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int);
+    Code:
+       0: invokestatic  #38                 // Method examples/Quan_ju.qu_zhuang_tai:()I
+       3: ifeq          48
+       6: getstatic     #39                 // Field examples/Quan_ju.ting_zhi:Z
+       9: ifeq          13
+      12: return
+      13: aload_0
+      14: invokevirtual #40                 // Method ming_ling_chu_shi_hua:()V
+      17: ldc2_w        #41                 // long 200l
+      20: invokestatic  #43                 // Method java/lang/Thread.sleep:(J)V
+      23: goto          0
+      26: astore        19
+      28: ldc           #45                 // class examples/She_bei
+      30: invokevirtual #46                 // Method java/lang/Class.getName:()Ljava/lang/String;
+      33: invokestatic  #47                 // Method java/util/logging/Logger.getLogger:(Ljava/lang/String;)Ljava/util/logging/Logger;
+      36: getstatic     #48                 // Field java/util/logging/Level.SEVERE:Ljava/util/logging/Level;
+      39: aconst_null
+      40: aload         19
+      42: invokevirtual #49                 // Method java/util/logging/Logger.log:(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+      45: goto          0
+      48: bipush        40
+      50: newarray       byte
+      52: dup
+      53: iconst_0
+      54: bipush        -85
+      56: bastore
+      57: dup
+      58: iconst_1
+      59: bipush        100
+      61: bastore
+      62: dup
+      63: iconst_2
+      64: iconst_0
+      65: bastore
+      66: dup
+      67: iconst_3
+      68: bipush        40
+      70: bastore
+      71: dup
+      72: iconst_4
+      73: iload_1
+      74: bipush        8
+      76: ishr
+      77: i2b
+      78: bastore
+      79: dup
+      80: iconst_5
+      81: iload_1
+      82: i2b
+      83: bastore
+      84: dup
+      85: bipush        6
+      87: iload_2
+      88: i2b
+      89: bastore
+      90: dup
+      91: bipush        7
+      93: iload_3
+      94: bipush        8
+      96: ishr
+      97: i2b
+      98: bastore
+      99: dup
+     100: bipush        8
+     102: iload_3
+     103: i2b
+     104: bastore
+     105: dup
+     106: bipush        9
+     108: iload         4
+     110: bipush        8
+     112: ishr
+     113: i2b
+     114: bastore
+     115: dup
+     116: bipush        10
+     118: iload         4
+     120: i2b
+     121: bastore
+     122: dup
+     123: bipush        11
+     125: iload         5
+     127: bipush        8
+     129: ishr
+     130: i2b
+     131: bastore
+     132: dup
+     133: bipush        12
+     135: iload         5
+     137: i2b
+     138: bastore
+     139: dup
+     140: bipush        13
+     142: iload         6
+     144: bipush        8
+     146: ishr
+     147: i2b
+     148: bastore
+     149: dup
+     150: bipush        14
+     152: iload         6
+     154: i2b
+     155: bastore
+     156: dup
+     157: bipush        15
+     159: iload         7
+     161: bipush        8
+     163: ishr
+     164: i2b
+     165: bastore
+     166: dup
+     167: bipush        16
+     169: iload         7
+     171: i2b
+     172: bastore
+     173: dup
+     174: bipush        17
+     176: iload         8
+     178: i2b
+     179: bastore
+     180: dup
+     181: bipush        18
+     183: iload         9
+     185: i2b
+     186: bastore
+     187: dup
+     188: bipush        19
+     190: iload         10
+     192: bipush        8
+     194: ishr
+     195: i2b
+     196: bastore
+     197: dup
+     198: bipush        20
+     200: iload         10
+     202: i2b
+     203: bastore
+     204: dup
+     205: bipush        21
+     207: iload         11
+     209: bipush        8
+     211: ishr
+     212: i2b
+     213: bastore
+     214: dup
+     215: bipush        22
+     217: iload         11
+     219: i2b
+     220: bastore
+     221: dup
+     222: bipush        23
+     224: iload         12
+     226: bipush        8
+     228: ishr
+     229: i2b
+     230: bastore
+     231: dup
+     232: bipush        24
+     234: iload         12
+     236: i2b
+     237: bastore
+     238: dup
+     239: bipush        25
+     241: iload         13
+     243: bipush        8
+     245: ishr
+     246: i2b
+     247: bastore
+     248: dup
+     249: bipush        26
+     251: iload         13
+     253: i2b
+     254: bastore
+     255: dup
+     256: bipush        27
+     258: iload         14
+     260: bipush        24
+     262: ishr
+     263: i2b
+     264: bastore
+     265: dup
+     266: bipush        28
+     268: iload         14
+     270: bipush        16
+     272: ishr
+     273: i2b
+     274: bastore
+     275: dup
+     276: bipush        29
+     278: iload         14
+     280: bipush        8
+     282: ishr
+     283: i2b
+     284: bastore
+     285: dup
+     286: bipush        30
+     288: iload         14
+     290: i2b
+     291: bastore
+     292: dup
+     293: bipush        31
+     295: iload         15
+     297: i2b
+     298: bastore
+     299: dup
+     300: bipush        32
+     302: iload         16
+     304: i2b
+     305: bastore
+     306: dup
+     307: bipush        33
+     309: iload         17
+     311: bipush        24
+     313: ishr
+     314: i2b
+     315: bastore
+     316: dup
+     317: bipush        34
+     319: iload         17
+     321: bipush        16
+     323: ishr
+     324: i2b
+     325: bastore
+     326: dup
+     327: bipush        35
+     329: iload         17
+     331: bipush        8
+     333: ishr
+     334: i2b
+     335: bastore
+     336: dup
+     337: bipush        36
+     339: iload         17
+     341: i2b
+     342: bastore
+     343: dup
+     344: bipush        37
+     346: iload         18
+     348: i2b
+     349: bastore
+     350: dup
+     351: bipush        38
+     353: iconst_0
+     354: bastore
+     355: dup
+     356: bipush        39
+     358: iconst_0
+     359: bastore
+     360: astore        19
+     362: aload         19
+     364: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+     367: astore        19
+     369: invokestatic  #38                 // Method examples/Quan_ju.qu_zhuang_tai:()I
+     372: ifne          419
+     375: getstatic     #39                 // Field examples/Quan_ju.ting_zhi:Z
+     378: ifeq          382
+     381: return
+     382: aload_0
+     383: aload         19
+     385: invokevirtual #37                 // Method fa_song:([B)V
+     388: ldc2_w        #50                 // long 100l
+     391: invokestatic  #43                 // Method java/lang/Thread.sleep:(J)V
+     394: goto          369
+     397: astore        20
+     399: ldc           #45                 // class examples/She_bei
+     401: invokevirtual #46                 // Method java/lang/Class.getName:()Ljava/lang/String;
+     404: invokestatic  #47                 // Method java/util/logging/Logger.getLogger:(Ljava/lang/String;)Ljava/util/logging/Logger;
+     407: getstatic     #48                 // Field java/util/logging/Level.SEVERE:Ljava/util/logging/Level;
+     410: aconst_null
+     411: aload         20
+     413: invokevirtual #49                 // Method java/util/logging/Logger.log:(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+     416: goto          369
+     419: invokestatic  #38                 // Method examples/Quan_ju.qu_zhuang_tai:()I
+     422: iconst_1
+     423: if_icmpne     464
+     426: getstatic     #39                 // Field examples/Quan_ju.ting_zhi:Z
+     429: ifeq          433
+     432: return
+     433: ldc2_w        #50                 // long 100l
+     436: invokestatic  #43                 // Method java/lang/Thread.sleep:(J)V
+     439: goto          419
+     442: astore        20
+     444: ldc           #45                 // class examples/She_bei
+     446: invokevirtual #46                 // Method java/lang/Class.getName:()Ljava/lang/String;
+     449: invokestatic  #47                 // Method java/util/logging/Logger.getLogger:(Ljava/lang/String;)Ljava/util/logging/Logger;
+     452: getstatic     #48                 // Field java/util/logging/Level.SEVERE:Ljava/util/logging/Level;
+     455: aconst_null
+     456: aload         20
+     458: invokevirtual #49                 // Method java/util/logging/Logger.log:(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+     461: goto          419
+     464: return
+    Exception table:
+       from    to  target type
+          17    23    26   Class java/lang/InterruptedException
+         388   394   397   Class java/lang/InterruptedException
+         433   439   442   Class java/lang/InterruptedException
+
+  public void ming_ling_fa_shu_ju(byte[]);
+    Code:
+       0: aload_1
+       1: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+       4: astore_1
+       5: aload_0
+       6: aload_1
+       7: invokevirtual #37                 // Method fa_song:([B)V
+      10: return
+
+  public void ming_ling_diao_ke();
+    Code:
+       0: bipush        6
+       2: newarray       byte
+       4: dup
+       5: iconst_0
+       6: bipush        -85
+       8: bastore
+       9: dup
+      10: iconst_1
+      11: bipush        16
+      13: bastore
+      14: dup
+      15: iconst_2
+      16: iconst_0
+      17: bastore
+      18: dup
+      19: iconst_3
+      20: bipush        6
+      22: bastore
+      23: dup
+      24: iconst_4
+      25: iconst_0
+      26: bastore
+      27: dup
+      28: iconst_5
+      29: iconst_0
+      30: bastore
+      31: astore_1
+      32: aload_1
+      33: invokestatic  #36                 // Method examples/Quan_ju.jiao_yan:([B)[B
+      36: astore_1
+      37: aload_0
+      38: aload_1
+      39: invokevirtual #37                 // Method fa_song:([B)V
+      42: return
+
+  void fa_song(byte[]);
+    Code:
+       0: aload_0
+       1: getfield      #11                 // Field Lock_fa_song:Ljava/lang/Object;
+       4: dup
+       5: astore_2
+       6: monitorenter
+       7: aload_0
+       8: getfield      #15                 // Field com:Lcom/fazecast/jSerialComm/SerialPort;
+      11: invokevirtual #18                 // Method com/fazecast/jSerialComm/SerialPort.isOpen:()Z
+      14: ifeq          184
+      17: aload_1
+      18: arraylength
+      19: sipush        1000
+      22: if_icmple     132
+      25: aload_0
+      26: getfield      #13                 // Field osName:Ljava/lang/String;
+      29: ldc           #52                 // String Win
+      31: invokevirtual #53                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      34: ifeq          48
+      37: aload_0
+      38: getfield      #14                 // Field out:Ljava/io/OutputStream;
+      41: aload_1
+      42: invokevirtual #54                 // Method java/io/OutputStream.write:([B)V
+      45: goto          144
+      48: iconst_0
+      49: istore_3
+      50: iload_3
+      51: aload_1
+      52: arraylength
+      53: sipush        1000
+      56: idiv
+      57: sipush        1000
+      60: imul
+      61: if_icmpge     98
+      64: aload_0
+      65: getfield      #14                 // Field out:Ljava/io/OutputStream;
+      68: aload_1
+      69: iload_3
+      70: sipush        1000
+      73: invokevirtual #55                 // Method java/io/OutputStream.write:([BII)V
+      76: ldc2_w        #56                 // long 80l
+      79: invokestatic  #43                 // Method java/lang/Thread.sleep:(J)V
+      82: aload_0
+      83: getfield      #14                 // Field out:Ljava/io/OutputStream;
+      86: invokevirtual #58                 // Method java/io/OutputStream.flush:()V
+      89: iload_3
+      90: sipush        1000
+      93: iadd
+      94: istore_3
+      95: goto          50
+      98: aload_0
+      99: getfield      #14                 // Field out:Ljava/io/OutputStream;
+     102: aload_1
+     103: aload_1
+     104: arraylength
+     105: sipush        1000
+     108: idiv
+     109: sipush        1000
+     112: imul
+     113: aload_1
+     114: arraylength
+     115: sipush        1000
+     118: irem
+     119: invokevirtual #55                 // Method java/io/OutputStream.write:([BII)V
+     122: aload_0
+     123: getfield      #14                 // Field out:Ljava/io/OutputStream;
+     126: invokevirtual #58                 // Method java/io/OutputStream.flush:()V
+     129: goto          144
+     132: aload_0
+     133: getfield      #15                 // Field com:Lcom/fazecast/jSerialComm/SerialPort;
+     136: aload_1
+     137: aload_1
+     138: arraylength
+     139: i2l
+     140: invokevirtual #59                 // Method com/fazecast/jSerialComm/SerialPort.writeBytes:([BJ)I
+     143: pop
+     144: goto          184
+     147: astore_3
+     148: ldc           #61                 // class examples/Com
+     150: invokevirtual #46                 // Method java/lang/Class.getName:()Ljava/lang/String;
+     153: invokestatic  #47                 // Method java/util/logging/Logger.getLogger:(Ljava/lang/String;)Ljava/util/logging/Logger;
+     156: getstatic     #48                 // Field java/util/logging/Level.SEVERE:Ljava/util/logging/Level;
+     159: aconst_null
+     160: aload_3
+     161: invokevirtual #49                 // Method java/util/logging/Logger.log:(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+     164: goto          184
+     167: astore_3
+     168: ldc           #61                 // class examples/Com
+     170: invokevirtual #46                 // Method java/lang/Class.getName:()Ljava/lang/String;
+     173: invokestatic  #47                 // Method java/util/logging/Logger.getLogger:(Ljava/lang/String;)Ljava/util/logging/Logger;
+     176: getstatic     #48                 // Field java/util/logging/Level.SEVERE:Ljava/util/logging/Level;
+     179: aconst_null
+     180: aload_3
+     181: invokevirtual #49                 // Method java/util/logging/Logger.log:(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+     184: aload_2
+     185: monitorexit
+     186: goto          196
+     189: astore        4
+     191: aload_2
+     192: monitorexit
+     193: aload         4
+     195: athrow
+     196: return
+    Exception table:
+       from    to  target type
+          17   144   147   Class java/io/IOException
+          17   144   167   Class java/lang/InterruptedException
+           7   186   189   any
+         189   193   189   any
+
+  void jie_xi_shu_ju();
+    Code:
+       0: aload_0
+       1: getfield      #10                 // Field Lock:Ljava/lang/Object;
+       4: dup
+       5: astore_1
+       6: monitorenter
+       7: aload_0
+       8: getfield      #6                  // Field shu_ju:[I
+      11: aload_0
+      12: getfield      #6                  // Field shu_ju:[I
+      15: arraylength
+      16: iconst_2
+      17: isub
+      18: iaload
+      19: bipush        8
+      21: ishl
+      22: aload_0
+      23: getfield      #6                  // Field shu_ju:[I
+      26: aload_0
+      27: getfield      #6                  // Field shu_ju:[I
+      30: arraylength
+      31: iconst_1
+      32: isub
+      33: iaload
+      34: ior
+      35: istore_2
+      36: iconst_0
+      37: istore_3
+      38: iconst_0
+      39: istore        4
+      41: iload         4
+      43: aload_0
+      44: getfield      #6                  // Field shu_ju:[I
+      47: arraylength
+      48: iconst_2
+      49: isub
+      50: if_icmpge     69
+      53: iload_3
+      54: aload_0
+      55: getfield      #6                  // Field shu_ju:[I
+      58: iload         4
+      60: iaload
+      61: iadd
+      62: istore_3
+      63: iinc          4, 1
+      66: goto          41
+      69: iload_2
+      70: iload_3
+      71: if_icmpne     500
+      74: aload_0
+      75: iconst_1
+      76: invokestatic  #2                  // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      79: putfield      #5                  // Field yi_lian_jie:Ljava/lang/Boolean;
+      82: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+      85: aload_0
+      86: getfield      #6                  // Field shu_ju:[I
+      89: iconst_4
+      90: iaload
+      91: putfield      #63                 // Field examples/Quan_ju$DKJ.ying_jian:I
+      94: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+      97: aload_0
+      98: getfield      #6                  // Field shu_ju:[I
+     101: iconst_5
+     102: iaload
+     103: bipush        8
+     105: ishl
+     106: aload_0
+     107: getfield      #6                  // Field shu_ju:[I
+     110: bipush        6
+     112: iaload
+     113: ior
+     114: putfield      #64                 // Field examples/Quan_ju$DKJ.ruan_jian:I
+     117: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     120: aload_0
+     121: getfield      #6                  // Field shu_ju:[I
+     124: bipush        7
+     126: iaload
+     127: bipush        8
+     129: ishl
+     130: aload_0
+     131: getfield      #6                  // Field shu_ju:[I
+     134: bipush        8
+     136: iaload
+     137: ior
+     138: putfield      #65                 // Field examples/Quan_ju$DKJ.kuan_du:I
+     141: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     144: aload_0
+     145: getfield      #6                  // Field shu_ju:[I
+     148: bipush        9
+     150: iaload
+     151: bipush        8
+     153: ishl
+     154: aload_0
+     155: getfield      #6                  // Field shu_ju:[I
+     158: bipush        10
+     160: iaload
+     161: ior
+     162: putfield      #66                 // Field examples/Quan_ju$DKJ.gao_du:I
+     165: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     168: aload_0
+     169: getfield      #6                  // Field shu_ju:[I
+     172: bipush        11
+     174: iaload
+     175: bipush        8
+     177: ishl
+     178: aload_0
+     179: getfield      #6                  // Field shu_ju:[I
+     182: bipush        12
+     184: iaload
+     185: ior
+     186: i2d
+     187: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     190: getfield      #67                 // Field examples/Quan_ju$DKJ.fen_bian_lv:D
+     193: dmul
+     194: putfield      #68                 // Field examples/Quan_ju$DKJ.x:D
+     197: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     200: aload_0
+     201: getfield      #6                  // Field shu_ju:[I
+     204: bipush        13
+     206: iaload
+     207: bipush        8
+     209: ishl
+     210: aload_0
+     211: getfield      #6                  // Field shu_ju:[I
+     214: bipush        14
+     216: iaload
+     217: ior
+     218: i2d
+     219: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     222: getfield      #67                 // Field examples/Quan_ju$DKJ.fen_bian_lv:D
+     225: dmul
+     226: putfield      #69                 // Field examples/Quan_ju$DKJ.y:D
+     229: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     232: aload_0
+     233: getfield      #6                  // Field shu_ju:[I
+     236: bipush        15
+     238: iaload
+     239: putfield      #70                 // Field examples/Quan_ju$DKJ.jin_du:I
+     242: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     245: aload_0
+     246: getfield      #6                  // Field shu_ju:[I
+     249: bipush        16
+     251: iaload
+     252: putfield      #71                 // Field examples/Quan_ju$DKJ.shen_du:I
+     255: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     258: aload_0
+     259: getfield      #6                  // Field shu_ju:[I
+     262: bipush        17
+     264: iaload
+     265: putfield      #72                 // Field examples/Quan_ju$DKJ.gong_lv:I
+     268: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     271: aload_0
+     272: getfield      #6                  // Field shu_ju:[I
+     275: bipush        18
+     277: iaload
+     278: putfield      #73                 // Field examples/Quan_ju$DKJ.dai_ji:I
+     281: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     284: aload_0
+     285: getfield      #6                  // Field shu_ju:[I
+     288: bipush        19
+     290: iaload
+     291: bipush        8
+     293: ishl
+     294: aload_0
+     295: getfield      #6                  // Field shu_ju:[I
+     298: bipush        20
+     300: iaload
+     301: ior
+     302: putfield      #74                 // Field examples/Quan_ju$DKJ.bao_xu_hao:I
+     305: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     308: aload_0
+     309: getfield      #6                  // Field shu_ju:[I
+     312: bipush        21
+     314: iaload
+     315: putfield      #75                 // Field examples/Quan_ju$DKJ.zhuang_tai1:I
+     318: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     321: aload_0
+     322: getfield      #6                  // Field shu_ju:[I
+     325: bipush        22
+     327: iaload
+     328: putfield      #76                 // Field examples/Quan_ju$DKJ.zhuang_tai2:I
+     331: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     334: aload_0
+     335: getfield      #6                  // Field shu_ju:[I
+     338: bipush        23
+     340: iaload
+     341: putfield      #77                 // Field examples/Quan_ju$DKJ.ji_xing:I
+     344: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     347: aload_0
+     348: getfield      #6                  // Field shu_ju:[I
+     351: bipush        25
+     353: iaload
+     354: putfield      #78                 // Field examples/Quan_ju$DKJ.xing_hao:I
+     357: aload_0
+     358: getfield      #6                  // Field shu_ju:[I
+     361: iconst_1
+     362: iaload
+     363: iconst_1
+     364: if_icmpne     388
+     367: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     370: ldc2_w        #79                 // double 10.0d
+     373: aload_0
+     374: getfield      #6                  // Field shu_ju:[I
+     377: bipush        24
+     379: iaload
+     380: i2d
+     381: ddiv
+     382: putfield      #67                 // Field examples/Quan_ju$DKJ.fen_bian_lv:D
+     385: goto          427
+     388: aload_0
+     389: getfield      #6                  // Field shu_ju:[I
+     392: iconst_1
+     393: iaload
+     394: iconst_2
+     395: if_icmpne     427
+     398: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     401: ldc2_w        #79                 // double 10.0d
+     404: aload_0
+     405: getfield      #6                  // Field shu_ju:[I
+     408: bipush        26
+     410: iaload
+     411: bipush        8
+     413: ishl
+     414: aload_0
+     415: getfield      #6                  // Field shu_ju:[I
+     418: bipush        24
+     420: iaload
+     421: ior
+     422: i2d
+     423: ddiv
+     424: putfield      #67                 // Field examples/Quan_ju$DKJ.fen_bian_lv:D
+     427: ldc           #12                 // String
+     429: astore        4
+     431: iconst_0
+     432: istore        5
+     434: iload         5
+     436: aload_0
+     437: getfield      #6                  // Field shu_ju:[I
+     440: arraylength
+     441: if_icmpge     497
+     444: new           #22                 // class java/lang/StringBuilder
+     447: dup
+     448: invokespecial #23                 // Method java/lang/StringBuilder."<init>":()V
+     451: aload         4
+     453: invokevirtual #25                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     456: ldc           #81                 // String %X
+     458: iconst_1
+     459: anewarray     #9                  // class java/lang/Object
+     462: dup
+     463: iconst_0
+     464: aload_0
+     465: getfield      #6                  // Field shu_ju:[I
+     468: iload         5
+     470: iaload
+     471: invokestatic  #82                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     474: aastore
+     475: invokestatic  #83                 // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     478: invokevirtual #25                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     481: ldc           #84                 // String
+     483: invokevirtual #25                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     486: invokevirtual #28                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     489: astore        4
+     491: iinc          5, 1
+     494: goto          434
+     497: goto          508
+     500: getstatic     #21                 // Field java/lang/System.out:Ljava/io/PrintStream;
+     503: ldc           #85                 // String ???????\r\n
+     505: invokevirtual #29                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+     508: aload_1
+     509: monitorexit
+     510: goto          520
+     513: astore        6
+     515: aload_1
+     516: monitorexit
+     517: aload         6
+     519: athrow
+     520: return
+    Exception table:
+       from    to  target type
+           7   510   513   any
+         513   517   513   any
+
+  void jie_xi_shu_ju2();
+    Code:
+       0: aload_0
+       1: getfield      #10                 // Field Lock:Ljava/lang/Object;
+       4: dup
+       5: astore_1
+       6: monitorenter
+       7: aload_0
+       8: getfield      #6                  // Field shu_ju:[I
+      11: iconst_0
+      12: iaload
+      13: sipush        186
+      16: if_icmpne     455
+      19: aload_0
+      20: getfield      #6                  // Field shu_ju:[I
+      23: aload_0
+      24: getfield      #6                  // Field shu_ju:[I
+      27: arraylength
+      28: iconst_2
+      29: isub
+      30: iaload
+      31: bipush        8
+      33: ishl
+      34: aload_0
+      35: getfield      #6                  // Field shu_ju:[I
+      38: aload_0
+      39: getfield      #6                  // Field shu_ju:[I
+      42: arraylength
+      43: iconst_1
+      44: isub
+      45: iaload
+      46: ior
+      47: istore_2
+      48: iconst_0
+      49: istore_3
+      50: iconst_0
+      51: istore        4
+      53: iload         4
+      55: aload_0
+      56: getfield      #6                  // Field shu_ju:[I
+      59: arraylength
+      60: iconst_2
+      61: isub
+      62: if_icmpge     81
+      65: iload_3
+      66: aload_0
+      67: getfield      #6                  // Field shu_ju:[I
+      70: iload         4
+      72: iaload
+      73: iadd
+      74: istore_3
+      75: iinc          4, 1
+      78: goto          53
+      81: iload_2
+      82: iload_3
+      83: if_icmpne     447
+      86: aload_0
+      87: iconst_1
+      88: invokestatic  #2                  // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      91: putfield      #5                  // Field yi_lian_jie:Ljava/lang/Boolean;
+      94: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+      97: aload_0
+      98: getfield      #6                  // Field shu_ju:[I
+     101: iconst_4
+     102: iaload
+     103: putfield      #63                 // Field examples/Quan_ju$DKJ.ying_jian:I
+     106: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     109: aload_0
+     110: getfield      #6                  // Field shu_ju:[I
+     113: iconst_5
+     114: iaload
+     115: bipush        8
+     117: ishl
+     118: aload_0
+     119: getfield      #6                  // Field shu_ju:[I
+     122: bipush        6
+     124: iaload
+     125: ior
+     126: putfield      #64                 // Field examples/Quan_ju$DKJ.ruan_jian:I
+     129: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     132: aload_0
+     133: getfield      #6                  // Field shu_ju:[I
+     136: bipush        7
+     138: iaload
+     139: bipush        8
+     141: ishl
+     142: aload_0
+     143: getfield      #6                  // Field shu_ju:[I
+     146: bipush        8
+     148: iaload
+     149: ior
+     150: putfield      #65                 // Field examples/Quan_ju$DKJ.kuan_du:I
+     153: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     156: aload_0
+     157: getfield      #6                  // Field shu_ju:[I
+     160: bipush        9
+     162: iaload
+     163: bipush        8
+     165: ishl
+     166: aload_0
+     167: getfield      #6                  // Field shu_ju:[I
+     170: bipush        10
+     172: iaload
+     173: ior
+     174: putfield      #66                 // Field examples/Quan_ju$DKJ.gao_du:I
+     177: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     180: aload_0
+     181: getfield      #6                  // Field shu_ju:[I
+     184: bipush        11
+     186: iaload
+     187: bipush        8
+     189: ishl
+     190: aload_0
+     191: getfield      #6                  // Field shu_ju:[I
+     194: bipush        12
+     196: iaload
+     197: ior
+     198: i2d
+     199: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     202: getfield      #67                 // Field examples/Quan_ju$DKJ.fen_bian_lv:D
+     205: dmul
+     206: putfield      #68                 // Field examples/Quan_ju$DKJ.x:D
+     209: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     212: aload_0
+     213: getfield      #6                  // Field shu_ju:[I
+     216: bipush        13
+     218: iaload
+     219: bipush        8
+     221: ishl
+     222: aload_0
+     223: getfield      #6                  // Field shu_ju:[I
+     226: bipush        14
+     228: iaload
+     229: ior
+     230: i2d
+     231: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     234: getfield      #67                 // Field examples/Quan_ju$DKJ.fen_bian_lv:D
+     237: dmul
+     238: putfield      #69                 // Field examples/Quan_ju$DKJ.y:D
+     241: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     244: aload_0
+     245: getfield      #6                  // Field shu_ju:[I
+     248: bipush        15
+     250: iaload
+     251: putfield      #70                 // Field examples/Quan_ju$DKJ.jin_du:I
+     254: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     257: aload_0
+     258: getfield      #6                  // Field shu_ju:[I
+     261: bipush        16
+     263: iaload
+     264: putfield      #71                 // Field examples/Quan_ju$DKJ.shen_du:I
+     267: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     270: aload_0
+     271: getfield      #6                  // Field shu_ju:[I
+     274: bipush        17
+     276: iaload
+     277: putfield      #72                 // Field examples/Quan_ju$DKJ.gong_lv:I
+     280: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     283: aload_0
+     284: getfield      #6                  // Field shu_ju:[I
+     287: bipush        18
+     289: iaload
+     290: putfield      #73                 // Field examples/Quan_ju$DKJ.dai_ji:I
+     293: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     296: aload_0
+     297: getfield      #6                  // Field shu_ju:[I
+     300: bipush        19
+     302: iaload
+     303: bipush        8
+     305: ishl
+     306: aload_0
+     307: getfield      #6                  // Field shu_ju:[I
+     310: bipush        20
+     312: iaload
+     313: ior
+     314: putfield      #74                 // Field examples/Quan_ju$DKJ.bao_xu_hao:I
+     317: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     320: aload_0
+     321: getfield      #6                  // Field shu_ju:[I
+     324: bipush        21
+     326: iaload
+     327: putfield      #75                 // Field examples/Quan_ju$DKJ.zhuang_tai1:I
+     330: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     333: aload_0
+     334: getfield      #6                  // Field shu_ju:[I
+     337: bipush        22
+     339: iaload
+     340: putfield      #76                 // Field examples/Quan_ju$DKJ.zhuang_tai2:I
+     343: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     346: aload_0
+     347: getfield      #6                  // Field shu_ju:[I
+     350: bipush        23
+     352: iaload
+     353: putfield      #77                 // Field examples/Quan_ju$DKJ.ji_xing:I
+     356: getstatic     #62                 // Field examples/Quan_ju.diao_ke_ji:Lexamples/Quan_ju$DKJ;
+     359: ldc2_w        #79                 // double 10.0d
+     362: aload_0
+     363: getfield      #6                  // Field shu_ju:[I
+     366: bipush        24
+     368: iaload
+     369: i2d
+     370: ddiv
+     371: putfield      #67                 // Field examples/Quan_ju$DKJ.fen_bian_lv:D
+     374: ldc           #12                 // String
+     376: astore        4
+     378: iconst_0
+     379: istore        5
+     381: iload         5
+     383: aload_0
+     384: getfield      #6                  // Field shu_ju:[I
+     387: arraylength
+     388: if_icmpge     444
+     391: new           #22                 // class java/lang/StringBuilder
+     394: dup
+     395: invokespecial #23                 // Method java/lang/StringBuilder."<init>":()V
+     398: aload         4
+     400: invokevirtual #25                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     403: ldc           #81                 // String %X
+     405: iconst_1
+     406: anewarray     #9                  // class java/lang/Object
+     409: dup
+     410: iconst_0
+     411: aload_0
+     412: getfield      #6                  // Field shu_ju:[I
+     415: iload         5
+     417: iaload
+     418: invokestatic  #82                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     421: aastore
+     422: invokestatic  #83                 // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     425: invokevirtual #25                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     428: ldc           #84                 // String
+     430: invokevirtual #25                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     433: invokevirtual #28                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     436: astore        4
+     438: iinc          5, 1
+     441: goto          381
+     444: goto          455
+     447: getstatic     #21                 // Field java/lang/System.out:Ljava/io/PrintStream;
+     450: ldc           #85                 // String ???????\r\n
+     452: invokevirtual #29                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+     455: aload_1
+     456: monitorexit
+     457: goto          467
+     460: astore        6
+     462: aload_1
+     463: monitorexit
+     464: aload         6
+     466: athrow
+     467: return
+    Exception table:
+       from    to  target type
+           7   457   460   any
+         460   464   460   any
+}

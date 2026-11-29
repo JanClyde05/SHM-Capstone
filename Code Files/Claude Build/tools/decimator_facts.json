@@ -1,0 +1,18 @@
+{
+ "adc_clock_hz": 8000000.0,
+ "osr": 1024,
+ "adc_rate_sps": 3906.25,
+ "decimation": 39,
+ "output_rate_sps": 100.16025641025641,
+ "taps": 352,
+ "window": "kaiser beta 8.0",
+ "cutoff_hz": 48.0,
+ "passband_0_to_20_hz_db": [
+  -0.0017,
+  0.0008
+ ],
+ "first_frequency_that_folds_into_band_hz": 80.16,
+ "least_attenuation_from_there_up_db": 83.1,
+ "group_delay_ms": 44.928,
+ "dc_gain": 1.0
+}

@@ -1,0 +1,41 @@
+@chapter CHAPTER IV | RESULTS AND DISCUSSION
+
+This chapter will present the findings of the study according to its objectives and will discuss them in the light of the reviewed literature.
+
+@h2 4.1 Introduction
+
+[[This chapter will be written after the device has been built and tested and after the measurements on Buntun Bridge have been made. No result exists yet. The notes under each heading state what will be presented, so that the chapter answers the three objectives in order.]]
+
+@h2 4.2 The Developed Device and Mobile Application
+
+[[To be presented for the device: photographs of the built device and its enclosure; the result of the static check against gravity (scale and zero of the nine axes); the results of the functional tests; the measured time from the end of a window to the display of its result; the number of valid windows out of the windows recorded.]]
+
+[[To be presented for the mobile application: screens of the application working with the real device; the checklist of functions; the time needed to build the 3D model on the test phone; the percent of test sentences understood by the hand-written rules and by the trained assistant, and the decision on which one is kept.]]
+
+@h2 4.3 Baseline Dominant Frequencies of Buntun Bridge
+
+[[To be presented: a table of the 15 sessions with date, time, traffic group, count of vehicles and session frequency in each direction; the mean, standard deviation, coefficient of variation, lowest and highest value and baseline band for each direction and each traffic group; sample spectra; a discussion against the estimate of about 1.7 Hz from Equation {e:expected} and against the literature on the effect of traffic.]]
+
+@h2 4.4 Accuracy, Repeatability and Cost of the System
+
+[[To be presented: the table of the bench test with the reference frequency, the measured frequency and the percent error of each session; the coefficient of variation of the ten windows of each session; the agreement of the three sensors; the list of parts with their prices, the total cost of one device and its ratio to the quoted price of a commercial instrument; a comparison with the published low-cost systems.]]
+
+@pagebreak
+
+@chapter CHAPTER V | CONCLUSION AND RECOMMENDATION
+
+This chapter will summarize the study, state the conclusions drawn from its findings and give recommendations.
+
+@h2 5.1 Summary
+
+[[To be written after Chapter IV: one or two paragraphs on the purpose of the study, the method and the main findings.]]
+
+@h2 5.2 Conclusion
+
+[[To be written after Chapter IV: one conclusion for each of the three objectives, drawn only from the results.]]
+
+@h2 5.3 Recommendations
+
+[[To be written after Chapter IV. Recommendations that already follow from the limits of the study: measurement at more stations and on more spans; measurement over many months together with temperature; a sealed enclosure for use in the rain; the use of long records to train a model that predicts changes; and tests on bridges of other types.]]
+
+@pagebreak

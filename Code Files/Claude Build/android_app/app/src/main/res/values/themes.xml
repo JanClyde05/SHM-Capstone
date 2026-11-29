@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Span" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/field</item>
+        <item name="android:statusBarColor">@color/field</item>
+        <item name="android:navigationBarColor">@color/field</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <color name="field">#05090D</color>
+    <color name="cyan">#75E5E3</color>
+</resources>

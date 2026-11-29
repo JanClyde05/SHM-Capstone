@@ -1,0 +1,698 @@
+{
+ "doebling1998": {
+  "id": "https://openalex.org/W2045831595",
+  "title": "A Summary Review of Vibration-Based Damage Identification Methods",
+  "year": 1998,
+  "cited_by_count": 3212,
+  "open_access": null,
+  "error": null
+ },
+ "salawu1997": {
+  "id": "https://openalex.org/W2027976741",
+  "title": "Detection of structural damage through changes in frequency: a review",
+  "year": 1997,
+  "cited_by_count": 2386,
+  "open_access": null,
+  "error": null
+ },
+ "das2016": {
+  "id": "https://openalex.org/W2331207552",
+  "title": "Vibration-based damage detection techniques used for health monitoring of structures: a review",
+  "year": 2016,
+  "cited_by_count": 499,
+  "open_access": null,
+  "error": null
+ },
+ "avci2021": {
+  "id": "https://openalex.org/W3016123475",
+  "title": "A review of vibration-based damage detection in civil structures: From traditional methods to Machine Learning and Deep Learning applications",
+  "year": 2020,
+  "cited_by_count": 1690,
+  "open_access": "https://www.sciencedirect.com/science/article/pii/S0888327020304635/pdf",
+  "error": null
+ },
+ "azhar2024": {
+  "id": "https://openalex.org/W4387405349",
+  "title": "Recent vibration-based structural health monitoring on steel bridges: Systematic literature review",
+  "year": 2023,
+  "cited_by_count": 97,
+  "open_access": "https://doi.org/10.1016/j.asej.2023.102501",
+  "error": null
+ },
+ "ko2005": {
+  "id": "https://openalex.org/W1968884227",
+  "title": "Technology developments in structural health monitoring of large-scale bridges",
+  "year": 2005,
+  "cited_by_count": 1166,
+  "open_access": null,
+  "error": null
+ },
+ "brownjohn2011": {
+  "id": "https://openalex.org/W1974001681",
+  "title": "Vibration-based monitoring of civil infrastructure: challenges and successes",
+  "year": 2011,
+  "cited_by_count": 385,
+  "open_access": "http://eprints.whiterose.ac.uk/152418/1/PDF%2023.pdf",
+  "error": null
+ },
+ "chaudhari2026": {
+  "id": "https://openalex.org/W7143385110",
+  "title": "Next generation vibration-based structural health monitoring for bridges: a systematic review of AI, IoT, and digital twin integrations",
+  "year": 2026,
+  "cited_by_count": 7,
+  "open_access": null,
+  "error": null
+ },
+ "sun2020": {
+  "id": "https://openalex.org/W3011055781",
+  "title": "Review of Bridge Structural Health Monitoring Aided by Big Data and Artificial Intelligence: From Condition Assessment to Damage Detection",
+  "year": 2020,
+  "cited_by_count": 864,
+  "open_access": null,
+  "error": null
+ },
+ "an2019": {
+  "id": "https://openalex.org/W2960842447",
+  "title": "Recent progress and future trends on damage identification methods for bridge structures",
+  "year": 2019,
+  "cited_by_count": 408,
+  "open_access": null,
+  "error": null
+ },
+ "seo2016": {
+  "id": "https://openalex.org/W2154287728",
+  "title": "Summary Review of Structural Health Monitoring Applications for Highway Bridges",
+  "year": 2015,
+  "cited_by_count": 186,
+  "open_access": null,
+  "error": null
+ },
+ "agdas2016": {
+  "id": "https://openalex.org/W2102301420",
+  "title": "Comparison of Visual Inspection and Structural-Health Monitoring As Bridge Condition Assessment Methods",
+  "year": 2015,
+  "cited_by_count": 263,
+  "open_access": "https://eprints.qut.edu.au/86517/1/Bridge%20Inspection%20Paper_eprints%20version%20.pdf",
+  "error": null
+ },
+ "phares2004": {
+  "id": "https://openalex.org/W2067302180",
+  "title": "Routine Highway Bridge Inspection Condition Documentation Accuracy and Reliability",
+  "year": 2004,
+  "cited_by_count": 367,
+  "open_access": null,
+  "error": null
+ },
+ "graybeal2002": {
+  "id": "https://openalex.org/W96161441",
+  "title": "Visual Inspection of Highway Bridges",
+  "year": 2002,
+  "cited_by_count": 250,
+  "open_access": null,
+  "error": null
+ },
+ "wenzel2009": {
+  "id": "https://openalex.org/W220634808",
+  "title": "Health Monitoring of Bridges",
+  "year": 2009,
+  "cited_by_count": 412,
+  "open_access": null,
+  "error": null
+ },
+ "rainieri2014": {
+  "id": "https://openalex.org/W4242866211",
+  "title": "Operational Modal Analysis of Civil Engineering Structures: An Introduction and Guide for Applications",
+  "year": 2014,
+  "cited_by_count": 786,
+  "open_access": null,
+  "error": null
+ },
+ "bendat2010": {
+  "id": "https://openalex.org/W4251807571",
+  "title": "Random Data: Analysis and Measurement Procedures",
+  "year": 2010,
+  "cited_by_count": 1934,
+  "open_access": null,
+  "error": null
+ },
+ "brincker2001": {
+  "id": "https://openalex.org/W2055738215",
+  "title": "Modal identification of output-only systems using frequency domain decomposition",
+  "year": 2001,
+  "cited_by_count": 2105,
+  "open_access": null,
+  "error": null
+ },
+ "peeters1999": {
+  "id": "https://openalex.org/W1977220071",
+  "title": "REFERENCE-BASED STOCHASTIC SUBSPACE IDENTIFICATION FOR OUTPUT-ONLY MODAL ANALYSIS",
+  "year": 1999,
+  "cited_by_count": 1767,
+  "open_access": null,
+  "error": null
+ },
+ "brincker2015": {
+  "id": "https://openalex.org/W2491471302",
+  "title": "Introduction to Operational Modal Analysis",
+  "year": 2015,
+  "cited_by_count": 1140,
+  "open_access": null,
+  "error": null
+ },
+ "reynders2012": {
+  "id": "https://openalex.org/W2058084172",
+  "title": "System Identification Methods for (Operational) Modal Analysis: Review and Comparison",
+  "year": 2012,
+  "cited_by_count": 848,
+  "open_access": null,
+  "error": null
+ },
+ "cooley1965": {
+  "id": "https://openalex.org/W2061171222",
+  "title": "An Algorithm for the Machine Calculation of Complex Fourier Series",
+  "year": 1965,
+  "cited_by_count": 17146,
+  "open_access": "https://www.ams.org/mcom/1965-19-090/S0025-5718-1965-0178586-1/S0025-5718-1965-0178586-1.pdf",
+  "error": null
+ },
+ "welch1967": {
+  "id": "https://openalex.org/W2106822551",
+  "title": "The use of fast Fourier transform for the estimation of power spectra: A method based on time averaging over short, modified periodograms",
+  "year": 1967,
+  "cited_by_count": 15046,
+  "open_access": null,
+  "error": null
+ },
+ "shannon1949": {
+  "id": "https://openalex.org/W4252713891",
+  "title": "Communication in the Presence of Noise",
+  "year": 1949,
+  "cited_by_count": 9598,
+  "open_access": null,
+  "error": null
+ },
+ "magalhaes2012": {
+  "id": "https://openalex.org/W2087784802",
+  "title": "Vibration based structural health monitoring of an arch bridge: From automated OMA to damage detection",
+  "year": 2011,
+  "cited_by_count": 747,
+  "open_access": null,
+  "error": null
+ },
+ "harris1978": {
+  "id": "https://openalex.org/W2111460811",
+  "title": "On the use of windows for harmonic analysis with the discrete Fourier transform",
+  "year": 1978,
+  "cited_by_count": 8986,
+  "open_access": null,
+  "error": null
+ },
+ "chen2017": {
+  "id": "https://openalex.org/W2754425417",
+  "title": "Operational modal analysis of an eleven-span concrete bridge subjected to weak ambient excitations",
+  "year": 2017,
+  "cited_by_count": 86,
+  "open_access": null,
+  "error": null
+ },
+ "whelan2009": {
+  "id": "https://openalex.org/W2010810963",
+  "title": "Real-time wireless vibration monitoring for operational modal analysis of an integral abutment highway bridge",
+  "year": 2009,
+  "cited_by_count": 134,
+  "open_access": null,
+  "error": null
+ },
+ "ren2004": {
+  "id": "https://openalex.org/W2105397052",
+  "title": "Experimental and Analytical Modal Analysis of Steel Arch Bridge",
+  "year": 2004,
+  "cited_by_count": 196,
+  "open_access": null,
+  "error": null
+ },
+ "peeters2001": {
+  "id": "https://openalex.org/W2035652711",
+  "title": "One-year monitoring of the Z24-Bridge: environmental effects versus damage events",
+  "year": 2001,
+  "cited_by_count": 1165,
+  "open_access": null,
+  "error": null
+ },
+ "cornwell1999": {
+  "id": "https://openalex.org/W2048152057",
+  "title": "ENVIRONMENTAL VARIABILITY OF MODAL PROPERTIES",
+  "year": 1999,
+  "cited_by_count": 296,
+  "open_access": null,
+  "error": null
+ },
+ "moser2011": {
+  "id": "https://openalex.org/W2031200027",
+  "title": "Environmental effects on the identified natural frequencies of the Dowling Hall Footbridge",
+  "year": 2011,
+  "cited_by_count": 300,
+  "open_access": null,
+  "error": null
+ },
+ "xia2012": {
+  "id": "https://openalex.org/W2023920199",
+  "title": "Temperature effect on vibration properties of civil structures: a literature review and case studies",
+  "year": 2012,
+  "cited_by_count": 360,
+  "open_access": null,
+  "error": null
+ },
+ "cross2013": {
+  "id": "https://openalex.org/W2094460095",
+  "title": "Long-term monitoring and data analysis of the Tamar Bridge",
+  "year": 2012,
+  "cited_by_count": 465,
+  "open_access": "https://ore.exeter.ac.uk/repository/bitstream/10871/19473/1/PDF%2020.pdf",
+  "error": null
+ },
+ "zhou2019": {
+  "id": "https://openalex.org/W2952644710",
+  "title": "Effects of environmental and operational actions on the modal frequency variations of a sea-crossing bridge: A periodicity perspective",
+  "year": 2019,
+  "cited_by_count": 66,
+  "open_access": null,
+  "error": null
+ },
+ "wang2022": {
+  "id": "https://openalex.org/W4291636926",
+  "title": "Eliminating environmental and operational effects on structural modal frequency: A comprehensive review",
+  "year": 2022,
+  "cited_by_count": 139,
+  "open_access": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/stc.3073",
+  "error": null
+ },
+ "kim2003": {
+  "id": "https://openalex.org/W2044080135",
+  "title": "Effect of vehicle weight on natural frequencies of bridges measured from traffic-induced vibration",
+  "year": 2003,
+  "cited_by_count": 119,
+  "open_access": null,
+  "error": null
+ },
+ "chang2014": {
+  "id": "https://openalex.org/W2110198202",
+  "title": "Variability in bridge frequency induced by a parked vehicle",
+  "year": 2014,
+  "cited_by_count": 60,
+  "open_access": null,
+  "error": null
+ },
+ "cantero2017": {
+  "id": "https://openalex.org/W2754868625",
+  "title": "Evolution of bridge frequencies and modes of vibration during truck passage",
+  "year": 2017,
+  "cited_by_count": 117,
+  "open_access": "https://pureadmin.qub.ac.uk/ws/files/135177320/accepted_manuscript.pdf",
+  "error": null
+ },
+ "deraemaeker2008": {
+  "id": "https://openalex.org/W2151191842",
+  "title": "Vibration-based structural health monitoring using output-only measurements under changing environment",
+  "year": 2007,
+  "cited_by_count": 639,
+  "open_access": "https://dipot.ulb.ac.be/dspace/bitstream/2013/66201/4/paper.pdf",
+  "error": null
+ },
+ "gorski2020": {
+  "id": "https://openalex.org/W3035383725",
+  "title": "Variability evaluation of dynamic characteristics of highway steel bridge based on daily traffic-induced vibrations",
+  "year": 2020,
+  "cited_by_count": 37,
+  "open_access": null,
+  "error": null
+ },
+ "soyoz2009": {
+  "id": "https://openalex.org/W1984567329",
+  "title": "Long‐Term Monitoring and Identification of Bridge Structural Parameters",
+  "year": 2008,
+  "cited_by_count": 188,
+  "open_access": "https://doi.org/10.1111/j.1467-8667.2008.00572.x",
+  "error": null
+ },
+ "chang2016truss": {
+  "id": "https://openalex.org/W2398105740",
+  "title": "Modal-parameter identification and vibration-based damage detection of a damaged steel truss bridge",
+  "year": 2016,
+  "cited_by_count": 269,
+  "open_access": null,
+  "error": null
+ },
+ "siriwardane2015": {
+  "id": "https://openalex.org/W1178030730",
+  "title": "Vibration measurement-based simple technique for damage detection of truss bridges: A case study",
+  "year": 2015,
+  "cited_by_count": 51,
+  "open_access": "https://www.sciencedirect.com/science/article/pii/S2213290215000176/pdf",
+  "error": null
+ },
+ "lynch2006": {
+  "id": "https://openalex.org/W2050248078",
+  "title": "A Summary Review of Wireless Sensors and Sensor Networks for Structural Health Monitoring",
+  "year": 2006,
+  "cited_by_count": 1785,
+  "open_access": null,
+  "error": null
+ },
+ "kim2007": {
+  "id": "https://openalex.org/W2105749254",
+  "title": "Health Monitoring of Civil Infrastructures Using Wireless Sensor Networks",
+  "year": 2007,
+  "cited_by_count": 1153,
+  "open_access": null,
+  "error": null
+ },
+ "jang2010": {
+  "id": "https://openalex.org/W2020797024",
+  "title": "Structural health monitoring of a cable-stayed bridge using smart sensor technology: deployment and evaluation",
+  "year": 2010,
+  "cited_by_count": 491,
+  "open_access": null,
+  "error": null
+ },
+ "pakzad2008": {
+  "id": "https://openalex.org/W2098390011",
+  "title": "Design and Implementation of Scalable Wireless Sensor Network for Structural Monitoring",
+  "year": 2008,
+  "cited_by_count": 344,
+  "open_access": null,
+  "error": null
+ },
+ "rice2010": {
+  "id": "https://openalex.org/W2049629393",
+  "title": "Flexible smart sensor framework for autonomous structural health monitoring",
+  "year": 2010,
+  "cited_by_count": 252,
+  "open_access": null,
+  "error": null
+ },
+ "spencer2004": {
+  "id": "https://openalex.org/W2023647137",
+  "title": "Smart sensing technology: opportunities and challenges",
+  "year": 2004,
+  "cited_by_count": 644,
+  "open_access": null,
+  "error": null
+ },
+ "noel2017": {
+  "id": "https://openalex.org/W2604321178",
+  "title": "Structural Health Monitoring Using Wireless Sensor Networks: A Comprehensive Survey",
+  "year": 2017,
+  "cited_by_count": 577,
+  "open_access": "https://doi.org/10.1109/comst.2017.2691551",
+  "error": null
+ },
+ "sofi2022": {
+  "id": "https://openalex.org/W3176075071",
+  "title": "Structural health monitoring using wireless smart sensor network – An overview",
+  "year": 2021,
+  "cited_by_count": 400,
+  "open_access": null,
+  "error": null
+ },
+ "wong2004": {
+  "id": "https://openalex.org/W1976695286",
+  "title": "Instrumentation and health monitoring of cable-supported bridges",
+  "year": 2004,
+  "cited_by_count": 342,
+  "open_access": null,
+  "error": null
+ },
+ "komarizadehasl2024": {
+  "id": "https://openalex.org/W4399139138",
+  "title": "Eigenfrequency analysis of bridges using a smartphone and a novel low-cost accelerometer prototype",
+  "year": 2024,
+  "cited_by_count": 21,
+  "open_access": "https://hdl.handle.net/2117/409200",
+  "error": null
+ },
+ "ribeiro2019": {
+  "id": "https://openalex.org/W2969061532",
+  "title": "Evaluation of low-cost MEMS accelerometers for SHM: frequency and damping identification of civil structures",
+  "year": 2019,
+  "cited_by_count": 80,
+  "open_access": "http://www.scielo.br/pdf/lajss/v16n7/1679-7825-lajss-16-07-e203.pdf",
+  "error": null
+ },
+ "sabato2017": {
+  "id": "https://openalex.org/W2552999262",
+  "title": "Wireless MEMS-Based Accelerometer Sensor Boards for Structural Vibration Monitoring: A Review",
+  "year": 2016,
+  "cited_by_count": 367,
+  "open_access": null,
+  "error": null
+ },
+ "ozdagli2018": {
+  "id": "https://openalex.org/W2794119010",
+  "title": "Low-cost, efficient wireless intelligent sensors (LEWIS) measuring real-time reference-free dynamic displacements",
+  "year": 2018,
+  "cited_by_count": 69,
+  "open_access": null,
+  "error": null
+ },
+ "grimmelsman2020": {
+  "id": "https://openalex.org/W2953448124",
+  "title": "Experimental Evaluation of Low-Cost Accelerometers for Dynamic Characterization of Bridges",
+  "year": 2019,
+  "cited_by_count": 21,
+  "open_access": null,
+  "error": null
+ },
+ "girolami2018": {
+  "id": "https://openalex.org/W2802178703",
+  "title": "Modal Analysis of Structures with Low-cost Embedded Systems",
+  "year": 2018,
+  "cited_by_count": 28,
+  "open_access": null,
+  "error": null
+ },
+ "varanis2018": {
+  "id": "https://openalex.org/W2897788386",
+  "title": "MEMS accelerometers for mechanical vibrations analysis: a comprehensive review with applications",
+  "year": 2018,
+  "cited_by_count": 148,
+  "open_access": null,
+  "error": null
+ },
+ "matarazzo2018": {
+  "id": "https://openalex.org/W2795201691",
+  "title": "Crowdsensing Framework for Monitoring Bridge Vibrations Using Moving Smartphones",
+  "year": 2018,
+  "cited_by_count": 164,
+  "open_access": null,
+  "error": null
+ },
+ "alavi2019": {
+  "id": "https://openalex.org/W2901388551",
+  "title": "An overview of smartphone technology for citizen-centered, real-time and scalable civil infrastructure monitoring",
+  "year": 2018,
+  "cited_by_count": 143,
+  "open_access": null,
+  "error": null
+ },
+ "delgado2018": {
+  "id": "https://openalex.org/W6944155580",
+  "title": "Structural Performance Monitoring Using a Dynamic Data-Driven BIM Environment",
+  "year": 2018,
+  "cited_by_count": 114,
+  "open_access": "https://uwe-repository.worktribe.com/output/868639",
+  "error": null
+ },
+ "boddupalli2019": {
+  "id": "https://openalex.org/W2941325313",
+  "title": "Improved visualization of infrastructure monitoring data using building information modeling",
+  "year": 2019,
+  "cited_by_count": 107,
+  "open_access": null,
+  "error": null
+ },
+ "opoku2021": {
+  "id": "https://openalex.org/W3163698194",
+  "title": "Digital twin application in the construction industry: A literature review",
+  "year": 2021,
+  "cited_by_count": 1033,
+  "open_access": null,
+  "error": null
+ },
+ "jiang2021": {
+  "id": "https://openalex.org/W3186147994",
+  "title": "Digital twin and its implementations in the civil engineering sector",
+  "year": 2021,
+  "cited_by_count": 645,
+  "open_access": "https://discovery.ucl.ac.uk/10131833/1/AUTCON-D-21-00189_R2%20copy.pdf",
+  "error": null
+ },
+ "shim2019": {
+  "id": "https://openalex.org/W2947753446",
+  "title": "Development of a bridge maintenance system for prestressed concrete bridges using 3D digital twin model",
+  "year": 2019,
+  "cited_by_count": 361,
+  "open_access": null,
+  "error": null
+ },
+ "haklay2008": {
+  "id": "https://openalex.org/W1989750313",
+  "title": "OpenStreetMap: User-Generated Street Maps",
+  "year": 2008,
+  "cited_by_count": 3895,
+  "open_access": "https://discovery.ucl.ac.uk/13849/1/13849.pdf",
+  "error": null
+ },
+ "glisic2014": {
+  "id": "https://openalex.org/W1891289698",
+  "title": "Advanced Visualization and Accessibility to Heterogeneous Monitoring Data",
+  "year": 2014,
+  "cited_by_count": 38,
+  "open_access": "https://doi.org/10.1111/mice.12060",
+  "error": null
+ },
+ "gou2021": {
+  "id": "https://openalex.org/W3034368386",
+  "title": "Knowledge Distillation: A Survey",
+  "year": 2021,
+  "cited_by_count": 5784,
+  "open_access": "https://arxiv.org/pdf/2006.05525",
+  "error": null
+ },
+ "hsieh2023": {
+  "id": "https://openalex.org/W4385571011",
+  "title": "Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes",
+  "year": 2023,
+  "cited_by_count": 1004,
+  "open_access": "https://aclanthology.org/2023.findings-acl.507.pdf",
+  "error": null
+ },
+ "flah2021": {
+  "id": "https://openalex.org/W3045530378",
+  "title": "Machine Learning Algorithms in Civil Structural Health Monitoring: A Systematic Review",
+  "year": 2020,
+  "cited_by_count": 634,
+  "open_access": null,
+  "error": null
+ },
+ "ray2022": {
+  "id": "https://openalex.org/W3216221236",
+  "title": "A review on TinyML: State-of-the-art and prospects",
+  "year": 2021,
+  "cited_by_count": 698,
+  "open_access": "https://www.sciencedirect.com/science/article/pii/S1319157821003335/pdf",
+  "error": null
+ },
+ "west2022": {
+  "id": "https://openalex.org/W3207166518",
+  "title": "Symbolic Knowledge Distillation: from General Language Models to Commonsense Models",
+  "year": 2022,
+  "cited_by_count": 349,
+  "open_access": "https://aclanthology.org/2022.naacl-main.341.pdf",
+  "error": null
+ },
+ "gavina2017": {
+  "id": "https://openalex.org/W2730865440",
+  "title": "Wireless Smart Sensor Network System Using SmartBridge Sensor Nodes for Structural Health Monitoring of Existing Concrete Bridges",
+  "year": 2017,
+  "cited_by_count": 8,
+  "open_access": "https://iopscience.iop.org/article/10.1088/1757-899X/216/1/012050/pdf",
+  "error": null
+ },
+ "zinno2022": {
+  "id": "https://openalex.org/W4292261601",
+  "title": "Artificial Intelligence and Structural Health Monitoring of Bridges: A Review of the State-of-the-Art",
+  "year": 2022,
+  "cited_by_count": 211,
+  "open_access": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/09858154.pdf",
+  "error": null
+ },
+ "payawal2017": {
+  "id": "https://openalex.org/W2744945782",
+  "title": "Data calibration of the actual versus the theoretical micro electro mechanical systems (MEMS) based accelerometer reading through remote monitoring of Padre Jacinto Zamora Flyover",
+  "year": 2017,
+  "cited_by_count": 2,
+  "open_access": null,
+  "error": null
+ },
+ "saka2023": {
+  "id": "https://openalex.org/W4313457971",
+  "title": "Conversational artificial intelligence in the AEC industry: A review of present status, challenges and opportunities",
+  "year": 2023,
+  "cited_by_count": 222,
+  "open_access": "https://doi.org/10.1016/j.aei.2022.101869",
+  "error": null
+ },
+ "oecd2024": {
+  "id": "https://openalex.org/W4396583449",
+  "title": "Economic Outlook for Southeast Asia, China and India 2024: Developing amid Disaster Risks",
+  "year": 2024,
+  "cited_by_count": 20,
+  "open_access": null,
+  "error": null
+ },
+ "richey2005": {
+  "id": "https://openalex.org/W2022538546",
+  "title": "Developmental research methods: Creating knowledge from instructional design and development practice",
+  "year": 2005,
+  "cited_by_count": 551,
+  "open_access": null,
+  "error": null
+ },
+ "adarne2024": {
+  "id": "https://openalex.org/W4402480039",
+  "title": "Regional impacts of natural disasters on road bridges in the Philippines",
+  "year": 2024,
+  "cited_by_count": 1,
+  "open_access": "https://api.taylorfrancis.com/content/chapters/oa-edit/download?identifierName=doi&identifierValue=10.1201/9781003483755-359&type=chapterpdf",
+  "error": null
+ },
+ "boothroyd2021": {
+  "id": "https://openalex.org/W3119573636",
+  "title": "National-scale assessment of decadal river migration at critical bridge infrastructure in the Philippines",
+  "year": 2021,
+  "cited_by_count": 41,
+  "open_access": "https://www.sciencedirect.com/science/article/pii/S0048969720379912",
+  "error": null
+ },
+ "fawad2024": {
+  "id": "https://openalex.org/W4391248733",
+  "title": "Integration of Bridge Health Monitoring System With Augmented Reality Application Developed Using 3D Game Engine–Case Study",
+  "year": 2024,
+  "cited_by_count": 42,
+  "open_access": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10415025.pdf",
+  "error": null
+ },
+ "fang2025": {
+  "id": "https://openalex.org/W4416383678",
+  "title": "Knowledge distillation and dataset distillation of large language models: emerging trends, challenges, and future directions",
+  "year": 2025,
+  "cited_by_count": 133,
+  "open_access": "https://link.springer.com/content/pdf/10.1007/s10462-025-11423-3.pdf",
+  "error": null
+ },
+ "nadas2025": {
+  "id": "https://openalex.org/W4412444947",
+  "title": "Synthetic Data Generation Using Large Language Models: Advances in Text and Code",
+  "year": 2025,
+  "cited_by_count": 235,
+  "open_access": "https://doi.org/10.1109/access.2025.3589503",
+  "error": null
+ },
+ "kim2021dataset": {
+  "id": "https://openalex.org/W3159425505",
+  "title": "Ambient and Vehicle-Induced Vibration Data of a Steel Truss Bridge Subject to Artificial Damage",
+  "year": 2021,
+  "cited_by_count": 94,
+  "open_access": null,
+  "error": null
+ },
+ "richey2007": {
+  "id": "https://openalex.org/W4238451527",
+  "title": "Design and Development Research: Methods, Strategies, and Issues",
+  "year": 2014,
+  "cited_by_count": 713,
+  "open_access": null,
+  "error": null
+ }
+}

@@ -1,0 +1,218 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-29T05:17:20",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "Claude Build Prototype.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+            "items": [
+                {
+                    "description": "Footprint M2",
+                    "pos": {
+                        "x": 106.68,
+                        "y": 114.3
+                    },
+                    "uuid": "0054da76-1834-4ba4-8186-78caaa3f6bf2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 92.71,
+                        "y": 139.7
+                    },
+                    "uuid": "18209e72-17af-4ab9-8469-eaa82f1330a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 91.44
+                    },
+                    "uuid": "1882218e-fe47-4d6f-9cef-065cedfe7f23"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+            "items": [
+                {
+                    "description": "Footprint M3",
+                    "pos": {
+                        "x": 96.52,
+                        "y": 134.62
+                    },
+                    "uuid": "31d5bcea-910c-4331-a6c8-da881c2e7064"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 106.68,
+                        "y": 91.44
+                    },
+                    "uuid": "48d7310c-cbd8-4081-9848-f016b43fb2e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+            "items": [
+                {
+                    "description": "Footprint M1",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 104.14
+                    },
+                    "uuid": "6f96b65e-9802-4ecc-a8d4-cc6d7b45a09e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 83.82,
+                        "y": 91.44
+                    },
+                    "uuid": "d7da36c6-52a0-4bd4-a6b4-384a2f84a3a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 73.66,
+                        "y": 96.52
+                    },
+                    "uuid": "e8e5ea49-e6cc-4d9b-9d0b-2be0f8a69456"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 109.22,
+                        "y": 96.52
+                    },
+                    "uuid": "f14e862b-aa6b-4873-b59d-6ca0eb31140f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+            "items": [
+                {
+                    "description": "Footprint JP1",
+                    "pos": {
+                        "x": 95.25,
+                        "y": 93.98
+                    },
+                    "uuid": "1a4b5c00-ff23-45bd-895c-34d11f5cd7e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 78.74,
+                        "y": 100.35
+                    },
+                    "uuid": "48006098-5d86-4e38-ab7f-1071c8f3e377"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 104.14,
+                        "y": 100.35
+                    },
+                    "uuid": "e8f50a53-079d-4803-99b9-1880cc6f5ff8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        }
+    ]
+}

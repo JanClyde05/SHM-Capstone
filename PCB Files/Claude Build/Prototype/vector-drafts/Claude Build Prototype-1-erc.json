@@ -1,0 +1,293 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T20:03:28",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/f05cd018-9fde-4af1-98ff-e5070713160c",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [Conn_01x07]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 0.6096
+                            },
+                            "uuid": "5e4b79ff-573f-43ea-82d0-40fc3e9304e8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [Conn_01x05]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 0.9652
+                            },
+                            "uuid": "67e4ee83-5f37-40ec-a661-a66c04824775"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [Conn_01x04]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 1.27
+                            },
+                            "uuid": "f21d7518-99dd-49fc-827a-1baa7b9a97d4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C_Polarized]",
+                            "pos": {
+                                "x": 0.6096,
+                                "y": 1.7526
+                            },
+                            "uuid": "27ab846d-ed27-462a-b715-4066e7c2f50b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol TP1 [TestPoint]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 1.7526
+                            },
+                            "uuid": "20b6429c-41da-46ea-8aae-f57fa5435647"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol J4 [Conn_01x05]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.5842
+                            },
+                            "uuid": "b82b744f-c4e9-4eca-b3d5-c7102ad320e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol J5 [Conn_01x03]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.9144
+                            },
+                            "uuid": "d6180d58-2f26-40ce-9a78-18ffe8fc009e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol J6 [Conn_01x02]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.27
+                            },
+                            "uuid": "86055005-13aa-4f5e-ad7f-7fd0e3ee3fad"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol TP2 [TestPoint]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.7526
+                            },
+                            "uuid": "4aed214a-c333-4cdc-87b6-b4a2f03c259f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol TP3 [TestPoint]",
+                            "pos": {
+                                "x": 1.397,
+                                "y": 1.7526
+                            },
+                            "uuid": "a3867073-f869-466e-81d0-8034e3a37f53"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [R]",
+                            "pos": {
+                                "x": 1.4097,
+                                "y": 0.9144
+                            },
+                            "uuid": "7db51555-08db-4ad0-9f7f-4a5fa61a2711"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol R2 [R]",
+                            "pos": {
+                                "x": 1.4097,
+                                "y": 1.0414
+                            },
+                            "uuid": "9b626c8c-80f7-4069-a57e-809c37195313"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol D1 [LED]",
+                            "pos": {
+                                "x": 1.5367,
+                                "y": 0.9144
+                            },
+                            "uuid": "5c10c52f-1d5b-4330-8b44-38477f5226be"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol D2 [LED]",
+                            "pos": {
+                                "x": 1.5367,
+                                "y": 1.0414
+                            },
+                            "uuid": "7f3b7450-e714-4ae5-b22f-2a6ff5bda550"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol M1 [Conn_01x05]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 0.6096
+                            },
+                            "uuid": "18c6cc4e-9ee8-4f25-8b70-a4aeababba67"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol M2 [Conn_01x05]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 0.9398
+                            },
+                            "uuid": "75fd162e-7830-4a4f-9c71-0ba7ab4fc8f1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Proto_Etch'",
+                    "items": [
+                        {
+                            "description": "Symbol M3 [Conn_01x05]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 1.27
+                            },
+                            "uuid": "b1cb66ac-0e85-4d05-a9ee-26e01a3d4940"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                }
+            ]
+        }
+    ],
+    "source": "Claude Build Prototype-1.kicad_sch"
+}

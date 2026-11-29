@@ -1,0 +1,52 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.6,
+        "min_track_width": 1.0,
+        "min_via_diameter": 2.0,
+        "min_through_hole_diameter": 0.9,
+        "min_via_annular_width": 0.4,
+        "min_copper_edge_clearance": 2.0,
+        "min_hole_clearance": 0.5
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.6,
+        "track_width": 1.2,
+        "via_diameter": 2.2,
+        "via_drill": 1.0,
+        "wire_width": 6,
+        "bus_width": 12
+      },
+      {
+        "name": "Power",
+        "clearance": 0.6,
+        "track_width": 1.5,
+        "via_diameter": 2.2,
+        "via_drill": 1.0,
+        "wire_width": 6,
+        "bus_width": 12
+      }
+    ],
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3V3"
+      }
+    ]
+  }
+}

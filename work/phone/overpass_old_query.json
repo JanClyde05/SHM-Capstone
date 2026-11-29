@@ -1,0 +1,337 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-28T10:22:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 29170545,
+  "bounds": {
+    "minlat": 17.6137318,
+    "minlon": 121.6816507,
+    "maxlat": 17.6150167,
+    "maxlon": 121.6912018
+  },
+  "geometry": [
+    { "lat": 17.6137318, "lon": 121.6912018 },
+    { "lat": 17.6150167, "lon": 121.6816507 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "designation": "national_primary_road",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "40",
+    "maxweight": "18",
+    "name": "Cagayan-Apayao Road",
+    "nat_name": "Cagayan-Apayao Road",
+    "note": "Bridge-specific attributes are in the bridge polygon. Ref: osm.org/wiki/Key:bridge#Bridge_properties",
+    "ref": "51",
+    "source": "http://www.tuguegaraocity.gov.ph/wowtug.html",
+    "wikidata": "Q2397585"
+  }
+},
+{
+  "type": "way",
+  "id": 248411680,
+  "bounds": {
+    "minlat": 17.6178114,
+    "minlon": 121.6807592,
+    "maxlat": 17.6180594,
+    "maxlon": 121.6807644
+  },
+  "geometry": [
+    { "lat": 17.6178114, "lon": 121.6807644 },
+    { "lat": 17.6180594, "lon": 121.6807592 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "bridge:name": "Carag Bridge",
+    "designation": "national_tertiary_road",
+    "highway": "secondary",
+    "lanes": "4",
+    "layer": "1",
+    "maxspeed": "50",
+    "name": "Cagayan-Apayao Road"
+  }
+},
+{
+  "type": "way",
+  "id": 248411681,
+  "bounds": {
+    "minlat": 17.6247977,
+    "minlon": 121.6808347,
+    "maxlat": 17.6250521,
+    "maxlon": 121.6808380
+  },
+  "geometry": [
+    { "lat": 17.6247977, "lon": 121.6808380 },
+    { "lat": 17.6250521, "lon": 121.6808347 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "bridge:name": "Caraguian Br.",
+    "designation": "national_tertiary_road",
+    "highway": "secondary",
+    "lanes": "4",
+    "layer": "1",
+    "maxspeed": "50",
+    "name": "Cagayan-Apayao Road"
+  }
+},
+{
+  "type": "way",
+  "id": 248413846,
+  "bounds": {
+    "minlat": 17.6325170,
+    "minlon": 121.6804632,
+    "maxlat": 17.6329387,
+    "maxlon": 121.6805939
+  },
+  "geometry": [
+    { "lat": 17.6325170, "lon": 121.6804632 },
+    { "lat": 17.6329387, "lon": 121.6805939 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "bridge:name": "Lingu Bridge",
+    "designation": "national_tertiary_road",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "50",
+    "name": "Cagayan-Apayao Road"
+  }
+},
+{
+  "type": "way",
+  "id": 641335530,
+  "bounds": {
+    "minlat": 17.6280448,
+    "minlon": 121.6808402,
+    "maxlat": 17.6280601,
+    "maxlon": 121.6809413
+  },
+  "geometry": [
+    { "lat": 17.6280448, "lon": 121.6809413 },
+    { "lat": 17.6280601, "lon": 121.6808402 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "track",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 641335532,
+  "bounds": {
+    "minlat": 17.6305078,
+    "minlon": 121.6806945,
+    "maxlat": 17.6305333,
+    "maxlon": 121.6809145
+  },
+  "geometry": [
+    { "lat": 17.6305078, "lon": 121.6809145 },
+    { "lat": 17.6305333, "lon": 121.6806945 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "service",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 838139337,
+  "bounds": {
+    "minlat": 17.6397263,
+    "minlon": 121.6822468,
+    "maxlat": 17.6397330,
+    "maxlon": 121.6823481
+  },
+  "geometry": [
+    { "lat": 17.6397330, "lon": 121.6822468 },
+    { "lat": 17.6397263, "lon": 121.6823481 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "construction": "secondary",
+    "highway": "construction",
+    "layer": "1",
+    "name": "Tuguegarao-Solana Diversion Road"
+  }
+},
+{
+  "type": "way",
+  "id": 839227124,
+  "bounds": {
+    "minlat": 17.6119339,
+    "minlon": 121.6791911,
+    "maxlat": 17.6119691,
+    "maxlon": 121.6793098
+  },
+  "geometry": [
+    { "lat": 17.6119691, "lon": 121.6791911 },
+    { "lat": 17.6119339, "lon": 121.6793098 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "fixme": "name",
+    "highway": "residential",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 839278325,
+  "bounds": {
+    "minlat": 17.6050562,
+    "minlon": 121.6787218,
+    "maxlat": 17.6050716,
+    "maxlon": 121.6789417
+  },
+  "geometry": [
+    { "lat": 17.6050562, "lon": 121.6789417 },
+    { "lat": 17.6050716, "lon": 121.6787218 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "residential",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1013418602,
+  "bounds": {
+    "minlat": 17.6136862,
+    "minlon": 121.6816447,
+    "maxlat": 17.6150612,
+    "maxlon": 121.6912076
+  },
+  "geometry": [
+    { "lat": 17.6150612, "lon": 121.6816573 },
+    { "lat": 17.6137714, "lon": 121.6912076 },
+    { "lat": 17.6137318, "lon": 121.6912018 },
+    { "lat": 17.6136862, "lon": 121.6911950 },
+    { "lat": 17.6149761, "lon": 121.6816447 },
+    { "lat": 17.6150167, "lon": 121.6816507 },
+    { "lat": 17.6150612, "lon": 121.6816573 }
+  ],
+  "tags": {
+    "bridge:structure": "truss",
+    "is_in": "Buntun;Tuguegarao City",
+    "layer": "1",
+    "length": "1103",
+    "man_made": "bridge",
+    "material": "steel",
+    "name": "Buntun Bridge",
+    "operator": "Cagayan 3rd District Engineering Office",
+    "ref": "B01926LZ",
+    "source": "DPWH-RBI",
+    "start_date": "1970",
+    "width": "9.6"
+  }
+},
+{
+  "type": "way",
+  "id": 1288639409,
+  "bounds": {
+    "minlat": 17.6108721,
+    "minlon": 121.6788907,
+    "maxlat": 17.6108902,
+    "maxlon": 121.6790138
+  },
+  "geometry": [
+    { "lat": 17.6108721, "lon": 121.6790138 },
+    { "lat": 17.6108902, "lon": 121.6788907 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "residential",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1288639441,
+  "bounds": {
+    "minlat": 17.6178094,
+    "minlon": 121.6806700,
+    "maxlat": 17.6180612,
+    "maxlon": 121.6808431
+  },
+  "geometry": [
+    { "lat": 17.6178114, "lon": 121.6807644 },
+    { "lat": 17.6178132, "lon": 121.6808431 },
+    { "lat": 17.6180612, "lon": 121.6808370 },
+    { "lat": 17.6180594, "lon": 121.6807592 },
+    { "lat": 17.6180575, "lon": 121.6806700 },
+    { "lat": 17.6178094, "lon": 121.6806761 },
+    { "lat": 17.6178114, "lon": 121.6807644 }
+  ],
+  "tags": {
+    "bridge:structure": "truss",
+    "is_in": "Maddarulug;Solana",
+    "layer": "1",
+    "length": "22",
+    "man_made": "bridge",
+    "material": "steel",
+    "name": "Carag Bridge",
+    "operator": "Cagayan 3rd District Engineering Office",
+    "ref": "B01927LZ",
+    "source": "DPWH-RBI",
+    "start_date": "1962",
+    "width": "8.65"
+  }
+},
+{
+  "type": "way",
+  "id": 1490605812,
+  "bounds": {
+    "minlat": 17.6397330,
+    "minlon": 121.6984588,
+    "maxlat": 17.6414021,
+    "maxlon": 121.7037132
+  },
+  "geometry": [
+    { "lat": 17.6414021, "lon": 121.6984588 },
+    { "lat": 17.6397330, "lon": 121.7037132 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "construction": "primary",
+    "highway": "construction",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1490605814,
+  "bounds": {
+    "minlat": 17.6396570,
+    "minlon": 121.6984186,
+    "maxlat": 17.6413356,
+    "maxlon": 121.7036956
+  },
+  "geometry": [
+    { "lat": 17.6413356, "lon": 121.6984186 },
+    { "lat": 17.6396570, "lon": 121.7036956 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "unclassified",
+    "layer": "1",
+    "material": "steel",
+    "note": "Temporary bridge while actual bridge is being constructed"
+  }
+}
+
+  ]
+}

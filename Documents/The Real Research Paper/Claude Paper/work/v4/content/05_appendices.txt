@@ -1,0 +1,144 @@
+@appendices APPENDICES
+
+@h2 Appendix A. Field Data Sheet
+
+One sheet is filled in for every session on the bridge. The session frequencies are copied from the application after the session is saved.
+
+@apptable A1 | Field data sheet for one measurement session
+@grid
+@cols 2.60,3.45
+@size 10.5
+@align l,l
+Item | Entry
+Bridge and span number |
+Station (distance from the Tuguegarao end, in meters) |
+Date and time of start |
+Direction of the X arrow and of the Y arrow |
+Way of fixing the device |
+Weather and air temperature |
+Result of the pre-check (passed or failed) |
+Light vehicles counted in 10 minutes |
+Trucks and buses counted in 10 minutes |
+Traffic group (light, moderate or heavy) |
+Number of valid windows out of ten |
+Session frequency, X direction (Hz) |
+Session frequency, Y direction (Hz) |
+Session frequency, Z direction (Hz) |
+Largest difference among the three sensors (Hz) |
+Unusual events and remarks |
+Names of the persons who measured and counted |
+@endtable
+
+@pagebreak
+
+@h2 Appendix B. Bench Test Data Sheet
+
+One line is filled in for every bench session. The reference frequency is the frequency set on the function generator and confirmed with the oscilloscope.
+
+@apptable B1 | Bench test data sheet
+@grid
+@cols 1.05,0.85,1.45,1.25,1.45
+@size 10.5
+@align c,c,c,c,c
+Reference frequency (Hz) | Session | Measured session frequency (Hz) | Percent error (%) | CV of the ten windows (%)
+2 | 1 | | |
+2 | 2 | | |
+2 | 3 | | |
+5 | 1 | | |
+5 | 2 | | |
+5 | 3 | | |
+10 | 1 | | |
+10 | 2 | | |
+10 | 3 | | |
+15 | 1 | | |
+15 | 2 | | |
+15 | 3 | | |
+18 | 1 | | |
+18 | 2 | | |
+18 | 3 | | |
+@endtable
+
+@pagebreak
+
+@h2 Appendix C. List of Parts and Cost of One Device
+
+The quantities are those of the circuit board designed for the study. The prices will be filled in from the receipts.
+
+@apptable C1 | Parts of one monitoring device and their cost
+@grid
+@cols 2.75,0.80,1.20,1.30
+@size 10.5
+@align l,c,c,c
+Part | Quantity | Unit price (₱) | Amount (₱)
+ESP32-S3-WROOM-1-N16R8 microcontroller module | 1 | |
+ADXL335 accelerometer | 3 | |
+ADS131M04 analog-to-digital converter | 3 | |
+AP2112K-3.3 voltage regulator | 2 | |
+USB-C socket, 16 contacts | 1 | |
+USBLC6-2SC6 protection part for the USB lines | 1 | |
+Resettable fuse, 0.75 A | 1 | |
+Capacitors, seven values | 34 | |
+Resistors, seven values | 34 | |
+Light-emitting diodes | 3 | |
+Push buttons | 2 | |
+Circuit board, fabrication | 1 | |
+Enclosure: printing plastic and three M3 screws | 1 set | |
+USB-C cable | 1 | |
+Power bank | 1 | |
+Total cost of one device | | |
+@endtable
+
+@pagebreak
+
+@h2 Appendix D. Letter of Request to the DPWH
+
+[[Insert here the signed letter of request to the District Engineer of the DPWH Cagayan Third District Engineering Office, the endorsement of the college, and the written reply of the office.]]
+
+@pagebreak
+
+@h2 Appendix E. Commands Understood by the Assistant
+
+The assistant of the application recognizes the kinds of request listed below. These are the commands for which the teacher model will write the training sentences.
+
+@apptable E1 | Requests that the assistant of the application recognizes
+@cols 3.00,3.05
+@size 10.5
+@align l,l
+What the user asks | What the assistant does
+Open the twin, the records, the settings or the guide | Changes the screen
+Top view, side view, deck view, show the whole bridge, zoom to the station | Moves the view of the 3D model
+Move the device to mid-span, to a distance, to a span or to a percent of the length | Sets the station and says if it is over a pier
+Check the sensors; start recording; stop recording | Runs the pre-check, the start or the stop of the device
+Run a session for me | Runs the pre-check, starts the recording, reports after minutes 1, 5 and 9, then asks for the count of vehicles
+Add one vehicle; add three trucks; minus one; set the count to a number; how many vehicles | Keeps the tally of vehicles
+Save; save with a number of vehicles | Completes the session and copies it to the records of the phone
+What is the status; how much time is left | Reads the state of the device
+What is the result; explain it; is it normal | Reads the last session and the reading for an engineer
+Use the simulated device; use the real device; run faster; real time | Changes the source of the numbers
+Find bridges near me; use Buntun Bridge; refresh the map | Does the work of the site screen
+Export the records | Makes the table file of the records
+Stop listening; be quiet; say that again | Controls the assistant itself
+Any other question | Answers from the notes of the project, or says that it has no note on the matter
+@endtable
+
+@pagebreak
+
+@h2 Appendix F. Sample Computations
+
+The numbers in this appendix are assumed. They only show how the quantities of Section 3.9 are computed.
+
+**Percent error.** If the function generator is set to 5.00 Hz and the device reports a session frequency of 5.02 Hz, then by Equation {e:error} the percent error is $E = \left| 5.02 - 5.00 \right| / 5.00 \times 100 = 0.40\%$.
+
+**Mean and standard deviation.** Suppose that five sessions in one traffic group give 1.72, 1.75, 1.70, 1.73 and 1.74 Hz. Their sum is 8.64 Hz, so the mean is $\bar{f} = 8.64 / 5 = 1.728$ Hz. The differences from the mean are −0.008, 0.022, −0.028, 0.002 and 0.012 Hz, and the sum of their squares is 0.00148. The standard deviation is $s = \sqrt{0.00148 / 4} = 0.0192$ Hz.
+
+**Coefficient of variation.** By Equation {e:cv}, $\text{CV} = 0.0192 / 1.728 \times 100 = 1.11\%$.
+
+**Baseline band.** By Equation {e:band}, $f_L = 1.728 - 2 \times 0.0192 = 1.690$ Hz and $f_U = 1.728 + 2 \times 0.0192 = 1.766$ Hz.
+
+**Percent change.** If a later session gives 1.65 Hz, then by Equation {e:change}, $P = (1.65 - 1.728) / 1.728 \times 100 = -4.5\%$. The reading is below the lower limit of 1.690 Hz, so it is marked for review by an engineer.
+
+@pagebreak
+
+@h2 Appendix G. Schematic Diagram of the Device
+
+@appfigure G1 | fig_schematic_rotated.png | width=5.1 | Schematic diagram of the monitoring device, enlarged and turned a quarter turn (the same drawing as in {f:schematic})

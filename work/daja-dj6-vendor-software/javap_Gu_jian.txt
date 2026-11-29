@@ -1,0 +1,1010 @@
+Compiled from "Gu_jian.java"
+public class examples.Gu_jian extends javax.swing.JFrame {
+  int jin_du;
+
+  private javax.swing.JButton jButton1;
+
+  private javax.swing.JComboBox<java.lang.String> jComboBox1;
+
+  private javax.swing.JLabel jLabel1;
+
+  private javax.swing.JProgressBar jProgressBar1;
+
+  public examples.Gu_jian();
+    Code:
+       0: aload_0
+       1: invokespecial #5                  // Method javax/swing/JFrame."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: putfield      #6                  // Field jin_du:I
+       9: aload_0
+      10: invokespecial #7                  // Method initComponents:()V
+      13: return
+
+  private void initComponents();
+    Code:
+       0: aload_0
+       1: new           #8                  // class javax/swing/JButton
+       4: dup
+       5: invokespecial #9                  // Method javax/swing/JButton."<init>":()V
+       8: putfield      #1                  // Field jButton1:Ljavax/swing/JButton;
+      11: aload_0
+      12: new           #10                 // class javax/swing/JComboBox
+      15: dup
+      16: invokespecial #11                 // Method javax/swing/JComboBox."<init>":()V
+      19: putfield      #12                 // Field jComboBox1:Ljavax/swing/JComboBox;
+      22: aload_0
+      23: new           #13                 // class javax/swing/JLabel
+      26: dup
+      27: invokespecial #14                 // Method javax/swing/JLabel."<init>":()V
+      30: putfield      #15                 // Field jLabel1:Ljavax/swing/JLabel;
+      33: aload_0
+      34: new           #16                 // class javax/swing/JProgressBar
+      37: dup
+      38: invokespecial #17                 // Method javax/swing/JProgressBar."<init>":()V
+      41: putfield      #2                  // Field jProgressBar1:Ljavax/swing/JProgressBar;
+      44: aload_0
+      45: iconst_3
+      46: invokevirtual #19                 // Method setDefaultCloseOperation:(I)V
+      49: aload_0
+      50: ldc           #20                 // String UP
+      52: invokevirtual #21                 // Method setTitle:(Ljava/lang/String;)V
+      55: aload_0
+      56: new           #22                 // class examples/Gu_jian$1
+      59: dup
+      60: aload_0
+      61: invokespecial #23                 // Method examples/Gu_jian$1."<init>":(Lexamples/Gu_jian;)V
+      64: invokevirtual #24                 // Method addWindowListener:(Ljava/awt/event/WindowListener;)V
+      67: aload_0
+      68: getfield      #1                  // Field jButton1:Ljavax/swing/JButton;
+      71: ldc           #25                 // String ??
+      73: invokevirtual #26                 // Method javax/swing/JButton.setText:(Ljava/lang/String;)V
+      76: aload_0
+      77: getfield      #1                  // Field jButton1:Ljavax/swing/JButton;
+      80: new           #27                 // class examples/Gu_jian$2
+      83: dup
+      84: aload_0
+      85: invokespecial #28                 // Method examples/Gu_jian$2."<init>":(Lexamples/Gu_jian;)V
+      88: invokevirtual #29                 // Method javax/swing/JButton.addActionListener:(Ljava/awt/event/ActionListener;)V
+      91: aload_0
+      92: getfield      #12                 // Field jComboBox1:Ljavax/swing/JComboBox;
+      95: new           #30                 // class javax/swing/DefaultComboBoxModel
+      98: dup
+      99: bipush        15
+     101: anewarray     #31                 // class java/lang/String
+     104: dup
+     105: iconst_0
+     106: ldc           #32                 // String K6
+     108: aastore
+     109: dup
+     110: iconst_1
+     111: ldc           #33                 // String JL1
+     113: aastore
+     114: dup
+     115: iconst_2
+     116: ldc           #34                 // String JL1_S
+     118: aastore
+     119: dup
+     120: iconst_3
+     121: ldc           #35                 // String JL2
+     123: aastore
+     124: dup
+     125: iconst_4
+     126: ldc           #36                 // String JL3
+     128: aastore
+     129: dup
+     130: iconst_5
+     131: ldc           #37                 // String JL3_S
+     133: aastore
+     134: dup
+     135: bipush        6
+     137: ldc           #38                 // String JL4
+     139: aastore
+     140: dup
+     141: bipush        7
+     143: ldc           #39                 // String JL4_S
+     145: aastore
+     146: dup
+     147: bipush        8
+     149: ldc           #40                 // String L1
+     151: aastore
+     152: dup
+     153: bipush        9
+     155: ldc           #41                 // String L1_S
+     157: aastore
+     158: dup
+     159: bipush        10
+     161: ldc           #42                 // String L3
+     163: aastore
+     164: dup
+     165: bipush        11
+     167: ldc           #43                 // String Z2
+     169: aastore
+     170: dup
+     171: bipush        12
+     173: ldc           #44                 // String Z3
+     175: aastore
+     176: dup
+     177: bipush        13
+     179: ldc           #45                 // String Z4
+     181: aastore
+     182: dup
+     183: bipush        14
+     185: ldc           #46                 // String
+     187: aastore
+     188: invokespecial #47                 // Method javax/swing/DefaultComboBoxModel."<init>":([Ljava/lang/Object;)V
+     191: invokevirtual #48                 // Method javax/swing/JComboBox.setModel:(Ljavax/swing/ComboBoxModel;)V
+     194: aload_0
+     195: getfield      #15                 // Field jLabel1:Ljavax/swing/JLabel;
+     198: ldc           #49                 // String ????
+     200: invokevirtual #50                 // Method javax/swing/JLabel.setText:(Ljava/lang/String;)V
+     203: new           #51                 // class javax/swing/GroupLayout
+     206: dup
+     207: aload_0
+     208: invokevirtual #52                 // Method getContentPane:()Ljava/awt/Container;
+     211: invokespecial #53                 // Method javax/swing/GroupLayout."<init>":(Ljava/awt/Container;)V
+     214: astore_1
+     215: aload_0
+     216: invokevirtual #52                 // Method getContentPane:()Ljava/awt/Container;
+     219: aload_1
+     220: invokevirtual #54                 // Method java/awt/Container.setLayout:(Ljava/awt/LayoutManager;)V
+     223: aload_1
+     224: aload_1
+     225: getstatic     #55                 // Field javax/swing/GroupLayout$Alignment.LEADING:Ljavax/swing/GroupLayout$Alignment;
+     228: invokevirtual #56                 // Method javax/swing/GroupLayout.createParallelGroup:(Ljavax/swing/GroupLayout$Alignment;)Ljavax/swing/GroupLayout$ParallelGroup;
+     231: aload_1
+     232: invokevirtual #57                 // Method javax/swing/GroupLayout.createSequentialGroup:()Ljavax/swing/GroupLayout$SequentialGroup;
+     235: bipush        66
+     237: bipush        66
+     239: bipush        66
+     241: invokevirtual #58                 // Method javax/swing/GroupLayout$SequentialGroup.addGap:(III)Ljavax/swing/GroupLayout$SequentialGroup;
+     244: aload_0
+     245: getfield      #15                 // Field jLabel1:Ljavax/swing/JLabel;
+     248: invokevirtual #59                 // Method javax/swing/GroupLayout$SequentialGroup.addComponent:(Ljava/awt/Component;)Ljavax/swing/GroupLayout$SequentialGroup;
+     251: getstatic     #60                 // Field javax/swing/LayoutStyle$ComponentPlacement.RELATED:Ljavax/swing/LayoutStyle$ComponentPlacement;
+     254: bipush        72
+     256: sipush        32767
+     259: invokevirtual #62                 // Method javax/swing/GroupLayout$SequentialGroup.addPreferredGap:(Ljavax/swing/LayoutStyle$ComponentPlacement;II)Ljavax/swing/GroupLayout$SequentialGroup;
+     262: aload_1
+     263: getstatic     #55                 // Field javax/swing/GroupLayout$Alignment.LEADING:Ljavax/swing/GroupLayout$Alignment;
+     266: iconst_0
+     267: invokevirtual #63                 // Method javax/swing/GroupLayout.createParallelGroup:(Ljavax/swing/GroupLayout$Alignment;Z)Ljavax/swing/GroupLayout$ParallelGroup;
+     270: aload_0
+     271: getfield      #1                  // Field jButton1:Ljavax/swing/JButton;
+     274: iconst_m1
+     275: iconst_m1
+     276: sipush        32767
+     279: invokevirtual #64                 // Method javax/swing/GroupLayout$ParallelGroup.addComponent:(Ljava/awt/Component;III)Ljavax/swing/GroupLayout$ParallelGroup;
+     282: aload_0
+     283: getfield      #12                 // Field jComboBox1:Ljavax/swing/JComboBox;
+     286: bipush        -2
+     288: sipush        164
+     291: bipush        -2
+     293: invokevirtual #64                 // Method javax/swing/GroupLayout$ParallelGroup.addComponent:(Ljava/awt/Component;III)Ljavax/swing/GroupLayout$ParallelGroup;
+     296: invokevirtual #65                 // Method javax/swing/GroupLayout$SequentialGroup.addGroup:(Ljavax/swing/GroupLayout$Group;)Ljavax/swing/GroupLayout$SequentialGroup;
+     299: bipush        50
+     301: bipush        50
+     303: bipush        50
+     305: invokevirtual #58                 // Method javax/swing/GroupLayout$SequentialGroup.addGap:(III)Ljavax/swing/GroupLayout$SequentialGroup;
+     308: invokevirtual #66                 // Method javax/swing/GroupLayout$ParallelGroup.addGroup:(Ljavax/swing/GroupLayout$Group;)Ljavax/swing/GroupLayout$ParallelGroup;
+     311: aload_0
+     312: getfield      #2                  // Field jProgressBar1:Ljavax/swing/JProgressBar;
+     315: iconst_m1
+     316: iconst_m1
+     317: sipush        32767
+     320: invokevirtual #64                 // Method javax/swing/GroupLayout$ParallelGroup.addComponent:(Ljava/awt/Component;III)Ljavax/swing/GroupLayout$ParallelGroup;
+     323: invokevirtual #67                 // Method javax/swing/GroupLayout.setHorizontalGroup:(Ljavax/swing/GroupLayout$Group;)V
+     326: aload_1
+     327: aload_1
+     328: getstatic     #55                 // Field javax/swing/GroupLayout$Alignment.LEADING:Ljavax/swing/GroupLayout$Alignment;
+     331: invokevirtual #56                 // Method javax/swing/GroupLayout.createParallelGroup:(Ljavax/swing/GroupLayout$Alignment;)Ljavax/swing/GroupLayout$ParallelGroup;
+     334: aload_1
+     335: invokevirtual #57                 // Method javax/swing/GroupLayout.createSequentialGroup:()Ljavax/swing/GroupLayout$SequentialGroup;
+     338: bipush        42
+     340: bipush        42
+     342: bipush        42
+     344: invokevirtual #58                 // Method javax/swing/GroupLayout$SequentialGroup.addGap:(III)Ljavax/swing/GroupLayout$SequentialGroup;
+     347: aload_1
+     348: getstatic     #68                 // Field javax/swing/GroupLayout$Alignment.BASELINE:Ljavax/swing/GroupLayout$Alignment;
+     351: invokevirtual #56                 // Method javax/swing/GroupLayout.createParallelGroup:(Ljavax/swing/GroupLayout$Alignment;)Ljavax/swing/GroupLayout$ParallelGroup;
+     354: aload_0
+     355: getfield      #12                 // Field jComboBox1:Ljavax/swing/JComboBox;
+     358: bipush        -2
+     360: iconst_m1
+     361: bipush        -2
+     363: invokevirtual #64                 // Method javax/swing/GroupLayout$ParallelGroup.addComponent:(Ljava/awt/Component;III)Ljavax/swing/GroupLayout$ParallelGroup;
+     366: aload_0
+     367: getfield      #15                 // Field jLabel1:Ljavax/swing/JLabel;
+     370: invokevirtual #69                 // Method javax/swing/GroupLayout$ParallelGroup.addComponent:(Ljava/awt/Component;)Ljavax/swing/GroupLayout$ParallelGroup;
+     373: invokevirtual #65                 // Method javax/swing/GroupLayout$SequentialGroup.addGroup:(Ljavax/swing/GroupLayout$Group;)Ljavax/swing/GroupLayout$SequentialGroup;
+     376: bipush        33
+     378: bipush        33
+     380: bipush        33
+     382: invokevirtual #58                 // Method javax/swing/GroupLayout$SequentialGroup.addGap:(III)Ljavax/swing/GroupLayout$SequentialGroup;
+     385: aload_0
+     386: getfield      #1                  // Field jButton1:Ljavax/swing/JButton;
+     389: bipush        -2
+     391: bipush        37
+     393: bipush        -2
+     395: invokevirtual #70                 // Method javax/swing/GroupLayout$SequentialGroup.addComponent:(Ljava/awt/Component;III)Ljavax/swing/GroupLayout$SequentialGroup;
+     398: getstatic     #60                 // Field javax/swing/LayoutStyle$ComponentPlacement.RELATED:Ljavax/swing/LayoutStyle$ComponentPlacement;
+     401: bipush        11
+     403: sipush        32767
+     406: invokevirtual #62                 // Method javax/swing/GroupLayout$SequentialGroup.addPreferredGap:(Ljavax/swing/LayoutStyle$ComponentPlacement;II)Ljavax/swing/GroupLayout$SequentialGroup;
+     409: aload_0
+     410: getfield      #2                  // Field jProgressBar1:Ljavax/swing/JProgressBar;
+     413: bipush        -2
+     415: iconst_m1
+     416: bipush        -2
+     418: invokevirtual #70                 // Method javax/swing/GroupLayout$SequentialGroup.addComponent:(Ljava/awt/Component;III)Ljavax/swing/GroupLayout$SequentialGroup;
+     421: invokevirtual #66                 // Method javax/swing/GroupLayout$ParallelGroup.addGroup:(Ljavax/swing/GroupLayout$Group;)Ljavax/swing/GroupLayout$ParallelGroup;
+     424: invokevirtual #71                 // Method javax/swing/GroupLayout.setVerticalGroup:(Ljavax/swing/GroupLayout$Group;)V
+     427: aload_0
+     428: invokevirtual #72                 // Method pack:()V
+     431: return
+
+  private void formWindowOpened(java.awt.event.WindowEvent);
+    Code:
+       0: aload_0
+       1: getfield      #15                 // Field jLabel1:Ljavax/swing/JLabel;
+       4: getstatic     #73                 // Field examples/mainJFrame.str_xing_hao:Ljava/lang/String;
+       7: invokevirtual #50                 // Method javax/swing/JLabel.setText:(Ljava/lang/String;)V
+      10: aload_0
+      11: getfield      #1                  // Field jButton1:Ljavax/swing/JButton;
+      14: getstatic     #74                 // Field examples/mainJFrame.str_kai_shi_geng_xin:Ljava/lang/String;
+      17: invokevirtual #26                 // Method javax/swing/JButton.setText:(Ljava/lang/String;)V
+      20: aload_0
+      21: sipush        500
+      24: sipush        300
+      27: aload_0
+      28: invokevirtual #75                 // Method getWidth:()I
+      31: aload_0
+      32: invokevirtual #76                 // Method getHeight:()I
+      35: invokevirtual #77                 // Method setBounds:(IIII)V
+      38: aload_0
+      39: new           #78                 // class javax/swing/ImageIcon
+      42: dup
+      43: aload_0
+      44: invokevirtual #79                 // Method java/lang/Object.getClass:()Ljava/lang/Class;
+      47: ldc           #80                 // String /tu/tu_biao.png
+      49: invokevirtual #81                 // Method java/lang/Class.getResource:(Ljava/lang/String;)Ljava/net/URL;
+      52: invokespecial #82                 // Method javax/swing/ImageIcon."<init>":(Ljava/net/URL;)V
+      55: invokevirtual #83                 // Method javax/swing/ImageIcon.getImage:()Ljava/awt/Image;
+      58: invokevirtual #84                 // Method setIconImage:(Ljava/awt/Image;)V
+      61: return
+
+  public boolean downloadNet(java.lang.String) throws java.net.MalformedURLException;
+    Code:
+       0: iconst_0
+       1: istore_2
+       2: iconst_0
+       3: istore_3
+       4: new           #85                 // class java/net/URL
+       7: dup
+       8: aload_1
+       9: invokespecial #86                 // Method java/net/URL."<init>":(Ljava/lang/String;)V
+      12: astore        4
+      14: aload         4
+      16: invokevirtual #87                 // Method java/net/URL.openConnection:()Ljava/net/URLConnection;
+      19: astore        5
+      21: aload         5
+      23: invokevirtual #88                 // Method java/net/URLConnection.getInputStream:()Ljava/io/InputStream;
+      26: astore        6
+      28: ldc           #89                 // String user.dir
+      30: invokestatic  #90                 // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      33: astore        7
+      35: new           #91                 // class java/io/FileOutputStream
+      38: dup
+      39: new           #92                 // class java/lang/StringBuilder
+      42: dup
+      43: invokespecial #93                 // Method java/lang/StringBuilder."<init>":()V
+      46: aload         7
+      48: invokevirtual #94                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      51: ldc           #95                 // String /bin.bin
+      53: invokevirtual #94                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      56: invokevirtual #96                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      59: invokespecial #97                 // Method java/io/FileOutputStream."<init>":(Ljava/lang/String;)V
+      62: astore        8
+      64: sipush        1204
+      67: newarray       byte
+      69: astore        9
+      71: aload         6
+      73: aload         9
+      75: invokevirtual #98                 // Method java/io/InputStream.read:([B)I
+      78: dup
+      79: istore_3
+      80: iconst_m1
+      81: if_icmpeq     107
+      84: iload_2
+      85: iload_3
+      86: iadd
+      87: istore_2
+      88: getstatic     #99                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      91: iload_2
+      92: invokevirtual #100                // Method java/io/PrintStream.println:(I)V
+      95: aload         8
+      97: aload         9
+      99: iconst_0
+     100: iload_3
+     101: invokevirtual #101                // Method java/io/FileOutputStream.write:([BII)V
+     104: goto          71
+     107: aload         6
+     109: invokevirtual #102                // Method java/io/InputStream.close:()V
+     112: aload         8
+     114: invokevirtual #103                // Method java/io/FileOutputStream.close:()V
+     117: iconst_1
+     118: ireturn
+     119: astore        5
+     121: aload         5
+     123: invokevirtual #105                // Method java/io/FileNotFoundException.printStackTrace:()V
+     126: goto          136
+     129: astore        5
+     131: aload         5
+     133: invokevirtual #107                // Method java/io/IOException.printStackTrace:()V
+     136: iconst_0
+     137: ireturn
+    Exception table:
+       from    to  target type
+          14   118   119   Class java/io/FileNotFoundException
+          14   118   129   Class java/io/IOException
+
+  byte jiao_yan(byte[]);
+    Code:
+       0: iconst_0
+       1: istore_3
+       2: iconst_0
+       3: istore_2
+       4: iload_2
+       5: aload_1
+       6: arraylength
+       7: iconst_1
+       8: isub
+       9: if_icmpge     32
+      12: sipush        255
+      15: aload_1
+      16: iload_2
+      17: baload
+      18: iand
+      19: istore        4
+      21: iload_3
+      22: iload         4
+      24: iadd
+      25: istore_3
+      26: iinc          2, 1
+      29: goto          4
+      32: iload_3
+      33: sipush        255
+      36: if_icmple     46
+      39: iload_3
+      40: iconst_m1
+      41: ixor
+      42: istore_3
+      43: iinc          3, 1
+      46: iload_3
+      47: sipush        255
+      50: iand
+      51: istore_3
+      52: iload_3
+      53: i2b
+      54: ireturn
+
+  void fu_wei();
+    Code:
+       0: iconst_5
+       1: newarray       byte
+       3: dup
+       4: iconst_0
+       5: bipush        -2
+       7: bastore
+       8: dup
+       9: iconst_1
+      10: iconst_0
+      11: bastore
+      12: dup
+      13: iconst_2
+      14: iconst_5
+      15: bastore
+      16: dup
+      17: iconst_3
+      18: iconst_0
+      19: bastore
+      20: dup
+      21: iconst_4
+      22: iconst_0
+      23: bastore
+      24: astore_1
+      25: aload_1
+      26: iconst_4
+      27: aload_0
+      28: aload_1
+      29: invokevirtual #108                // Method jiao_yan:([B)B
+      32: bastore
+      33: getstatic     #109                // Field examples/mainJFrame.com2:Lexamples/Com;
+      36: aload_1
+      37: iconst_1
+      38: invokevirtual #110                // Method examples/Com.fa_song:([BI)Z
+      41: pop
+      42: ldc2_w        #111                // long 600l
+      45: invokestatic  #113                // Method java/lang/Thread.sleep:(J)V
+      48: goto          68
+      51: astore_2
+      52: ldc           #115                // class examples/Gu_jian
+      54: invokevirtual #116                // Method java/lang/Class.getName:()Ljava/lang/String;
+      57: invokestatic  #117                // Method java/util/logging/Logger.getLogger:(Ljava/lang/String;)Ljava/util/logging/Logger;
+      60: getstatic     #118                // Field java/util/logging/Level.SEVERE:Ljava/util/logging/Level;
+      63: aconst_null
+      64: aload_2
+      65: invokevirtual #119                // Method java/util/logging/Logger.log:(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+      68: return
+    Exception table:
+       from    to  target type
+          42    48    51   Class java/lang/InterruptedException
+
+  public byte[] getContent(java.lang.String) throws java.io.IOException;
+    Code:
+       0: new           #120                // class java/io/File
+       3: dup
+       4: aload_1
+       5: invokespecial #121                // Method java/io/File."<init>":(Ljava/lang/String;)V
+       8: astore_2
+       9: aload_2
+      10: invokevirtual #122                // Method java/io/File.length:()J
+      13: lstore_3
+      14: lload_3
+      15: ldc2_w        #124                // long 2147483647l
+      18: lcmp
+      19: ifle          32
+      22: getstatic     #99                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      25: ldc           #126                // String file too big...
+      27: invokevirtual #127                // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      30: aconst_null
+      31: areturn
+      32: new           #128                // class java/io/FileInputStream
+      35: dup
+      36: aload_2
+      37: invokespecial #129                // Method java/io/FileInputStream."<init>":(Ljava/io/File;)V
+      40: astore        5
+      42: lload_3
+      43: l2i
+      44: newarray       byte
+      46: astore        6
+      48: iconst_0
+      49: istore        7
+      51: iconst_0
+      52: istore        8
+      54: iload         7
+      56: aload         6
+      58: arraylength
+      59: if_icmpge     93
+      62: aload         5
+      64: aload         6
+      66: iload         7
+      68: aload         6
+      70: arraylength
+      71: iload         7
+      73: isub
+      74: invokevirtual #130                // Method java/io/FileInputStream.read:([BII)I
+      77: dup
+      78: istore        8
+      80: iflt          93
+      83: iload         7
+      85: iload         8
+      87: iadd
+      88: istore        7
+      90: goto          54
+      93: iload         7
+      95: aload         6
+      97: arraylength
+      98: if_icmpeq     131
+     101: new           #106                // class java/io/IOException
+     104: dup
+     105: new           #92                 // class java/lang/StringBuilder
+     108: dup
+     109: invokespecial #93                 // Method java/lang/StringBuilder."<init>":()V
+     112: ldc           #131                // String Could not completely read file
+     114: invokevirtual #94                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     117: aload_2
+     118: invokevirtual #132                // Method java/io/File.getName:()Ljava/lang/String;
+     121: invokevirtual #94                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     124: invokevirtual #96                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     127: invokespecial #133                // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     130: athrow
+     131: aload         5
+     133: invokevirtual #134                // Method java/io/FileInputStream.close:()V
+     136: aload         6
+     138: areturn
+
+  int jiao_yan(java.util.List<java.lang.Byte>);
+    Code:
+       0: iconst_0
+       1: istore_2
+       2: iconst_0
+       3: istore_3
+       4: iload_3
+       5: aload_1
+       6: invokeinterface #135,  1          // InterfaceMethod java/util/List.size:()I
+      11: if_icmpge     36
+      14: iload_2
+      15: aload_1
+      16: iload_3
+      17: invokeinterface #136,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      22: checkcast     #137                // class java/lang/Byte
+      25: invokevirtual #138                // Method java/lang/Byte.byteValue:()B
+      28: iadd
+      29: istore_2
+      30: iinc          3, 1
+      33: goto          4
+      36: iload_2
+      37: sipush        255
+      40: if_icmple     50
+      43: iload_2
+      44: iconst_m1
+      45: ixor
+      46: istore_2
+      47: iinc          2, 1
+      50: iload_2
+      51: sipush        255
+      54: iand
+      55: istore_2
+      56: iload_2
+      57: ireturn
+
+  private static byte[] listTobyte1(java.util.List<java.lang.Byte>);
+    Code:
+       0: aload_0
+       1: ifnull        13
+       4: aload_0
+       5: invokeinterface #135,  1          // InterfaceMethod java/util/List.size:()I
+      10: ifge          15
+      13: aconst_null
+      14: areturn
+      15: aload_0
+      16: invokeinterface #135,  1          // InterfaceMethod java/util/List.size:()I
+      21: newarray       byte
+      23: astore_1
+      24: iconst_0
+      25: istore_2
+      26: aload_0
+      27: invokeinterface #139,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      32: astore_3
+      33: aload_3
+      34: invokeinterface #140,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      39: ifeq          63
+      42: aload_1
+      43: iload_2
+      44: aload_3
+      45: invokeinterface #141,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      50: checkcast     #137                // class java/lang/Byte
+      53: invokevirtual #138                // Method java/lang/Byte.byteValue:()B
+      56: bastore
+      57: iinc          2, 1
+      60: goto          33
+      63: aload_1
+      64: areturn
+
+  void sheng();
+    Code:
+       0: aconst_null
+       1: astore_1
+       2: getstatic     #109                // Field examples/mainJFrame.com2:Lexamples/Com;
+       5: iconst_5
+       6: newarray       byte
+       8: dup
+       9: iconst_0
+      10: iconst_2
+      11: bastore
+      12: dup
+      13: iconst_1
+      14: iconst_0
+      15: bastore
+      16: dup
+      17: iconst_2
+      18: iconst_5
+      19: bastore
+      20: dup
+      21: iconst_3
+      22: iconst_0
+      23: bastore
+      24: dup
+      25: iconst_4
+      26: bipush        115
+      28: bastore
+      29: iconst_1
+      30: invokevirtual #110                // Method examples/Com.fa_song:([BI)Z
+      33: pop
+      34: ldc2_w        #142                // long 6000l
+      37: invokestatic  #113                // Method java/lang/Thread.sleep:(J)V
+      40: goto          60
+      43: astore_2
+      44: ldc           #115                // class examples/Gu_jian
+      46: invokevirtual #116                // Method java/lang/Class.getName:()Ljava/lang/String;
+      49: invokestatic  #117                // Method java/util/logging/Logger.getLogger:(Ljava/lang/String;)Ljava/util/logging/Logger;
+      52: getstatic     #118                // Field java/util/logging/Level.SEVERE:Ljava/util/logging/Level;
+      55: aconst_null
+      56: aload_2
+      57: invokevirtual #119                // Method java/util/logging/Logger.log:(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+      60: ldc           #89                 // String user.dir
+      62: invokestatic  #90                 // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      65: astore_2
+      66: aload_0
+      67: new           #92                 // class java/lang/StringBuilder
+      70: dup
+      71: invokespecial #93                 // Method java/lang/StringBuilder."<init>":()V
+      74: aload_2
+      75: invokevirtual #94                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      78: ldc           #95                 // String /bin.bin
+      80: invokevirtual #94                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      83: invokevirtual #96                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      86: invokevirtual #144                // Method getContent:(Ljava/lang/String;)[B
+      89: astore_1
+      90: goto          110
+      93: astore_3
+      94: ldc           #115                // class examples/Gu_jian
+      96: invokevirtual #116                // Method java/lang/Class.getName:()Ljava/lang/String;
+      99: invokestatic  #117                // Method java/util/logging/Logger.getLogger:(Ljava/lang/String;)Ljava/util/logging/Logger;
+     102: getstatic     #118                // Field java/util/logging/Level.SEVERE:Ljava/util/logging/Level;
+     105: aconst_null
+     106: aload_3
+     107: invokevirtual #119                // Method java/util/logging/Logger.log:(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+     110: aload_1
+     111: aconst_null
+     112: invokevirtual #145                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     115: ifeq          119
+     118: return
+     119: new           #146                // class java/util/ArrayList
+     122: dup
+     123: invokespecial #147                // Method java/util/ArrayList."<init>":()V
+     126: astore_3
+     127: iconst_0
+     128: istore        4
+     130: aload_1
+     131: arraylength
+     132: sipush        1024
+     135: irem
+     136: ifle          152
+     139: aload_1
+     140: arraylength
+     141: sipush        1024
+     144: idiv
+     145: iconst_1
+     146: iadd
+     147: istore        4
+     149: goto          160
+     152: aload_1
+     153: arraylength
+     154: sipush        1024
+     157: idiv
+     158: istore        4
+     160: iconst_0
+     161: istore        5
+     163: iload         5
+     165: iload         4
+     167: if_icmpge     375
+     170: iconst_0
+     171: istore        6
+     173: iload         6
+     175: sipush        1024
+     178: if_icmpge     236
+     181: iload         5
+     183: sipush        1024
+     186: imul
+     187: iload         6
+     189: iadd
+     190: aload_1
+     191: arraylength
+     192: if_icmpge     219
+     195: aload_3
+     196: aload_1
+     197: iload         5
+     199: sipush        1024
+     202: imul
+     203: iload         6
+     205: iadd
+     206: baload
+     207: invokestatic  #148                // Method java/lang/Byte.valueOf:(B)Ljava/lang/Byte;
+     210: invokeinterface #149,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     215: pop
+     216: goto          230
+     219: aload_3
+     220: iconst_m1
+     221: invokestatic  #148                // Method java/lang/Byte.valueOf:(B)Ljava/lang/Byte;
+     224: invokeinterface #149,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     229: pop
+     230: iinc          6, 1
+     233: goto          173
+     236: aload_3
+     237: iconst_0
+     238: iconst_4
+     239: invokestatic  #148                // Method java/lang/Byte.valueOf:(B)Ljava/lang/Byte;
+     242: invokeinterface #150,  3          // InterfaceMethod java/util/List.add:(ILjava/lang/Object;)V
+     247: aload_3
+     248: iconst_0
+     249: iconst_4
+     250: invokestatic  #148                // Method java/lang/Byte.valueOf:(B)Ljava/lang/Byte;
+     253: invokeinterface #150,  3          // InterfaceMethod java/util/List.add:(ILjava/lang/Object;)V
+     258: aload_3
+     259: iconst_0
+     260: iconst_3
+     261: invokestatic  #148                // Method java/lang/Byte.valueOf:(B)Ljava/lang/Byte;
+     264: invokeinterface #150,  3          // InterfaceMethod java/util/List.add:(ILjava/lang/Object;)V
+     269: aload_3
+     270: aload_0
+     271: aload_3
+     272: invokevirtual #151                // Method jiao_yan:(Ljava/util/List;)I
+     275: i2b
+     276: invokestatic  #148                // Method java/lang/Byte.valueOf:(B)Ljava/lang/Byte;
+     279: invokeinterface #149,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     284: pop
+     285: ldc2_w        #152                // long 10l
+     288: invokestatic  #113                // Method java/lang/Thread.sleep:(J)V
+     291: goto          313
+     294: astore        6
+     296: ldc           #115                // class examples/Gu_jian
+     298: invokevirtual #116                // Method java/lang/Class.getName:()Ljava/lang/String;
+     301: invokestatic  #117                // Method java/util/logging/Logger.getLogger:(Ljava/lang/String;)Ljava/util/logging/Logger;
+     304: getstatic     #118                // Field java/util/logging/Level.SEVERE:Ljava/util/logging/Level;
+     307: aconst_null
+     308: aload         6
+     310: invokevirtual #119                // Method java/util/logging/Logger.log:(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+     313: getstatic     #109                // Field examples/mainJFrame.com2:Lexamples/Com;
+     316: aload_3
+     317: invokestatic  #154                // Method listTobyte1:(Ljava/util/List;)[B
+     320: iconst_1
+     321: invokevirtual #110                // Method examples/Com.fa_song:([BI)Z
+     324: ifeq          285
+     327: aload_3
+     328: invokeinterface #155,  1          // InterfaceMethod java/util/List.clear:()V
+     333: aload_0
+     334: getfield      #2                  // Field jProgressBar1:Ljavax/swing/JProgressBar;
+     337: invokevirtual #156                // Method javax/swing/JProgressBar.getSize:()Ljava/awt/Dimension;
+     340: astore        6
+     342: aload_0
+     343: iload         5
+     345: i2d
+     346: iload         4
+     348: i2d
+     349: ddiv
+     350: ldc2_w        #157                // double 100.0d
+     353: dmul
+     354: d2i
+     355: putfield      #6                  // Field jin_du:I
+     358: new           #159                // class examples/Gu_jian$3
+     361: dup
+     362: aload_0
+     363: invokespecial #160                // Method examples/Gu_jian$3."<init>":(Lexamples/Gu_jian;)V
+     366: invokestatic  #161                // Method javax/swing/SwingUtilities.invokeLater:(Ljava/lang/Runnable;)V
+     369: iinc          5, 1
+     372: goto          163
+     375: new           #162                // class examples/Gu_jian$4
+     378: dup
+     379: aload_0
+     380: invokespecial #163                // Method examples/Gu_jian$4."<init>":(Lexamples/Gu_jian;)V
+     383: invokestatic  #161                // Method javax/swing/SwingUtilities.invokeLater:(Ljava/lang/Runnable;)V
+     386: return
+    Exception table:
+       from    to  target type
+          34    40    43   Class java/lang/InterruptedException
+          66    90    93   Class java/io/IOException
+         285   291   294   Class java/lang/InterruptedException
+
+  void geng_xin(java.lang.String);
+    Code:
+       0: new           #164                // class examples/Gu_jian$5
+       3: dup
+       4: aload_0
+       5: aload_1
+       6: invokespecial #165                // Method examples/Gu_jian$5."<init>":(Lexamples/Gu_jian;Ljava/lang/String;)V
+       9: astore_2
+      10: new           #166                // class java/lang/Thread
+      13: dup
+      14: aload_2
+      15: invokespecial #167                // Method java/lang/Thread."<init>":(Ljava/lang/Runnable;)V
+      18: astore_3
+      19: aload_3
+      20: invokevirtual #168                // Method java/lang/Thread.start:()V
+      23: return
+
+  private void jButton1ActionPerformed(java.awt.event.ActionEvent);
+    Code:
+       0: aload_0
+       1: getfield      #1                  // Field jButton1:Ljavax/swing/JButton;
+       4: iconst_0
+       5: invokevirtual #169                // Method javax/swing/JButton.setEnabled:(Z)V
+       8: aload_0
+       9: getfield      #1                  // Field jButton1:Ljavax/swing/JButton;
+      12: getstatic     #170                // Field examples/mainJFrame.bundle:Ljava/util/ResourceBundle;
+      15: ldc           #171                // String str_qing_shao_hou
+      17: invokevirtual #172                // Method java/util/ResourceBundle.getString:(Ljava/lang/String;)Ljava/lang/String;
+      20: invokevirtual #26                 // Method javax/swing/JButton.setText:(Ljava/lang/String;)V
+      23: aload_0
+      24: getfield      #12                 // Field jComboBox1:Ljavax/swing/JComboBox;
+      27: invokevirtual #173                // Method javax/swing/JComboBox.getSelectedIndex:()I
+      30: tableswitch   { // 0 to 13
+
+                     0: 100
+
+                     1: 109
+
+                     2: 118
+
+                     3: 127
+
+                     4: 136
+
+                     5: 145
+
+                     6: 154
+
+                     7: 163
+
+                     8: 172
+
+                     9: 181
+
+                    10: 190
+
+                    11: 199
+
+                    12: 208
+
+                    13: 217
+               default: 223
+          }
+     100: aload_0
+     101: ldc           #174                // String http://jiakuo25.0594.bftii.com/K6.bin
+     103: invokevirtual #175                // Method geng_xin:(Ljava/lang/String;)V
+     106: goto          223
+     109: aload_0
+     110: ldc           #176                // String http://jiakuo25.0594.bftii.com/JL1.bin
+     112: invokevirtual #175                // Method geng_xin:(Ljava/lang/String;)V
+     115: goto          223
+     118: aload_0
+     119: ldc           #177                // String http://jiakuo25.0594.bftii.com/JL1_S.bin
+     121: invokevirtual #175                // Method geng_xin:(Ljava/lang/String;)V
+     124: goto          223
+     127: aload_0
+     128: ldc           #178                // String http://jiakuo25.0594.bftii.com/JL2.bin
+     130: invokevirtual #175                // Method geng_xin:(Ljava/lang/String;)V
+     133: goto          223
+     136: aload_0
+     137: ldc           #179                // String http://jiakuo25.0594.bftii.com/JL3.bin
+     139: invokevirtual #175                // Method geng_xin:(Ljava/lang/String;)V
+     142: goto          223
+     145: aload_0
+     146: ldc           #180                // String http://jiakuo25.0594.bftii.com/JL3_S.bin
+     148: invokevirtual #175                // Method geng_xin:(Ljava/lang/String;)V
+     151: goto          223
+     154: aload_0
+     155: ldc           #181                // String http://jiakuo25.0594.bftii.com/JL4.bin
+     157: invokevirtual #175                // Method geng_xin:(Ljava/lang/String;)V
+     160: goto          223
+     163: aload_0
+     164: ldc           #182                // String http://jiakuo25.0594.bftii.com/JL4_S.bin
+     166: invokevirtual #175                // Method geng_xin:(Ljava/lang/String;)V
+     169: goto          223
+     172: aload_0
+     173: ldc           #183                // String http://jiakuo25.0594.bftii.com/L1.bin
+     175: invokevirtual #175                // Method geng_xin:(Ljava/lang/String;)V
+     178: goto          223
+     181: aload_0
+     182: ldc           #184                // String http://jiakuo25.0594.bftii.com/L1_S.bin
+     184: invokevirtual #175                // Method geng_xin:(Ljava/lang/String;)V
+     187: goto          223
+     190: aload_0
+     191: ldc           #185                // String http://jiakuo25.0594.bftii.com/L3.bin
+     193: invokevirtual #175                // Method geng_xin:(Ljava/lang/String;)V
+     196: goto          223
+     199: aload_0
+     200: ldc           #186                // String http://jiakuo25.0594.bftii.com/Z2.bin
+     202: invokevirtual #175                // Method geng_xin:(Ljava/lang/String;)V
+     205: goto          223
+     208: aload_0
+     209: ldc           #187                // String http://jiakuo25.0594.bftii.com/Z3.bin
+     211: invokevirtual #175                // Method geng_xin:(Ljava/lang/String;)V
+     214: goto          223
+     217: aload_0
+     218: ldc           #188                // String http://jiakuo25.0594.bftii.com/Z4.bin
+     220: invokevirtual #175                // Method geng_xin:(Ljava/lang/String;)V
+     223: return
+
+  public static void main(java.lang.String[]);
+    Code:
+       0: invokestatic  #189                // Method javax/swing/UIManager.getInstalledLookAndFeels:()[Ljavax/swing/UIManager$LookAndFeelInfo;
+       3: astore_1
+       4: aload_1
+       5: arraylength
+       6: istore_2
+       7: iconst_0
+       8: istore_3
+       9: iload_3
+      10: iload_2
+      11: if_icmpge     49
+      14: aload_1
+      15: iload_3
+      16: aaload
+      17: astore        4
+      19: ldc           #190                // String Nimbus
+      21: aload         4
+      23: invokevirtual #191                // Method javax/swing/UIManager$LookAndFeelInfo.getName:()Ljava/lang/String;
+      26: invokevirtual #192                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      29: ifeq          43
+      32: aload         4
+      34: invokevirtual #193                // Method javax/swing/UIManager$LookAndFeelInfo.getClassName:()Ljava/lang/String;
+      37: invokestatic  #194                // Method javax/swing/UIManager.setLookAndFeel:(Ljava/lang/String;)V
+      40: goto          49
+      43: iinc          3, 1
+      46: goto          9
+      49: goto          129
+      52: astore_1
+      53: ldc           #115                // class examples/Gu_jian
+      55: invokevirtual #116                // Method java/lang/Class.getName:()Ljava/lang/String;
+      58: invokestatic  #117                // Method java/util/logging/Logger.getLogger:(Ljava/lang/String;)Ljava/util/logging/Logger;
+      61: getstatic     #118                // Field java/util/logging/Level.SEVERE:Ljava/util/logging/Level;
+      64: aconst_null
+      65: aload_1
+      66: invokevirtual #119                // Method java/util/logging/Logger.log:(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+      69: goto          129
+      72: astore_1
+      73: ldc           #115                // class examples/Gu_jian
+      75: invokevirtual #116                // Method java/lang/Class.getName:()Ljava/lang/String;
+      78: invokestatic  #117                // Method java/util/logging/Logger.getLogger:(Ljava/lang/String;)Ljava/util/logging/Logger;
+      81: getstatic     #118                // Field java/util/logging/Level.SEVERE:Ljava/util/logging/Level;
+      84: aconst_null
+      85: aload_1
+      86: invokevirtual #119                // Method java/util/logging/Logger.log:(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+      89: goto          129
+      92: astore_1
+      93: ldc           #115                // class examples/Gu_jian
+      95: invokevirtual #116                // Method java/lang/Class.getName:()Ljava/lang/String;
+      98: invokestatic  #117                // Method java/util/logging/Logger.getLogger:(Ljava/lang/String;)Ljava/util/logging/Logger;
+     101: getstatic     #118                // Field java/util/logging/Level.SEVERE:Ljava/util/logging/Level;
+     104: aconst_null
+     105: aload_1
+     106: invokevirtual #119                // Method java/util/logging/Logger.log:(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+     109: goto          129
+     112: astore_1
+     113: ldc           #115                // class examples/Gu_jian
+     115: invokevirtual #116                // Method java/lang/Class.getName:()Ljava/lang/String;
+     118: invokestatic  #117                // Method java/util/logging/Logger.getLogger:(Ljava/lang/String;)Ljava/util/logging/Logger;
+     121: getstatic     #118                // Field java/util/logging/Level.SEVERE:Ljava/util/logging/Level;
+     124: aconst_null
+     125: aload_1
+     126: invokevirtual #119                // Method java/util/logging/Logger.log:(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+     129: new           #199                // class examples/Gu_jian$6
+     132: dup
+     133: invokespecial #200                // Method examples/Gu_jian$6."<init>":()V
+     136: invokestatic  #201                // Method java/awt/EventQueue.invokeLater:(Ljava/lang/Runnable;)V
+     139: return
+    Exception table:
+       from    to  target type
+           0    49    52   Class java/lang/ClassNotFoundException
+           0    49    72   Class java/lang/InstantiationException
+           0    49    92   Class java/lang/IllegalAccessException
+           0    49   112   Class javax/swing/UnsupportedLookAndFeelException
+
+  static void access$000(examples.Gu_jian, java.awt.event.WindowEvent);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #4                  // Method formWindowOpened:(Ljava/awt/event/WindowEvent;)V
+       5: return
+
+  static void access$100(examples.Gu_jian, java.awt.event.ActionEvent);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #3                  // Method jButton1ActionPerformed:(Ljava/awt/event/ActionEvent;)V
+       5: return
+
+  static javax.swing.JProgressBar access$200(examples.Gu_jian);
+    Code:
+       0: aload_0
+       1: getfield      #2                  // Field jProgressBar1:Ljavax/swing/JProgressBar;
+       4: areturn
+
+  static javax.swing.JButton access$300(examples.Gu_jian);
+    Code:
+       0: aload_0
+       1: getfield      #1                  // Field jButton1:Ljavax/swing/JButton;
+       4: areturn
+}

@@ -264,7 +264,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "SHM_Node_R2_preroute.kicad_pro",
+    "filename": "SHM_Node_R2.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -311,8 +311,8 @@
     "legacy_lib_list": [],
     "top_level_sheets": [
       {
-        "filename": "SHM_Node_R2_placement.kicad_sch",
-        "name": "SHM_Node_R2_placement",
+        "filename": "SHM_Node_R2.kicad_sch",
+        "name": "SHM_Node_R2",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ]

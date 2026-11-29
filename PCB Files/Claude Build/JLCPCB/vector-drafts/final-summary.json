@@ -1,0 +1,47 @@
+{
+ "describe": {
+  "trackSegments": 1066,
+  "vias": 239,
+  "trackLengthMm": {
+   "F.Cu": 723.8,
+   "B.Cu": 275.9,
+   "In2.Cu": 5.2
+  },
+  "zones": 4,
+  "footprints": 98,
+  "sizeMm": [
+   79.5,
+   50.45
+  ]
+ },
+ "fabrication": {
+  "check": {
+   "unconnected": 0,
+   "errors": {},
+   "warnings": {
+    "silk_edge_clearance": 2,
+    "silk_over_copper": 2
+   },
+   "comparedWithSchematic": true,
+   "differencesFromSchematic": 0
+  },
+  "smallest": {
+   "copperToEdge": 0.3099,
+   "holeToHole": 0.4267,
+   "ring": 0.15,
+   "drill": 0.3,
+   "clearance": 0.16,
+   "trackWidth": 0.2
+  },
+  "limits": {
+   "trackWidth": 0.09,
+   "clearance": 0.09,
+   "drill": 0.15,
+   "ring": 0.05,
+   "holeToHole": 0.2,
+   "copperToEdge": 0.2
+  },
+  "comparedWith": "jlcpcb.com/capabilities/pcb-capabilities as reported by a web search on 2026-11-27 (multilayer, 1 oz): not read first-hand; check the page before ordering",
+  "bomRows": 26
+ }
+}

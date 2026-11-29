@@ -1,0 +1,12 @@
+* S3 sensor supply filter (schematic rev C), R11 = 100.0 ohm
+* ASSUMED parasitics: ESL 0.4n, ESR 15m (1 uF), ESR 30m (100 nF)
+VA va 0 DC 3.3 AC 1
+R11 va vs 100.0
+C11 vs a1 1u
+L11 a1 a2 0.4n
+RC11 a2 0 15m
+C12 vs b1 100n
+L12 b1 b2 0.4n
+RC12 b2 0 30m
+I1 vs 0 DC 0.00035
+.end

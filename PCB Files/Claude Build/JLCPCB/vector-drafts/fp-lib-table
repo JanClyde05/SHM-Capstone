@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "SHM_Claude")(type "KiCad")(uri "${KIPRJMOD}/../libs/SHM_Claude.pretty")(options "")(descr "Footprints adapted for this project"))
+)

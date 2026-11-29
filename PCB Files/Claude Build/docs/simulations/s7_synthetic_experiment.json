@@ -1,0 +1,112 @@
+{
+  "what": "numerical experiment, not a measurement",
+  "assumed_modes_Hz_and_damping": [
+    [
+      2.4,
+      0.015
+    ],
+    [
+      6.8,
+      0.015
+    ],
+    [
+      11.5,
+      0.02
+    ]
+  ],
+  "record_s": 600.0,
+  "segment_s": 60.0,
+  "frequency_resolution_Hz": 0.0167,
+  "adc_rate_SPS": 3906.25,
+  "output_rate_SPS": 100.16025641025641,
+  "sensor_noise_ug_rtHz": {
+    "X,Y": 137.8,
+    "Z": 275.7
+  },
+  "cases": {
+    "A: 2.0 / 1.0 / 0.5 mg rms per mode, X or Y axis": {
+      "true_Hz": [
+        2.4,
+        6.8,
+        11.5
+      ],
+      "found": [
+        {
+          "Hz": 2.415,
+          "dB_above_floor": 32.8
+        },
+        {
+          "Hz": 6.813,
+          "dB_above_floor": 23.8
+        },
+        {
+          "Hz": 11.516,
+          "dB_above_floor": 15.0
+        }
+      ],
+      "errors_Hz": [
+        0.015,
+        0.013,
+        0.016
+      ],
+      "noise_floor_ug_rtHz": 130.2,
+      "record_rms_mg": 2.433
+    },
+    "B: the same vibration on the Z axis (noisier axis)": {
+      "true_Hz": [
+        2.4,
+        6.8,
+        11.5
+      ],
+      "found": [
+        {
+          "Hz": 2.404,
+          "dB_above_floor": 27.7
+        },
+        {
+          "Hz": 6.804,
+          "dB_above_floor": 17.6
+        },
+        {
+          "Hz": 11.399,
+          "dB_above_floor": 8.7
+        }
+      ],
+      "errors_Hz": [
+        0.004,
+        0.004,
+        -0.101
+      ],
+      "noise_floor_ug_rtHz": 258.2,
+      "record_rms_mg": 2.833
+    },
+    "C: ten times weaker (0.2 / 0.1 / 0.05 mg rms), X or Y axis": {
+      "true_Hz": [
+        2.4,
+        6.8,
+        11.5
+      ],
+      "found": [
+        {
+          "Hz": 2.398,
+          "dB_above_floor": 13.6
+        },
+        {
+          "Hz": 6.736,
+          "dB_above_floor": 6.3
+        },
+        {
+          "Hz": 9.3,
+          "dB_above_floor": 3.4
+        }
+      ],
+      "errors_Hz": [
+        -0.002,
+        -0.064,
+        -2.2
+      ],
+      "noise_floor_ug_rtHz": 124.8,
+      "record_rms_mg": 0.856
+    }
+  }
+}

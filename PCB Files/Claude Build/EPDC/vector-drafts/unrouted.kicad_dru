@@ -1,0 +1,34 @@
+(version 1)
+
+# Manufacturing limits taken from DOST-ASTI EPDC Annex A (EPDC-MAN-PM-001 rev 02): 2 layers, 0.30 mm minimum
+# track, 0.254 mm minimum spacing, 0.40 mm minimum drill, 0.254 mm minimum annular ring, 0.30 mm copper to edge.
+# They are written here as well as in the net classes so that they still hold if the project file is reset.
+
+(rule "EPDC spacing 0.254 mm"
+	(condition "A.NetClass != 'USB' || B.NetClass != 'USB'")
+	(constraint clearance (min 0.254mm)))
+
+(rule "EPDC track 0.30 mm"
+	(condition "A.NetClass != 'USB'")
+	(constraint track_width (min 0.3mm)))
+
+(rule "EPDC annular ring 0.254 mm"
+	(constraint annular_width (min 0.254mm)))
+
+(rule "EPDC drill 0.40 mm"
+	(constraint hole_size (min 0.4mm)))
+
+# The one exception, set by the part itself: the USB-C receptacle's contacts are on a 0.50 mm pitch.
+# Pads are 0.26 mm wide with 0.24 mm between them, and tracks leave them at pad width for the first millimetre.
+(rule "USB-C contact pitch (below the EPDC limits: confirm with the fabricator)"
+	(condition "A.NetClass == 'USB' && B.NetClass == 'USB'")
+	(constraint clearance (min 0.2mm)))
+
+(rule "USB-C escape width"
+	(condition "A.NetClass == 'USB'")
+	(constraint track_width (min 0.25mm)))
+
+# The receptacle's two plastic locating posts sit 0.18 mm from the ground pads in every footprint for this part.
+(rule "USB-C locating holes"
+	(condition "A.memberOfFootprint('J1') || B.memberOfFootprint('J1')")
+	(constraint hole_clearance (min 0.15mm)))

@@ -1,0 +1,1 @@
+[{"size": [1300, 2000]}, {"go": "https://ui.adsabs.harvard.edu/abs/2022MSSP..16308113S/abstract"}, {"wait": 14000}, {"eval": "document.title + '\\n' + location.href + '\\n' + document.body.innerText"}]

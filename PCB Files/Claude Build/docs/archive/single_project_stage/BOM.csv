@@ -1,0 +1,38 @@
+Qty,References,Value,Footprint,Manufacturer,MPN,LCSC,Rating,Stock
+6,C1 C6 C7 C16 C26 C36,4.7uF,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R61C475KAAJD,,X5R 16V 10%,on hand: 0603 4.7uF 16V X5R (10 pcs)
+1,C2,10uF,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R61C106KAALD,,X5R 16V 10%,on hand: 0603 10uF 16V X5R (10 pcs)
+1,C3,47uF,Capacitor_SMD:C_0805_2012Metric,Murata,GRM21BR61A476ME15L,,X5R 10V 20%,on hand: 0805 47uF 10V X5R (10 pcs)
+4,C4 C12 C22 C32,100nF,Capacitor_SMD:C_0402_1005Metric,Murata,GRM155R71C104KA88D,,X7R 16V 10%,on hand: 0402 100nF (100 pcs)
+10,C5 C11 C17 C18 C21 C27 C28 C31 C37 C38,1uF,Capacitor_SMD:C_0402_1005Metric,Murata,GRM155R61A105KE15D,,X5R 10V 10%,on hand: 0402 1uF (100 pcs)
+9,C13 C14 C15 C23 C24 C25 C33 C34 C35,100nF C0G,Capacitor_SMD:C_0805_2012Metric,Murata,GRM21B5C1H104JA01L,,C0G/NP0 50V 5% - do not substitute X7R,to buy
+3,C19 C29 C39,220nF,Capacitor_SMD:C_0402_1005Metric,Murata,GRM155R61A224KE19D,,X5R 10V 10%,to buy
+1,D1,PWR,LED_SMD:LED_1206_3216Metric,generic,1206 LED,,,on hand: 1206 LED kit (any colour)
+1,D2,STATUS,LED_SMD:LED_1206_3216Metric,generic,1206 LED,,,on hand: 1206 LED kit (any colour)
+1,D3,ACT,LED_SMD:LED_1206_3216Metric,generic,1206 LED,,,on hand: 1206 LED kit (any colour)
+1,F1,0.75A hold PTC,Fuse:Fuse_1206_3216Metric,Littelfuse,1206L075/16WR,C371166,"0.75 A hold, 1.5 A trip, 16 V",to buy
+3,H1 H2 H3,M3,MountingHole:MountingHole_3.2mm_M3,,,,,
+1,J1,USB-C 16P,SHM_Opus:USB_C_Receptacle_16P_USB2_14Pad_Slot1.0mm,GCT,USB4105-GF-A,,,on hand: Type-C 16P horizontal (20 pcs) - check it against the footprint
+2,R1 R2,5k1,Resistor_SMD:R_0402_1005Metric,Yageo,RC0402FR-075K1L,,1% 1/16W,to buy
+5,R3 R4 R8 R9 R10,33R,Resistor_SMD:R_0402_1005Metric,Yageo,RC0402FR-0733RL,,1% 1/16W,on hand: 0402 33R 1% (100 pcs)
+1,R5,10R,Resistor_SMD:R_0805_2012Metric,Yageo,RC0805FR-0710RL,,1% 0.125W,on hand: 0805 1% resistor kit (check the value is in it)
+8,R6 R14 R24 R34 R45 R46 R52 R53,4k3,Resistor_SMD:R_0402_1005Metric,Yageo,RC0402FR-074K3L,,1% 1/16W,on hand: 0402 4.3k 1% (100 pcs)
+3,R11 R21 R31,100R,Resistor_SMD:R_0805_2012Metric,Yageo,RC0805FR-07100RL,,1% 0.125W,on hand: 0805 1% resistor kit (check the value is in it)
+8,R12 R13 R22 R23 R32 R33 R47 R51,1k,Resistor_SMD:R_0805_2012Metric,Yageo,RC0805FR-071KL,,1% 0.125W,on hand: 0805 1% resistor kit (check the value is in it)
+7,R41 R42 R43 R44 R48 R49 R50,330k,Resistor_SMD:R_0402_1005Metric,Yageo,RC0402FR-07330KL,,1% 1/16W,on hand: 0402 330k 1% (100 pcs)
+1,SW1,RESET,Button_Switch_SMD:SW_SPST_TS-1088-xR020,XKB Connection,TS-1088-AR02016,,,on hand: 3x4x2 mm 2-pin SMD tactile switch (30 pcs)
+1,SW2,BOOT,Button_Switch_SMD:SW_SPST_TS-1088-xR020,XKB Connection,TS-1088-AR02016,,,on hand: 3x4x2 mm 2-pin SMD tactile switch (30 pcs)
+1,TP1,+5V,TestPoint:TestPoint_Pad_D1.5mm,,,,,
+1,TP2,+3.3V,TestPoint:TestPoint_Pad_D1.5mm,,,,,
+1,TP3,+3.3VA,TestPoint:TestPoint_Pad_D1.5mm,,,,,
+2,TP4 TP5,GND,TestPoint:TestPoint_Pad_D1.5mm,,,,,
+1,TP6,ADC_SCLK,TestPoint:TestPoint_Pad_D1.0mm,,,,,
+1,TP7,ADC_MOSI,TestPoint:TestPoint_Pad_D1.0mm,,,,,
+1,TP8,ADC_MISO,TestPoint:TestPoint_Pad_D1.0mm,,,,,
+1,TP9,ADC_CLK,TestPoint:TestPoint_Pad_D1.0mm,,,,,
+1,TP10,ADC_SYNC,TestPoint:TestPoint_Pad_D1.0mm,,,,,
+1,U1,ESP32-S3-WROOM-1-N16R8,SHM_Opus:ESP32-S3-WROOM-1_NoVias,Espressif Systems,ESP32-S3-WROOM-1-N16R8,,,to buy
+3,U2 U3 U4,ADXL335BCPZ,Package_CSP:Analog_LFCSP-16-1EP_4x4mm_P0.65mm_EP2.35x2.35mm,Analog Devices,ADXL335BCPZ-RL7,C34439,,to buy
+3,U5 U6 U7,ADS131M04IPWR,SHM_Opus:TSSOP-20_4.4x6.5mm_P0.65mm_Pad0.38,Texas Instruments,ADS131M04IPWR,C2862562,,to buy
+1,U8,AP2112K-3.3,Package_TO_SOT_SMD:SOT-23-5,Diodes Incorporated,AP2112K-3.3TRG1,,,on hand: AP2112K-3.3 (10 pcs)
+1,U9,AP2112K-3.3,Package_TO_SOT_SMD:SOT-23-5,Diodes Incorporated,AP2112K-3.3TRG1,,,on hand: AP2112K-3.3 (10 pcs); RT9013-33GB fits the same pads
+1,U10,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,STMicroelectronics,USBLC6-2SC6,C7519,,on hand: USBLC6-2SC6 (20 pcs)

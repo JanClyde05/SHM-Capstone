@@ -1,0 +1,92 @@
+@h3 3.4.4 Circuit Board, Enclosure and Design Simulation
+
+The circuit was drawn and the circuit board was laid out in KiCad, an open-source program for electronic design. {f:schematic} is the schematic diagram. It has six parts: three identical sensing sections, each with one accelerometer, its filter capacitors and one converter; the USB-C input with the two regulators; the microcontroller module; and the reset button, the program-loading button, the status lights and the clock lines. The three converters receive the same clock and the same start signal from the microcontroller, so that the nine channels are read at the same instants. A larger copy of the diagram is in Appendix G.
+
+@figure schematic | image5.png | Schematic diagram of the monitoring device
+
+{f:pcb} shows the layout of the circuit board and its 3D view. The board is 79.5 mm wide and 50.5 mm high. The microcontroller module is at the center with its antenna at the edge. One sensing section is on each of the two wings and one on the lower lobe, so that the three accelerometers are spread over the board. The second copper layer of the board is an unbroken ground layer, which shields the small signals of the sensors. The design rule check of the layout program reported no error and no unconnected line. A second version of the board with two copper layers was also prepared, so that the board can be made by a local fabricator.
+
+@figure pcb | image6.png | Layout of the circuit board and its three-dimensional view
+
+The enclosure in {f:enclosure} was modeled in FreeCAD, an open-source program for 3D design. It has a base and a lid that are held together by three M3 screws, which also clamp the board. Letters on the lid mark the three accelerometers, and arrows mark the X and Y directions of the device; the Z direction points out of the lid. The base has three ears with holes for fixing the device, and its underside is flat. The enclosure will be printed in a plastic that does not soften in the sun. It is not sealed against rain, so the device will be used only in dry weather.
+
+@figure enclosure | figure_3_6_enclosure.png | Enclosure of the device: closed, with the direction marks on the lid, and open, with the board in place
+
+The design was checked by simulation before any part was bought. The path of the signal from the sensor to the converter was simulated with the circuit simulator of KiCad; this agreed with the factor 0.9123 and the cutoff of 54.4 Hz computed in Section 3.4.3. The whole chain of filters was then computed to confirm that no frequency outside the band can enter it. Last, the complete method was tried on a made-up signal, as described in Section 3.4.6. A simulation shows that the design is sound on paper. It is not a test of the built device, which will be made as described in Section 3.8.
+
+Before the final board is ordered, the idea will first be tried on a simple prototype that uses ready-made modules: a small ESP32-S3 module and three accelerometer modules on a single-layer board etched by hand. The prototype reads the sensors with the converter inside the microcontroller, which is coarser than the converters of the final board. It serves only to try the program, the wireless link and the application with real signals, and its readings will not be used as data of the study.
+
+@h3 3.4.5 Program of the Device
+
+The program of the device was written in the Arduino environment for the ESP32-S3. {f:firmware} is its flowchart; the circle marked A shows where the flow continues in the second column. When power is applied, the program sets up the converters, the storage and the Wi-Fi network of the device, and then waits for the phone. A session has two steps. In the first step, the phone asks for a pre-check. For 10 seconds, long enough to gather about 1,000 stored readings from each channel, the device reads the nine channels and confirms that the three converters answer, that readings arrive at the correct rate, and that no signal is at its limit. If the pre-check fails, the fault is reported to the phone and nothing is recorded. In the second step, the user confirms that the device is fixed in place and gives the start command.
+
+The device then records one window of 60 seconds. At the end of the window it computes the dominant frequency of each of the nine channels, as explained in Section 3.4.6, and sends the result to the phone while the next window is being recorded. This is the sense in which the system works in real time: a new result appears every minute during the session. After ten windows, the device takes the median of the ten results of each channel as the session frequency and saves the session in its flash memory in three forms: a summary, a table of the ten windows, and the complete record of readings. The complete record makes it possible to analyze a session again later on a computer.
+
+The program marks a window as valid only if the number and the rate of its readings are within 3% of the expected values, no reading reached the limit of the sensor, and no reading was lost. A difference larger than 3% would mean that readings were missed or that the clock was wrong. A session is valid only if all ten of its windows are valid. These rules are fixed in the program and are applied in the same way to every session.
+
+@figure firmware | fig_firmware.png | Flowchart of the program of the device
+
+@h3 3.4.6 Extraction of the Dominant Frequency
+
+For every window and every channel, the program follows four steps. First, it subtracts the mean of the window from every reading. This removes the constant part of the signal, which is the pull of gravity and the offset of the sensor, and leaves the vibration. Second, it multiplies the readings by the Hann window of Equation {e:hann}.
+
+@eq hann
+w_n = 0.5 - 0.5\cos\left(\frac{2\pi n}{N-1}\right)
+
+@where where $w_n$ is the weight of reading number $n$, counted from 0, and $N$ is the number of readings in the window. The weight is 0 at the two ends of the window and 1 at its middle. Without it, the sudden start and end of the record would smear each frequency over the neighboring lines of the spectrum {c:harris1978}.
+
+Third, the program computes the spectrum of the weighted readings with the Fast Fourier Transform. The quantity that is computed is the discrete Fourier transform of Equation {e:dft}.
+
+@eq dft
+X_k = \sum_{n=0}^{N-1}{w_n \left(x_n - \bar{x}\right) e^{-j 2\pi k n / N}}
+
+@where where $X_k$ is line number $k$ of the spectrum, $x_n$ is reading number $n$, $\bar{x}$ is the mean of the readings in the window, and $j$ is the imaginary unit. In plain words, the transform compares the record with a pure wave of each frequency in turn, and the size of $X_k$ tells how much of that wave is in the record. The transform is computed for the exact number of readings in the window, so the lines are exactly $1/60$ Hz apart. The frequency of each line is given by Equation {e:bin}.
+
+@eq bin
+f_k = \frac{k\,f_s}{N}
+
+@where where $f_k$ is the frequency of line $k$ in Hz and $f_s$ is the sampling rate that the device measured during the window. Fourth, the program looks at the lines from 0.5 Hz to 20 Hz and takes the frequency of the line with the largest size. This is the dominant frequency of the window.
+
+At the end of the session, the ten dominant frequencies of a channel are put in order and their median is taken. The median is used instead of the mean because it is not pulled by one unusual window, such as a minute in which a single very heavy truck crossed. Each direction is measured by three accelerometers, and the middle value of their three session frequencies is reported as the frequency of the session in that direction.
+
+The dominant frequency of a window is the frequency at which the deck moved most during that minute. With traffic as the source of the motion, this is expected to be at or near a natural frequency of the span. A heavy vehicle can also leave the frequency of its own bouncing, about 2 Hz to 5 Hz, in the record {c:cantieni1983}. The use of ten windows, of the median and of sessions under different traffic guards against a single vehicle deciding the result. A peak that returns in session after session is taken to belong to the bridge.
+
+{f:method} illustrates the method with a simulated signal. The signal was made on a computer from three assumed modes at 2.40 Hz, 6.80 Hz and 11.50 Hz and the noise of the accelerometer from its data sheet, and it was passed through the same steps as in the device. Part (a) shows that the frequencies cannot be read from the record by eye. Part (b) shows the spectrum of one window, in which the three modes appear as peaks and the highest one is picked. Part (c) shows the peaks of the ten windows. They lie between 2.35 Hz and 2.43 Hz, and their median is 2.38 Hz, within 0.02 Hz of the 2.40 Hz that was put in. The figure shows how the method works. It is not a measurement of any bridge.
+
+@figure method | fig_method_simulated.png | Illustration of the frequency extraction method on a simulated signal: (a) the record, (b) the spectrum of one window, (c) the results of the ten windows
+
+@h3 3.4.7 Mobile Application and 3D Visualization
+
+The mobile application, named SPAN, runs on Android phones. Its screens are written in the languages of web pages and its 3D drawing uses three.js, an open-source graphics library. All of its files are inside the application, and it loads nothing from the internet while it is used. {f:appflow} shows how it is used.
+
+The bridge is set up once. The user pins the bridge on a map or searches for it by name, and the application downloads the map data of the site from OpenStreetMap. From these data it builds a 3D model. The centerline and the length of the bridge, the river, the roads and the outlines of the buildings are placed at their true positions and sizes. The members of the bridge are drawn from its length, its width and its type of structure with typical proportions. They show the form of the bridge; they are not a copy of its as-built members. The model is kept in the phone, and from then on no internet is needed. The map data of Buntun Bridge are already inside the application. The user can turn, move and zoom the model freely and can tap the deck to mark the station where the device is placed.
+
+@figure appflow | fig_app_flow.png | Use of the mobile application: setting up a bridge and running a measurement session
+
+During a session, the phone joins the Wi-Fi network of the device. The user runs the pre-check and starts the session from the application. While the device is recording, the span that carries the device changes from green to amber and red, strongest at the station and fading with distance, and it pulses at the frequency that was last measured. The colors show only that a recording is going on and where; they are not a map of stress or of damage. The frequency of every finished window is shown as it arrives. A counter on the screen lets the user tally the vehicles that cross. At the end, the session is saved in the phone under the bridge and the station, and the records can be exported as a table for a spreadsheet. {f:appscreens} shows these screens.
+
+@figure appscreens | figure_3_11_companion_application.png | Screens of the mobile application running with the simulated device: (a) the bridge model, (b) a session in progress, (c) the session screen, (d) a saved record, (e) the assistant
+
+For every saved session, the application also gives a short reading for an engineer: the dominant frequency in each direction, its period, and its difference from the baseline of the station in hertz and in percent. If the reading lies outside the baseline band, it is marked for review. The application never states that a bridge is safe or unsafe. When no device is connected, the application can run a simulated device, which is the program of the real device fed with a made-up signal. Every screen and every record of a simulated session is marked as simulated, and such records are never mixed with real ones. The values on the screens of {f:appscreens} come from the simulated device.
+
+@h3 3.4.8 AI Assistant and Its Training by Knowledge Distillation
+
+The assistant of the application is named VIBE, for Vibration Inspection and Bridge Evaluation. Its work is to let a user operate the application by speaking or typing in ordinary words, and to explain a result. It can open a screen, change the view of the 3D model, move the station, run a whole session, count vehicles, save a record and read a result aloud. It answers questions about the method from a set of notes written from the documents of the project. It does not judge the condition of the bridge. {f:distillation} shows how the assistant will be trained; the reasons and the steps are explained after the figure.
+
+@figure distillation | fig_distillation.png | Training of the AI assistant by knowledge distillation
+
+The assistant now in the application is made of hand-written rules that recognize about thirty commands. Such rules fail on wordings that were not foreseen. The study will therefore train a small language model to recognize the commands by knowledge distillation. A large model does not fit in a phone, and a remote one cannot be reached from a bridge without a signal. A small model that has learned one narrow task from a large one can run in the phone {c:gou2021;hinton2015}.
+
+The teacher will be Claude Fable 5.2, a large language model of the company Anthropic, used at its highest effort setting, called max {c:anthropic2026models;anthropic2026effort}. The training will follow six steps:
+
+@list
+- The researcher lists the commands of the application, about thirty of them, with a short description of what each one does.
+- For each command, the teacher writes about 200 different sentences by which a field user might ask for it, in English and in the mixed English and Filipino of everyday speech. This gives about $30 \times 200 = 6{,}000$ examples, each made of a sentence and the command it stands for. The number 200 is a starting value that gives the student many wordings of each command; it will be raised for any command that the student has not learned well. Having a large model write the training text in this way is an accepted form of distillation {c:west2022;xu2024}.
+- The researcher reads one example in every ten, about 600 examples, and removes or corrects the wrong ones, because text written by a model can be mistaken or unnatural {c:nadas2025}. If the examples of a command show the same mistake again and again, all the examples of that command are read.
+- The examples are divided at random into three parts, a usual division in machine learning: 80% for training, 10% for adjusting the training, and 10% for a first test.
+- A small text classifier, the student, is trained on the examples until it names the correct command for a sentence. The student is small enough to run inside the application without the internet.
+- The student is tested on sentences written by people, described in Section 3.5, and its score is compared with that of the hand-written rules on the same sentences.
+
+The trained assistant will replace the rules only if it understands more of the test sentences than the rules do. In either case the rules stay in the application as a fallback for a sentence that the student is not sure of.
+
+The usage policy of the provider of the teacher model does not allow its outputs to be used for training another model without prior authorization {c:anthropic2026usage}. The researcher will therefore ask for this authorization in writing before any training example is produced. If it is not given, a language model whose license allows this use will serve as the teacher, and the steps above stay the same.

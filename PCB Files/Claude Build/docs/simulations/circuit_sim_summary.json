@@ -1,0 +1,229 @@
+{
+  "schematicRevision": "C",
+  "engine": "ngspice through KiCad workspace.simulator()",
+  "clockHz": 8000000.0,
+  "adcInputImpedanceOhm": 337920.0,
+  "S1_signal_path": {
+    "nominal": {
+      "dcGain": 0.9123,
+      "minus3dB_Hz": 54.5,
+      "relativeGain": {
+        "1 Hz": 0.9998,
+        "2 Hz": 0.9993,
+        "5 Hz": 0.9958,
+        "10 Hz": 0.9835,
+        "20 Hz": 0.9389,
+        "30 Hz": 0.8745,
+        "50 Hz": 0.7357
+      },
+      "dB_rel_dc": {
+        "122.07 Hz": -7.86,
+        "224.14 Hz": -12.53,
+        "1953.1 Hz": -31.08,
+        "3906.25 Hz": -37.08,
+        "4e+06 Hz": -97.29
+      }
+    },
+    "rfilt_minus15_cx_minus5": {
+      "dcGain": 0.9242,
+      "minus3dB_Hz": 66.63,
+      "relativeGain": {
+        "1 Hz": 0.9999,
+        "2 Hz": 0.9996,
+        "5 Hz": 0.9972,
+        "10 Hz": 0.9889,
+        "20 Hz": 0.9579,
+        "30 Hz": 0.9107,
+        "50 Hz": 0.7989
+      },
+      "dB_rel_dc": {
+        "122.07 Hz": -6.45,
+        "224.14 Hz": -10.9,
+        "1953.1 Hz": -29.34,
+        "3906.25 Hz": -35.34,
+        "4e+06 Hz": -95.54
+      }
+    },
+    "rfilt_plus15_cx_plus5": {
+      "dcGain": 0.9006,
+      "minus3dB_Hz": 45.71,
+      "relativeGain": {
+        "1 Hz": 0.9998,
+        "2 Hz": 0.999,
+        "5 Hz": 0.994,
+        "10 Hz": 0.9768,
+        "20 Hz": 0.9163,
+        "30 Hz": 0.8341,
+        "50 Hz": 0.6735
+      },
+      "dB_rel_dc": {
+        "122.07 Hz": -9.17,
+        "224.14 Hz": -13.98,
+        "1953.1 Hz": -32.61,
+        "3906.25 Hz": -38.61,
+        "4e+06 Hz": -98.81
+      }
+    },
+    "no_adc_load": {
+      "dcGain": 1.0,
+      "minus3dB_Hz": 49.74,
+      "relativeGain": {
+        "1 Hz": 0.9998,
+        "2 Hz": 0.9992,
+        "5 Hz": 0.995,
+        "10 Hz": 0.9804,
+        "20 Hz": 0.928,
+        "30 Hz": 0.8546,
+        "50 Hz": 0.7041
+      },
+      "dB_rel_dc": {
+        "122.07 Hz": -8.53,
+        "224.14 Hz": -13.29,
+        "1953.1 Hz": -31.88,
+        "3906.25 Hz": -37.88,
+        "4e+06 Hz": -98.09
+      }
+    },
+    "clock_4MHz_low_power_mode": {
+      "dcGain": 0.9541,
+      "minus3dB_Hz": 52.12,
+      "relativeGain": {
+        "1 Hz": 0.9998,
+        "2 Hz": 0.9993,
+        "5 Hz": 0.9954,
+        "10 Hz": 0.9821,
+        "20 Hz": 0.9338,
+        "30 Hz": 0.865,
+        "50 Hz": 0.7205
+      },
+      "dB_rel_dc": {
+        "122.07 Hz": -8.18,
+        "224.14 Hz": -12.9,
+        "1953.1 Hz": -31.47,
+        "3906.25 Hz": -37.47,
+        "4e+06 Hz": -97.68
+      }
+    }
+  },
+  "S2_supply_noise_to_adc_input_dB": {
+    "revB_C16_1uF_R11_10R": {
+      "0.1 Hz": -62.19,
+      "1 Hz": -42.19,
+      "2 Hz": -36.2,
+      "5 Hz": -28.23,
+      "10 Hz": -22.34,
+      "20 Hz": -16.76,
+      "50 Hz": -10.96
+    },
+    "revC_C16_4u7": {
+      "0.1 Hz": -71.21,
+      "1 Hz": -51.21,
+      "2 Hz": -45.22,
+      "5 Hz": -37.27,
+      "10 Hz": -31.44,
+      "20 Hz": -26.11,
+      "50 Hz": -21.72
+    },
+    "revC_C16_4u3_derated": {
+      "0.1 Hz": -69.57,
+      "1 Hz": -49.57,
+      "2 Hz": -43.57,
+      "5 Hz": -35.62,
+      "10 Hz": -29.79,
+      "20 Hz": -24.41,
+      "50 Hz": -19.83
+    },
+    "revC_rfilt_minus15": {
+      "0.1 Hz": -77.12,
+      "1 Hz": -57.12,
+      "2 Hz": -51.12,
+      "5 Hz": -43.17,
+      "10 Hz": -37.31,
+      "20 Hz": -31.86,
+      "50 Hz": -26.97
+    },
+    "revC_rfilt_plus15": {
+      "0.1 Hz": -67.8,
+      "1 Hz": -47.8,
+      "2 Hz": -41.81,
+      "5 Hz": -33.87,
+      "10 Hz": -28.08,
+      "20 Hz": -22.85,
+      "50 Hz": -18.87
+    },
+    "no_reference_tracking": {
+      "0.1 Hz": -6.81,
+      "1 Hz": -6.81,
+      "2 Hz": -6.81,
+      "5 Hz": -6.84,
+      "10 Hz": -6.95,
+      "20 Hz": -7.35,
+      "50 Hz": -9.48
+    }
+  },
+  "S3_sensor_supply_filter": {
+    "revB_10R": {
+      "minus3dB_Hz": 14450.4,
+      "dB": {
+        "50 Hz": -0.0,
+        "1000 Hz": -0.02,
+        "50000 Hz": -11.15,
+        "100000 Hz": -16.89,
+        "1e+06 Hz": -36.89,
+        "4e+06 Hz": -50.17,
+        "8e+06 Hz": -56.64
+      }
+    },
+    "revC_100R": {
+      "minus3dB_Hz": 1446.8,
+      "dB": {
+        "50 Hz": -0.01,
+        "1000 Hz": -1.7,
+        "50000 Hz": -30.8,
+        "100000 Hz": -36.79,
+        "1e+06 Hz": -56.88,
+        "4e+06 Hz": -70.16,
+        "8e+06 Hz": -76.63
+      }
+    },
+    "revC_100R_ideal_capacitors": {
+      "minus3dB_Hz": 1446.9,
+      "dB": {
+        "50 Hz": -0.01,
+        "1000 Hz": -1.7,
+        "50000 Hz": -30.8,
+        "100000 Hz": -36.79,
+        "1e+06 Hz": -56.79,
+        "4e+06 Hz": -68.79,
+        "8e+06 Hz": -74.79
+      }
+    },
+    "staticDrop_mV": {
+      "revB_10R": 3.5,
+      "revC_100R": 35.0
+    }
+  },
+  "S4_en_delay": {
+    "R6_4k3_as_drawn": {
+      "timeConstant_ms": 4.3,
+      "EN_reaches_0p75VDD_ms": 6.07,
+      "rail_reaches_3V0_ms": 0.187,
+      "marginAfterRail_ms": 5.88
+    },
+    "R6_10k_datasheet_example": {
+      "timeConstant_ms": 10.0,
+      "EN_reaches_0p75VDD_ms": 13.97,
+      "rail_reaches_3V0_ms": 0.187,
+      "marginAfterRail_ms": 13.78
+    },
+    "requirement": "module datasheet table 4-6: rails stable at least 50 us before EN goes high; VIH_nRST = 0.75 x VDD (table 6-3)"
+  },
+  "S5_axis_crosstalk_dB": {
+    "0.1 Hz": -57.41,
+    "1 Hz": -57.41,
+    "10 Hz": -57.47,
+    "20 Hz": -57.67,
+    "50 Hz": -58.92
+  },
+  "S5_note": "ADXL335 own cross-axis sensitivity is +/-1 % = -40 dB (datasheet table 1)"
+}

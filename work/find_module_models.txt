@@ -1,0 +1,13 @@
+﻿C:\Users\Jan Clyde Talosig\.vector\scratch\session_mwyndl2u1lp2m\datasheets\ADXL335.pdf
+C:\Users\Jan Clyde Talosig\AppData\Roaming\Microsoft\Office\Recent\SHM_Research_Claude_Revision_v2_ADXL335.LNK
+C:\Users\Jan Clyde Talosig\AppData\Roaming\Microsoft\Windows\Recent\SHM_Research_Claude_Revision_v2_ADXL335.lnk
+C:\Users\Jan Clyde Talosig\Documents\Arduino\SuperMINI-Experiment\SuperMINI-Experiment.ino
+C:\Users\Jan Clyde Talosig\Documents\KiCad\9.0\footprints\3D Models\esp32-c3-supermini-1.snapshot.2\ESP32-C3 supermini v5.png
+C:\Users\Jan Clyde Talosig\Documents\KiCad\9.0\footprints\3D Models\esp32-c3-supermini-1.snapshot.2\ESP32-C3 supermini v5.step
+C:\Users\Jan Clyde Talosig\Documents\KiCad\9.0\footprints\3D Models\ZIP\esp32-c3-supermini-1.snapshot.2.zip
+C:\Users\Jan Clyde Talosig\Documents\KiCad\9.0\footprints\ESP32-C3_SUPERMINI_TH\ESP32-C3_SUPERMINI_TH.kicad_sym
+C:\Users\Jan Clyde Talosig\Documents\KiCad\9.0\footprints\ESP32-C3_SUPERMINI_TH\ESP32-C3_SUPERMINI_TH.step
+C:\Users\Jan Clyde Talosig\Documents\KiCad\9.0\footprints\ESP32-C3_SUPERMINI_TH\MODULE_ESP32-C3_SUPERMINI.kicad_mod
+C:\Users\Jan Clyde Talosig\Documents\KiCad\arduinowatch\ESP32C3RC\ESP_FOOTPRINTS.pretty\ESP32 C3 SUPERMINI.kicad_mod
+C:\Users\Jan Clyde Talosig\OneDrive\RAMS Wearable\manufacturing\ENGINEERING_REVIEW_20261112\reports\firmware_j2\battery_only_previous\supermini_verified_build.log
+C:\Users\Jan Clyde Talosig\OneDrive\RAMS Wearable\manufacturing\ENGINEERING_REVIEW_20261112\reports\firmware_j2\supermini_verified_build.log

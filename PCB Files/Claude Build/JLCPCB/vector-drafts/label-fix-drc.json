@@ -1,0 +1,205 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T15:53:27",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "label-fix.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 168.0,
+                        "y": 53.55
+                    },
+                    "uuid": "7e6359fc-c87f-47d8-a695-d371008272ee"
+                },
+                {
+                    "description": "Segment of U1 on F.Silkscreen",
+                    "pos": {
+                        "x": 129.7,
+                        "y": 47.3
+                    },
+                    "uuid": "30240e9a-00ac-4706-a4dd-11bc319de265"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 168.0,
+                        "y": 53.55
+                    },
+                    "uuid": "7e6359fc-c87f-47d8-a695-d371008272ee"
+                },
+                {
+                    "description": "Segment of U1 on F.Silkscreen",
+                    "pos": {
+                        "x": 148.1,
+                        "y": 47.3
+                    },
+                    "uuid": "b7aa3ec2-d068-4dd7-9950-3d275119ba05"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "The footprint library 'SHM_Claude' is not enabled in the current configuration",
+            "items": [
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 118.3,
+                        "y": 65.325
+                    },
+                    "uuid": "7d9c2aa8-993f-4541-b45d-efce1fede0a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The footprint library 'SHM_Claude' is not enabled in the current configuration",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 125.1,
+                        "y": 81.675
+                    },
+                    "uuid": "9943563e-f798-499b-b029-d41980479526"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The footprint library 'SHM_Claude' is not enabled in the current configuration",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 138.9,
+                        "y": 60.2
+                    },
+                    "uuid": "a071d54a-ccf2-44aa-9666-3a4a4da9e6bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The footprint library 'SHM_Claude' is not enabled in the current configuration",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 159.5,
+                        "y": 63.05
+                    },
+                    "uuid": "a47d5d45-2588-443d-8447-46b1fc1d54ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The footprint library 'SHM_Claude' is not enabled in the current configuration",
+            "items": [
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 141.05,
+                        "y": 86.5
+                    },
+                    "uuid": "e01e6997-0438-42cd-a745-41fcaff32bfc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 125.2,
+                        "y": 86.345
+                    },
+                    "uuid": "64bc5e62-a72e-400b-9fa3-38795a87e8cf"
+                },
+                {
+                    "description": "PTH pad SH [GND] of J1",
+                    "pos": {
+                        "x": 124.025,
+                        "y": 85.995
+                    },
+                    "uuid": "50bfc861-db87-407c-a3b0-202f50b91974"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 125.2,
+                        "y": 77.005
+                    },
+                    "uuid": "28218599-faf4-4fff-9332-73672219cb17"
+                },
+                {
+                    "description": "PTH pad SH [GND] of J1",
+                    "pos": {
+                        "x": 124.025,
+                        "y": 77.355
+                    },
+                    "uuid": "9b9dbdde-d771-4b60-8d98-1810ba28d2ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

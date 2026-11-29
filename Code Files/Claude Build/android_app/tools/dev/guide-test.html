@@ -1,0 +1,11 @@
+<!doctype html>
+<!-- Development only: every drawing of the guide on one page, to look them over. Serve android_app and open /tools/dev/guide-test.html -->
+<html lang="en"><head><meta charset="utf-8"><title>guide drawings</title>
+<link rel="stylesheet" href="/app/src/main/assets/www/styles.css">
+<style>html, body { overflow: auto; height: auto; } body { padding: 16px; } .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; } h2 { margin-top: 8px; }</style></head>
+<body><h2>App</h2><div class="grid" id="app"></div><h2>Device</h2><div class="grid" id="device"></div>
+<script type="module">
+  import { GUIDE, guideHtml } from "/app/src/main/assets/www/js/guide.js";
+  document.getElementById("app").innerHTML = guideHtml(GUIDE.app);
+  document.getElementById("device").innerHTML = guideHtml(GUIDE.device);
+</script></body></html>
